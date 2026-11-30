@@ -1,7 +1,7 @@
 {
   "conflict": "Ukraine-Russia War",
-  "updated_at": "2026-11-29T22:03:34.750187+00:00",
-  "message_count": 212,
+  "updated_at": "2026-11-30T00:00:21.378458+00:00",
+  "message_count": 210,
   "channels": [
     "eRadarrua",
     "kpszsu",
@@ -12,18 +12,16 @@
   "red_alerts": 140,
   "red_alerts_timeline": [
     0,
-    18,
     0,
-    0,
-    18,
+    20,
     0,
     0,
     0,
     0,
-    18,
+    20,
     0,
     0,
-    18,
+    20,
     0,
     0,
     0,
@@ -32,14 +30,14 @@
     0,
     0,
     0,
-    35,
-    18,
-    18
+    40,
+    20,
+    20,
+    0,
+    0
   ],
   "combined_activity_timeline": [
-    1,
     4,
-    3,
     0,
     2,
     0,
@@ -47,33 +45,36 @@
     1,
     1,
     2,
-    11,
+    2,
     16,
     14,
     8,
     19,
     14,
-    6,
-    7,
-    18,
+    5,
+    8,
+    16,
     22,
-    11,
+    13,
     17,
-    12,
-    19
+    13,
+    19,
+    6,
+    4
   ],
   "messages_by_channel": {
-    "@eRadarrua": 54,
-    "@kpszsu": 135,
-    "@mon1tor_ua": 13,
-    "@UkraineNow": 10
+    "@eRadarrua": 52,
+    "@kpszsu": 133,
+    "@mon1tor_ua": 12,
+    "@UkraineNow": 11,
+    "@DeepStateUA": 2
   },
   "recent_post_urls": {
-    "eRadarrua": "https://t.me/eRadarrua/133748",
-    "kpszsu": "https://t.me/kpszsu/100553",
+    "eRadarrua": "https://t.me/eRadarrua/133750",
+    "kpszsu": "https://t.me/kpszsu/100565",
     "mon1tor_ua": "https://t.me/mon1tor_ua/78845",
-    "UkraineNow": "https://t.me/UkraineNow/85632",
-    "DeepStateUA": "https://t.me/DeepStateUA/24038"
+    "UkraineNow": "https://t.me/UkraineNow/85633",
+    "DeepStateUA": "https://t.me/DeepStateUA/24040"
   },
   "cited_post_urls": {
     "UkraineNow": "https://t.me/UkraineNow/85626",
@@ -82,6 +83,18 @@
     "kpszsu": "https://t.me/kpszsu/100494"
   },
   "media": [
+    {
+      "post_url": "https://t.me/DeepStateUA/24040",
+      "post_id": 24040,
+      "channel": "DeepStateUA",
+      "ts": "2026-11-29T23:19:04+00:00"
+    },
+    {
+      "post_url": "https://t.me/UkraineNow/85633",
+      "post_id": 85633,
+      "channel": "UkraineNow",
+      "ts": "2026-11-29T22:02:36+00:00"
+    },
     {
       "post_url": "https://t.me/eRadarrua/133746",
       "post_id": 133746,
@@ -173,11 +186,28 @@
       "ts": "2026-11-29T16:16:46+00:00"
     },
     {
-      "post_url": "https://t.me/eRadarrua/133688",
-      "post_id": 133688,
+      "post_url": "https://t.me/eRadarrua/133679",
+      "post_id": 133679,
       "channel": "eRadarrua",
-      "ts": "2026-11-29T13:41:52+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/BfHju0lzWO10jSshIxZwcMPoBfK6gLCfqrk52lVZ5t0QXUQH4AslsnvmVbHil7qcHc_qiArWQOZ3INQnTd8HuEOLJk4z-RJ_2-AJdbKNjbzo2SwPiHm9KE3a5nUAwazSMPhVOfOd480pUgd3_STCDm5cqx95URAgfFUGgSAWaXvIxKGR4Xtsnu5v8oBiJsuvvIpfjmWPV1hCAtZR_Vj98o34KNCkkzkiSBKmlYQjEJYD1UGwvhW1fTkUNQZyb7th64JMQ3-Gb1xYHFC_YA48myGPATggRQVlCfrpypyjFkF-scr7dF-j3cs_gfRpSqRK4mqU6JXl3AoAmEezmOzj1A.jpg"
+      "ts": "2026-11-29T11:12:50+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/NDCThbP_1YhVygd_AiSDZNhXP0xP1dK6Qbc5bmnETw0ef0c9EmtZYCFxp95Ps1ooQDjOsWYdcs6g5LMU_32qb5tF8qo490yaV8FjdUQFYB_tKVRWa8adwLEK7eVKmN8MayVH00smPlYPH9gkG5ATBZIkwpn5Vu0ym5NprWdISl7M04FODqokS_6TNxt-8r9o6lCPUzDo0mAjjm5oNYdgyfX83mcRRRPpQ6nMz9CEQQ1_5c2Ads5CSm0YypLkabsGVNSerCZ5JT293JDM3HRTwjKx-Jmd7PVxtx_bOuUad42RopluBI9O9jGQl8wJTIYtXmYtJnsxH-2MbJ-TpR-J6w.jpg",
+      "companion_text_id": 133678
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/133676",
+      "post_id": 133676,
+      "channel": "eRadarrua",
+      "ts": "2026-11-29T10:35:37+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/bztG2fNGyKLYlpU_1b7PH95LOOl5FGXkFl-O-Jkj7A3zQsDEkDhIkLlVSnYBeXWazcyujlgv25g1MGUrd8dAp-TiYaMmEXZ5kyUPRdYao5ZldlbnfSW4HQ97klEbTRoyxVImgUrm-xnpZiokAUuqFbaTYWEp-kT8EAeY_-Rs-lygs4jzGC3ToyH4FNoR_IYDIdvymy2HosOXFgSaOxxUpyEJY2fMeLGlB6mnnGNGUwI4AixISJUTK-74rTl_TOo8BBn3OeglFmzQCSrt53J5P4rNazNY1YaMhA1L4z8YEJhqjcQNtnXNi-YNbatYMkHmZ3BiNiOPbGwtp29krbuyBA.jpg",
+      "companion_text_id": 133675
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/133675",
+      "post_id": 133675,
+      "channel": "eRadarrua",
+      "ts": "2026-11-29T10:34:17+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/CQPi4l2BNpmIrUYa3jkpRbvK0KM09WgL2iH3P00dv0Ssst7vCoYjBxI5R3kTsR49QXnKrHkGbTbm3HDfxNVTG52PzDzmuNTZ9Pk1JCEN_vH1Hrm7wZirGVxL0KkTDFR8VPHOpT9A2MjWoj-NytiMUscbPr9as7IXafbwc2rc2zf7HeHBWW-_ZDcAOpQe7sl8mI_ykhKk8T0g8BqCtv-slbOBOWeYNB8qq33zSDTmpMHlmgqroYy8y2OupcRa_xPGg2UudMaWJIzoJiSK4gy266l_bIlwhObQpz1isUSrmtch9C0lOBo7iaOlH7HEObbKneeYnykD9VUP7u8rkOqcjA.jpg",
+      "companion_text_id": 133674
     },
     {
       "post_url": "https://t.me/eRadarrua/133672",
@@ -194,29 +224,11 @@
       "ts": "2026-11-29T09:38:53+00:00",
       "cdn_url": "https://cdn4.telesco.pe/file/l-_eyp7BwxKB8qjmJ7idE8NzqcvUYcs0QLdRwpufswQy4Utup8IzxlwA6jEzvO12VyuqVHg8ffxG12FzM3yydOVDpG04m8KPszOnQU7TWSUbq3YyQtcIrEBhGeYNnMcRAdStbVPPx4xBIm4LJeQLEzm4ZoKPe45hYG0COaUgSVzieTfb0YXNt7o2092UdJE2eId3ejjKWQn8JZWQ-ih87ZasOE8NS0ueEb7RE4LRJfUYkMMuuoKLqBpxob3v_5iRUo5l2rLNft1YIkx99SW6WzNnk95lMojjFUVVub8ZD9S8h8AVG_S8CF0qyUHiIyE7YEAi0-8KIIYSotzPSPYRfA.jpg",
       "companion_text_id": 133670
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/133669",
-      "post_id": 133669,
-      "channel": "eRadarrua",
-      "ts": "2026-11-29T08:25:03+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/IeAO3GBLBbt6DAPQcH8F8Nq0528uEWlSv5D09TqWWMzp2ZRsWgO2HcKYLKJH-l65_lhF2WvD8-tQDcbEyEh9HSpUf9_uBBztC5ueCPDpJs9U9QudOjF62MVlFGDoMQINmTByh3cYbbuRjkfcc409PK9P_5qIb1-Na6HJPYy8Na-Zv_kQoXmEWMOPlCQ1QGynLx1Y9z59Ree7llCgpm-CSgL8vXR729ayTuHxzAgYbMq7P0UrgAQd3t_i16rM4MT3KPJhVN2DHqfHWw-GFoeJwMhwTaiSBFjW0q87fPakB_ykSdJwq4aC5L2bv6R908Z82I3PLJUjwdtMwkfP9rhHWA.jpg",
-      "companion_text_id": 133668
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/133668",
-      "post_id": 133668,
-      "channel": "eRadarrua",
-      "ts": "2026-11-29T08:24:10+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/Mq_MSUv9JL6i9aENA38q4cEyIYp5Iz7GWcKi5dDQIQLOtVyvr6aHR_9sjRrLxMzHPiVxMSbpEhaHF1ilUR6fPH8RGt2vWkf6nSSv3qi0IA1_EjVB9bjJxOKPYAQQmWmkJ5D6U1QgmU8jfH2_BFYOoOkOFVHOrVShlOBTGBdsQr8ckbYYxmCytRJzLqtCRe19TmEYpmb-jHGQemIW_6UG8EBeffiNpBUMLB0i3EWuDVa4EosbJVIoiLFoFuzxn3BceaMfj0HWVTTLePu6ZbGra1s9GWvXHmUB2fyMBhuHLBoYKr_r2JPFtHr7kLiNSmGx2JOjcBCJ7tWX72LMp3wIhQ.jpg",
-      "companion_text_id": 133669
     }
   ],
   "post_images": {
     "eRadarrua/133746": "data/media/eRadarrua_133746.jpg",
     "eRadarrua/133747": "data/media/eRadarrua_133746.jpg",
-    "eRadarrua/133709": "data/media/eRadarrua_133709.jpg",
-    "eRadarrua/133708": "data/media/eRadarrua_133709.jpg",
     "eRadarrua/133710": "data/media/eRadarrua_133710.jpg",
     "eRadarrua/133711": "data/media/eRadarrua_133711.jpg",
     "eRadarrua/133712": "data/media/eRadarrua_133712.jpg",
@@ -226,12 +238,16 @@
     "eRadarrua/133716": "data/media/eRadarrua_133716.jpg",
     "eRadarrua/133722": "data/media/eRadarrua_133722.jpg",
     "eRadarrua/133723": "data/media/eRadarrua_133722.jpg",
-    "eRadarrua/133688": "data/media/eRadarrua_133688.jpg",
-    "eRadarrua/133668": "data/media/eRadarrua_133668.jpg",
-    "eRadarrua/133669": "data/media/eRadarrua_133669.jpg",
+    "eRadarrua/133709": "data/media/eRadarrua_133709.jpg",
+    "eRadarrua/133708": "data/media/eRadarrua_133709.jpg",
     "eRadarrua/133671": "data/media/eRadarrua_133671.jpg",
     "eRadarrua/133670": "data/media/eRadarrua_133671.jpg",
-    "eRadarrua/133672": "data/media/eRadarrua_133672.jpg"
+    "eRadarrua/133672": "data/media/eRadarrua_133672.jpg",
+    "eRadarrua/133675": "data/media/eRadarrua_133675.jpg",
+    "eRadarrua/133674": "data/media/eRadarrua_133675.jpg",
+    "eRadarrua/133676": "data/media/eRadarrua_133676.jpg",
+    "eRadarrua/133679": "data/media/eRadarrua_133679.jpg",
+    "eRadarrua/133678": "data/media/eRadarrua_133679.jpg"
   },
   "summary": "Russia launched a massive wave of over 1,100 jet-powered Shahed drones across Ukraine alongside preparations for 35-40 ballistic and cruise missiles, while a strike on Dnipro killed one civilian and injured two including a child. Ukrainian air defenses intercepted approximately 83% of attack drones during the week of November 22, including 77% of jet-powered variants. President Zelensky stated Ukraine is ready to cease fire along the current front line and negotiate but refuses to legally recognize occupied territories. (Sources: @eRadarrua/133731, @UkraineNow/85626, @eRadarrua/133722, @UkraineNow/85622)",
   "key_points": [
@@ -287,6 +303,7 @@
       ]
     }
   },
+  "stale_summary": true,
   "missiles": 0,
   "drones": 140,
   "kpszsu_timeline": [
@@ -299,20 +316,20 @@
     0,
     0,
     0,
-    0,
-    9,
     12,
     10,
     6,
     14,
     11,
-    5,
-    7,
-    12,
+    4,
+    8,
+    10,
     13,
-    7,
+    9,
     9,
     8,
-    12
+    12,
+    4,
+    3
   ]
 }
