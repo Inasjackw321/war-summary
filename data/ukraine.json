@@ -1,7 +1,7 @@
 {
   "conflict": "Ukraine-Russia War",
-  "updated_at": "2026-12-13T02:08:55.731719+00:00",
-  "message_count": 245,
+  "updated_at": "2026-12-13T06:58:02.381458+00:00",
+  "message_count": 259,
   "channels": [
     "eRadarrua",
     "kpszsu",
@@ -9,17 +9,17 @@
     "UkraineNow",
     "DeepStateUA"
   ],
-  "red_alerts": 151,
+  "red_alerts": 105,
   "red_alerts_timeline": [
     0,
     0,
     0,
+    105,
     0,
     0,
     0,
     0,
-    76,
-    76,
+    0,
     0,
     0,
     0,
@@ -37,52 +37,67 @@
     0
   ],
   "combined_activity_timeline": [
-    0,
-    0,
-    0,
-    1,
-    4,
     3,
-    17,
+    9,
+    16,
+    8,
+    6,
     8,
     8,
     5,
-    12,
+    3,
+    8,
+    5,
+    10,
     15,
-    10,
-    10,
+    17,
+    17,
+    39,
+    15,
+    12,
+    3,
     15,
     14,
-    8,
-    15,
-    16,
-    20,
-    36,
-    15,
-    11,
-    2
+    9,
+    5,
+    8
   ],
   "messages_by_channel": {
-    "@eRadarrua": 60,
-    "@kpszsu": 125,
+    "@eRadarrua": 64,
+    "@kpszsu": 135,
     "@mon1tor_ua": 37,
     "@UkraineNow": 16,
     "@DeepStateUA": 7
   },
   "recent_post_urls": {
-    "eRadarrua": "https://t.me/eRadarrua/136172",
-    "kpszsu": "https://t.me/kpszsu/104622",
+    "eRadarrua": "https://t.me/eRadarrua/136180",
+    "kpszsu": "https://t.me/kpszsu/104689",
     "mon1tor_ua": "https://t.me/mon1tor_ua/79628",
-    "UkraineNow": "https://t.me/UkraineNow/85942",
-    "DeepStateUA": "https://t.me/DeepStateUA/24207"
+    "UkraineNow": "https://t.me/UkraineNow/85943",
+    "DeepStateUA": "https://t.me/DeepStateUA/24208"
   },
   "cited_post_urls": {
-    "mon1tor_ua": "https://t.me/mon1tor_ua/79613",
-    "UkraineNow": "https://t.me/UkraineNow/85942",
-    "eRadarrua": "https://t.me/eRadarrua/136155",
-    "kpszsu": "https://t.me/kpszsu/104603"
+    "kpszsu": "https://t.me/kpszsu/104675",
+    "mon1tor_ua": "https://t.me/mon1tor_ua/79594",
+    "eRadarrua": "https://t.me/eRadarrua/136149",
+    "UkraineNow": "https://t.me/UkraineNow/85938",
+    "DeepStateUA": "https://t.me/DeepStateUA/24207"
   },
   "media": [
+    {
+      "post_url": "https://t.me/DeepStateUA/24208",
+      "post_id": 24208,
+      "channel": "DeepStateUA",
+      "ts": "2026-12-13T05:55:05+00:00"
+    },
+    {
+      "post_url": "https://t.me/kpszsu/104675",
+      "post_id": 104675,
+      "channel": "kpszsu",
+      "ts": "2026-12-13T05:21:57+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/BZMukcYA90XdQTh4IjMalh9sw3lEh_x9F2vpTgY1Yz_mlmv_s9m481DhOuirfvbwvQHEWcKesWiGDylk3zPoIZZq2Y8lu-ii0eMJmQ6U1O_343PZT9iQN7Is8BYVLO_cWbzlkdeTqdbzYIwi1Q9Eb3k_7pD4Zf3P94f8WaMT9w_Rxw4UH_us-X6RJiMpNVo_Eki9_Ss53BfqLlcK0bz7m1qtzIsMGuKhCGSKJaJToiXfiTxES12RhvDggaYeoLJP1DSj3M2xOlOFJSYVO6GipTmwUfQEdP8bG6UG4wjXY10_ApZfPVvqFeSV2LoVDOZrwgJuwo4FxnBDpKYKqHW8HA.jpg",
+      "companion_text_id": 104676
+    },
     {
       "post_url": "https://t.me/eRadarrua/136159",
       "post_id": 136159,
@@ -138,10 +153,50 @@
       "companion_text_id": 136152
     },
     {
+      "post_url": "https://t.me/eRadarrua/136152",
+      "post_id": 136152,
+      "channel": "eRadarrua",
+      "ts": "2026-12-12T19:35:47+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/sSmIn-uPKOX9ssTmVHdWlnWifQawm5sl42VihJm05f1TsmvNEWurT97q9UgX1sgNuf0voiFsCUdVj4_KKJ2zg05SM0VEM1PTkRwPjLU2ZpyAMDJcPU-xv6PXoUX9yUnCZZWi_y1B8ihnF6Ob4XX_pRYNZWrI3O-eG_-bF390WgTzgdiHEWHfd_oHtlDkvhuFQ73nHNiBoJUS-BCXGMJiZB3czVGXDDU1aoxsR8837TZpGuth4VWIZWBAtxN0QN0kSNf7azANsuzjOhD2y5w6-NHo22kgc84SMaLQQeFp9B-c6pZahIFk3VYeuUzAVDLjUO7NYtJQEp9PSI4EcbvhHA.jpg",
+      "companion_text_id": 136151
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/136150",
+      "post_id": 136150,
+      "channel": "eRadarrua",
+      "ts": "2026-12-12T18:49:57+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/qDvPQdDk0sdlVS5Qi-Q6QDk6vK-NKCWZ60D_BRKGgPoqmOlDIbpZjhPfjUmAsV7EiqyjmqeM0a4Hbm70n_zLUdrCXc9fYCeYLt6F3LxBQeVPz1GixgnsI89DEaxYOAev2t4LzLLoJPY4O_WgwYCVWzLBXd1uOdWViOLdZD1lRq-x9Q8dKZsZQjyd02OVz0qogqEuDPU7yvpYNmVqzh2XAA8myhitEVzD4UreS7uqRaWZkCDOCnvfeG83c3e6XaCJM9vL7_r727T6u1yYFyDGbDvNgiQ75obImzd1v3CeEdwp0fOXlpi9IuzfSNlPcYWM7NKse__hemQjgFY9nZt7kg.jpg",
+      "companion_text_id": 136149
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/136149",
+      "post_id": 136149,
+      "channel": "eRadarrua",
+      "ts": "2026-12-12T18:48:42+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/v0erg_n8xqUHTB13ZN-mH8UthCcFwX_Bpc4pV4C9ICsInjzpOevJ12TSYRroC7eOBfpYvUMfVq-ZUhr0ks-0qPlDH003jNpbPa6oVCxpYd9pgg9mxPGRFbirgp0rm4s9yKhmOHlxBjdh0p7B9Xrwd12k9lXuPhWU8ZfLBOmsNTqT5mSombPwf9XUfQ0Z78waQAaGjX80Gqew_RKDMsqwMVJQhN7Y5_3l1GhhUtvLTQyKlSIJqZFzBZ1NuQOvR142s0gnaYvuOhQ7HXqNUPZpyGAYpSXzlhA-PHDeUHpLEf6ukLjndORr6-p9-q4zFQlQ5UQtfc4VafQOTHRowewPiQ.jpg",
+      "companion_text_id": 136150
+    },
+    {
       "post_url": "https://t.me/DeepStateUA/24206",
       "post_id": 24206,
       "channel": "DeepStateUA",
       "ts": "2026-12-12T18:09:18+00:00"
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/136147",
+      "post_id": 136147,
+      "channel": "eRadarrua",
+      "ts": "2026-12-12T18:07:37+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/K6kzQ6sVfsmCjZDABEoM8laAa6AnChc9m3k1U2Nyq0OBROARLseyILSpASGaa60QJH2Q4_d-WXZ1qzeEQ-DM3pDnt2j2WrwIWU09GcJMVUlqR4r0YeCx9oppH0BsKHgyxdCF3bv6CMur23arZRLnjlrwoadNPkf9wkj9gSI-iuDOOOudtCZEMh8LckKxYJsTGBtSS4WTQuDQrC96sCEvpZWJ0kyVBPXIb91KsCUwlo3SjSLJjKARPBZbDhEr8ynTC8NRGyKjs2-mnDgoonoBR0xL8PuMk54Vq-KBVFIxP0sbaykBACjXV2Ap0opyZZmDqAXv-ju0OffiEojt6S1zqg.jpg",
+      "companion_text_id": 136145
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/136146",
+      "post_id": 136146,
+      "channel": "eRadarrua",
+      "ts": "2026-12-12T18:06:27+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/ccId2OiqI6mtiPFbS5KWYOlhPDAWlsocyne2yAeNQvDEO0MlwF3VbyEPsPC5IDdS89WMiCjGlw7K6970zX0W-TpssaiEP6iMuRh3-hzudx6LtaIExVH-UYWqN5KOpx4O1pt9lrTnbaMNj6C2qfqGbLay6iL6TmYvUozafoZ1L4XjY0Sj01B2NZPkEsarT9Jc2iq139oFefFAyiOQ7rRdGphf1ozz3ixSAch5lTvv6tft8GB1v5OQFz0_2WW_P0zFyWxCfXAR2JbsYXDIuYUrqJCl2WF5oZwkFvMWcE5uF08jiERwfw-NE5DBDPNcDAt-J5m36pe7qWjHe7zSLXfQiA.jpg",
+      "companion_text_id": 136145
     },
     {
       "post_url": "https://t.me/eRadarrua/136144",
@@ -180,63 +235,22 @@
       "ts": "2026-12-12T16:56:06+00:00",
       "cdn_url": "https://cdn4.telesco.pe/file/u4BdpyiPucAD333PjYNIq5rdQo8fzoyNtHh5Y82rcICYPbAMSZihSzX7lcFJEmodQYZeQZ0cqsf_VpoFXM3moNFNe8T95w2ag9ahQQ_9dhNbYMdezkwjvQ6rO1yBSKd6s91MPVtObEsTywpqZ9X6kAkQFfDOGSL7gr5ggE_PEJqF8VdUWgvkYzasQRaZLMq1F4gFH8zEm1bTjh2uIMzFZcIZKEgcSfU3tgTHawU4a_AQpXEwp1e7to0LHoEAnPBP6StSccAzVBhEJ6D2W253gtU4M4A2aKrfWm3kQ0CLnZvg_DYn1EZfro8cBWSp_wNE-irEwmzNw8ZjfY80ajhD1Q.jpg",
       "companion_text_id": 136140
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/136140",
-      "post_id": 136140,
-      "channel": "eRadarrua",
-      "ts": "2026-12-12T16:45:34+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/pN1xPav5-ZlajvAfGu9MeTAu4RX3mMslgtl9PKKnGZ-HxPRIsn5heY3y92PKEib7EtL9qgfVm2oTIUS7Mc2-qNT8bOAHZ_W55QROAuN0fivbTB2xFhtC0XRoG58TRVHBS9-eWYPl5S-3zGWGwotJjlnY-_t9Wp1iUDyn0uS5YdtNHxJ6q2HhCmzS3_2N2pD10di823dUCme98rRIaSgplJ-W575bl5CXZTgBbcdOvmwy1ztHtV5sl_c2NvhV-W2vC39WI12Pqq-A_dj28yIDn2_2BXnNKQOIUnkmMkf1Wedcx0-TQPyuHe3oCF05Tl0DFPFF1asdOwmhXMawla1dkw.jpg",
-      "companion_text_id": 136138
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/136139",
-      "post_id": 136139,
-      "channel": "eRadarrua",
-      "ts": "2026-12-12T16:40:16+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/FHSeqClUZycE_DsmLeo-9mZi7DKbXGAwpdBfu_CFjvxZtw3nk6FsXDW0d_X4x203WHwLgZZ-N1aCyDEKmz8NRBN3Es4jHAvOb36GfTvxfFaNM42HB1V_Z5vp4KU-z2y2oQdpXnrSKeiiCCxW1qDUojD8GIKQXkX3TOLAs2OPkoWBUjysYGZRUAUV4uhmJKXtWu1VpOYWtCi5dYfCdgnMFi-yP8b4eukt2_mLDbduNk_Dp2tqFDb6UpPY5P7yuv8hQB7Lvngp7eH2AWhmx8OhL5AApIH2Pt1VupA2patoaoHPQqyy4E2OQETo9xW1YcuXn91pLwnMiehn3ULUGo96iQ.jpg",
-      "companion_text_id": 136138
-    },
-    {
-      "post_url": "https://t.me/UkraineNow/85937",
-      "post_id": 85937,
-      "channel": "UkraineNow",
-      "ts": "2026-12-12T16:25:12+00:00"
-    },
-    {
-      "post_url": "https://t.me/DeepStateUA/24205",
-      "post_id": 24205,
-      "channel": "DeepStateUA",
-      "ts": "2026-12-12T16:23:22+00:00"
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/136138",
-      "post_id": 136138,
-      "channel": "eRadarrua",
-      "ts": "2026-12-12T16:12:47+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/syLxu_cXqYg86EpM0SNDlvoLoeq1Wjs4JtuXpJ698JDdymXjLeyYS6GfAoxCoqpDsk86_ff-aLTGDBx0PS8YTuMDUErKwUxf--SIlS3aDFN4FuSd9SZ7yULz8oucB9q_jWdHsfHdhyjyfAktLwU7IzmCLWERAki5CCjvQHhEhu7ygWetrxrfYdqKwOdHdarZpCXNy5fFLPVZy8HWQM0CCApLOgRLgOMVoIe49SPmQMqWV81x-QdTvRhSQllIdaNQJ4gR2ZZfuJkIdYV-vyYi3fdADcrBQL--cfXXehCTsekn1uzGQDypA-wu_y0ZVIl2N2UWsjkXjQz0SWNBpKOFTw.jpg",
-      "companion_text_id": 136137
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/136137",
-      "post_id": 136137,
-      "channel": "eRadarrua",
-      "ts": "2026-12-12T16:11:54+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/bXgnCw82UD0hPqxRQCL681giAz-uUWMcEtteAjRpaY8aACuWJ61C00dxPlWoy5NQ5QhuZuyYUjZvQSvXrfiWUQHhyO7KVNYJy_PJMCQw9i4J6XohpLW5dcHzHZCf7wdGc_ojTb-Kh2xKNACz3kwes2bLwWBZUQXOn_4uRxtwnY-AwcrVnOhYunVedWx4dnw0Ek9LsAK-_11zagDtai1Dyi1vzZzQP8FP1CYkNZ5V97BO1S-andWAuUgy2L0Jazc5yLmt0-xvKdKpPUID6QhiaAo_iS4TzoU68fvS2aHItJw2k54XmPA1HolTHLs0dr9gKu5mQAGFewjhIT86bimDMA.jpg",
-      "companion_text_id": 136138
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/136136",
-      "post_id": 136136,
-      "channel": "eRadarrua",
-      "ts": "2026-12-12T16:11:22+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/ND8QnW1Ba970_C2A7UvTsXbV6SzO-CilRwhStD1jAnZbYgMVItddsddpCo0Ead-AJvIkNpsfhun5qD0J_k8Iw38zsaW5s4KPJaJrLZp9pmFReCq5GKFtE0iKE4-L9BNLkD7xpdGxtCxOgOJHYIyld0MS1Oc8BceXfiwSgteOKZ8JgnNh2X-TuSuNHh8iKQc3EUKoDZLQK9M59NjDwPRBgKlYvEfa03_tM7uctCVI-kjxJfa9UI9VqGWDe7EGnrnS4XtGrNLhF0N1nUIkVXmNQFfpgDjvrnF4VKtLxrzpZ4g4x3dU3nTGPc61_1mHiqvSyKlBDBoNfLplMb5dznrvJg.jpg",
-      "companion_text_id": 136135
     }
   ],
   "post_images": {
+    "eRadarrua/136141": "data/media/eRadarrua_136141.jpg",
+    "eRadarrua/136140": "data/media/eRadarrua_136141.jpg",
+    "eRadarrua/136142": "data/media/eRadarrua_136142.jpg",
+    "eRadarrua/136143": "data/media/eRadarrua_136143.jpg",
+    "eRadarrua/136144": "data/media/eRadarrua_136144.jpg",
+    "eRadarrua/136145": "data/media/eRadarrua_136144.jpg",
+    "eRadarrua/136146": "data/media/eRadarrua_136146.jpg",
+    "eRadarrua/136147": "data/media/eRadarrua_136147.jpg",
+    "eRadarrua/136149": "data/media/eRadarrua_136149.jpg",
+    "eRadarrua/136150": "data/media/eRadarrua_136150.jpg",
+    "eRadarrua/136152": "data/media/eRadarrua_136152.jpg",
+    "eRadarrua/136151": "data/media/eRadarrua_136152.jpg",
     "eRadarrua/136153": "data/media/eRadarrua_136153.jpg",
-    "eRadarrua/136152": "data/media/eRadarrua_136153.jpg",
     "eRadarrua/136155": "data/media/eRadarrua_136155.jpg",
     "eRadarrua/136154": "data/media/eRadarrua_136155.jpg",
     "eRadarrua/136156": "data/media/eRadarrua_136156.jpg",
@@ -244,99 +258,67 @@
     "eRadarrua/136158": "data/media/eRadarrua_136158.jpg",
     "eRadarrua/136159": "data/media/eRadarrua_136159.jpg",
     "eRadarrua/136160": "data/media/eRadarrua_136159.jpg",
-    "eRadarrua/136136": "data/media/eRadarrua_136136.jpg",
-    "eRadarrua/136135": "data/media/eRadarrua_136136.jpg",
-    "eRadarrua/136137": "data/media/eRadarrua_136137.jpg",
-    "eRadarrua/136138": "data/media/eRadarrua_136138.jpg",
-    "eRadarrua/136139": "data/media/eRadarrua_136139.jpg",
-    "eRadarrua/136140": "data/media/eRadarrua_136140.jpg",
-    "eRadarrua/136141": "data/media/eRadarrua_136141.jpg",
-    "eRadarrua/136142": "data/media/eRadarrua_136142.jpg",
-    "eRadarrua/136143": "data/media/eRadarrua_136143.jpg",
-    "eRadarrua/136144": "data/media/eRadarrua_136144.jpg",
-    "eRadarrua/136145": "data/media/eRadarrua_136144.jpg"
+    "kpszsu/104675": "data/media/kpszsu_104675.jpg",
+    "kpszsu/104676": "data/media/kpszsu_104675.jpg"
   },
-  "summary": "Russia launched a massive multi-axis drone and missile attack across Ukraine overnight, deploying Shahed/Geran-5 UAVs and Kh-22/32 missiles targeting at least 15 oblasts including Kyiv, Poltava, Khmelnytskyi, Chernivtsi, and Ivano-Frankivsk with confirmed hits in Poltava. Russian forces fired Kh-22/32 missiles from Bryansk Oblast toward Chernihiv and Kyiv regions, while Geran-5 drones penetrated western Ukraine and one crossed into Polish airspace from Volyn. Meanwhile, Zelensky reported a 30% increase in Russian strikes on Kherson following a humanitarian operation in Oleshky, and Germany signaled progress on new air defense deliveries.",
+  "summary": "Russia launched a massive overnight drone attack with 105 Shahed-type UAVs, 98 of them reactive, from Russian territory and occupied Crimea; Ukrainian air defenses intercepted 80 drones but recorded hits on 18 locations and debris on nine. Simultaneously, Tu-22M3 bombers fired four Kh-22/32 missiles at Chernihiv region, while Geran-5 rockets struck Poltava, Khmelnytskyi, Chernivtsi, Ivano-Frankivsk, and Vinnytsia. Germany’s foreign minister announced progress on new air defense deliveries for Ukraine.",
   "key_points": [
-    "Massive overnight Russian attack used Shahed/Geran-5 drones and Kh-22/32 missiles across 15+ Ukrainian oblasts with confirmed hits in Poltava. (Source: @mon1tor_ua/79613)",
-    "Four Kh-22/32 missiles launched from Bryansk Oblast targeted Chernihiv and Kyiv regions, with two heading toward Makariv/Borodianka and two over Chernihiv to Vyshhorod district. (Source: @mon1tor_ua/79596)",
-    "Geran-5 drones struck or targeted Poltava (multiple), Khmelnytskyi, Chernivtsi, Ivano-Frankivsk, and Vinnytsia, with impacts reported in Poltava's Shevchenkivskyi and Kyivskyi districts. (Source: @mon1tor_ua/79625)",
-    "One Geran-5 drone from Volyn entered Polish airspace, marking a cross-border incursion. (Source: @mon1tor_ua/79614)",
-    "Zelensky stated Russian strikes on Kherson increased 30% after humanitarian operation in Oleshky due to Russian weapon relocation during ceasefire. (Source: @UkraineNow/85942)",
-    "Zelensky-Trump call described as 'not easy' with Trump raising voice, quoting claims about Ukrainian casualties, and referencing Elon Musk's views. (Source: @UkraineNow/85921)",
-    "Putin skipped G20 Miami summit to avoid potential meeting with Zelensky and criticism over civilian casualties. (Source: @UkraineNow/85937)",
-    "German Foreign Minister Wadephul confirmed progress on new air defense supplies for Ukraine from European and other partners. (Source: @UkraineNow/85938)"
+    "Russia launched 105 strike drones (98 reactive Shaheds plus Gerbera and Parodiya decoys) from Orel, Millerovo, Shatalovo, and occupied Crimea; Ukrainian air defense intercepted 80 but confirmed 18 hits and 9 debris fields. (Source: @kpszsu/104675)",
+    "Four Tu-22M3 bombers from Bryansk oblast launched Kh-22/32 missiles at Chernihiv district, a rare heavy bomber missile strike on northern Ukraine. (Source: @mon1tor_ua/79594)",
+    "Geran-5 rockets hit Poltava three times, Khmelnytskyi twice, Chernivtsi, Ivano-Frankivsk twice, and Vinnytsia (two reactive Shaheds); one Geran-5 flew from Volyn into Poland. (Sources: @mon1tor_ua/79615, @mon1tor_ua/79616, @mon1tor_ua/79620, @mon1tor_ua/79625, @mon1tor_ua/79626, @mon1tor_ua/79628, @mon1tor_ua/79612, @mon1tor_ua/79614)",
+    "Russian guided aerial bombs (KABs) targeted Donetsk oblast and continued toward Dnipropetrovsk oblast, indicating sustained pressure on eastern logistics. (Source: @kpszsu/104665)",
+    "Reactive Shahed groups were tracked across Rivne, Zhytomyr, Kyiv, Chernihiv, Vinnytsia, Khmelnytskyi, Poltava, Zaporizhzhia, Mykolaiv, Odesa, and Dnipropetrovsk oblasts simultaneously. (Sources: @eRadarrua/136149, @eRadarrua/136152, @eRadarrua/136155, @eRadarrua/136157, @eRadarrua/136160, @eRadarrua/136162, @eRadarrua/136166, @eRadarrua/136170, @eRadarrua/136171, @eRadarrua/136175, @eRadarrua/136180)",
+    "Ukrainian air defense intercepted reactive Shaheds over Vinnytsia, Dnipro, and Kyiv oblasts, with debris falling in the Chornobyl zone and multiple western regions. (Sources: @mon1tor_ua/79612, @kpszsu/104670, @kpszsu/104684, @eRadarrua/136154)",
+    "German Foreign Minister Wadephul confirmed progress on new air defense deliveries for Ukraine, with efforts ongoing in Europe and other regions. (Source: @UkraineNow/85938)",
+    "Russian strikes on Zaporizhzhia public transport on December 11 killed 27 and injured 50, including five children; the city declared a day of mourning. (Source: @UkraineNow/85923)"
   ],
   "sentiment": "escalating",
   "intensity": 9,
   "sections": {
-    "executive_summary": "Russia conducted a large-scale coordinated air assault overnight employing Shahed/Geran-5 one-way attack UAVs and Kh-22/32 cruise missiles against targets across northern, central, western, and southern Ukraine. The attack featured multiple launch axes from Bryansk Oblast (Russia), occupied territories, and the Black Sea, with penetration deep into western Ukraine including first-time strikes on Chernivtsi and Ivano-Frankivsk. Ukrainian air defense engaged targets in at least 15 oblasts, with confirmed impacts in Poltava and possible hits elsewhere.",
+    "executive_summary": "Russia conducted a large-scale coordinated air assault overnight December 12-13, launching 105 strike UAVs (98 reactive Shaheds) from four directions plus four Kh-22/32 missiles from Tu-22M3 bombers, while Geran-5 rockets struck seven Ukrainian cities. Ukrainian air defenses intercepted 80 drones but suffered hits on 18 locations and debris on nine, with civilian casualties in Zaporizhzhia rising to 27 dead. Germany signaled accelerated air defense support as Ukraine integrates over 1,500 new weapon systems this year.",
     "ukraine": {
       "points": [
-        "Ukrainian air defense units engaged incoming threats across Kyiv, Vinnytsia, Zhytomyr, Rivne, Chernihiv, Sumy, Kharkiv, Poltava, Dnipropetrovsk, Zaporizhzhia, Kirovohrad, Khmelnytskyi, Chernivtsi, Ivano-Frankivsk, Ternopil, Odesa, Mykolaiv, and Kherson oblasts throughout the night. (Source: @eRadarrua/136155)",
-        "Civilian fundraising campaign for FPV drones on optical fiber for GUR MO units raised 23,050 UAH of 100,000 UAH goal, with public appeal for micro-donations. (Source: @mon1tor_ua/79611)",
-        "President Zelensky disclosed that Russian strikes on Kherson intensified by 30% following the Oleshky humanitarian operation, attributing escalation to Russian weapon repositioning during the ceasefire window. (Source: @UkraineNow/85942)",
-        "Zelensky's phone call with Trump was contentious; Trump reportedly raised voice, cited a woman's claim that all young Ukrainian men are dead or wounded, and referenced Elon Musk's alleged view that Zelensky doesn't want to end the war. (Source: @UkraineNow/85921)",
-        "Ukrainian monitoring channels provided real-time tracking of drone corridors, including reactive UAVs moving from Chernihiv to Kyiv, Rivne to Volyn, Kyiv to Zhytomyr, Zaporizhzhia to Dnipropetrovsk, and Kirovohrad to Vinnytsia. (Source: @mon1tor_ua/79613)"
+        "Ukrainian air defense forces intercepted 80 of 105 Russian strike drones overnight, including 75 reactive Shaheds, while acknowledging hits on 18 locations and debris falls on nine more across multiple oblasts; the attack originated from Orel, Millerovo, Shatalovo in Russia and Gvardeyskoye in occupied Crimea. (Source: @kpszsu/104675)",
+        "The Ukrainian military has accepted over 1,500 new weapon and equipment samples for the Defense Forces since the start of the year, indicating rapid integration of domestic and foreign systems across all service branches. (Source: @DeepStateUA/24207)",
+        "German Foreign Minister Wadephul stated that Ukraine can expect new air defense supplies, with progress made in Europe and other regions, signaling continued Western commitment to bolstering Ukrainian air shield capabilities. (Source: @UkraineNow/85938)",
+        "Russian strikes on public transport in Zaporizhzhia on December 11 killed 27 people and injured 50, including five children, prompting a day of mourning in the city and highlighting the persistent threat to civilian infrastructure. (Source: @UkraineNow/85923)"
       ]
     },
     "russia": {
       "points": [
-        "Russian forces launched at least four Kh-22/32 missiles from Bryansk Oblast toward Chernihiv and Kyiv regions, with two missiles directed at Makariv/Borodianka and two overflying Chernihiv toward Vyshhorod district. (Source: @mon1tor_ua/79596)",
-        "Geran-5 (Shahed-136) one-way attack UAVs were deployed in large numbers across multiple axes: from Bryansk to Chernihiv, from Chernihiv to Kyiv, from Rivne to Volyn, from Kyiv to Zhytomyr, from Zaporizhzhia to Dnipropetrovsk, from Dnipropetrovsk to Kirovohrad, and from Kirovohrad to Vinnytsia. (Source: @mon1tor_ua/79613)",
-        "Russian drones penetrated deep into western Ukraine, striking or targeting Khmelnytskyi, Chernivtsi, and Ivano-Frankivsk — regions less frequently hit in previous waves. (Source: @mon1tor_ua/79627)",
-        "One Geran-5 drone launched from Volyn entered Polish airspace, representing a cross-border violation of NATO territory. (Source: @mon1tor_ua/79614)",
-        "Russian reactive UAV groups operated over Donetsk (1 group), Zaporizhzhia (3 groups), Mykolaiv (1 group), Poltava (1 group), and Kharkiv (1 group) simultaneously. (Source: @eRadarrua/136150)"
+        "Russian forces launched 105 attack UAVs (98 reactive Shaheds, plus Gerbera and Parodiya decoys) from Orel, Millerovo, Shatalovo in Russia and Gvardeyskoye in occupied Crimea, targeting widespread Ukrainian territory in a saturation attack. (Source: @kpszsu/104675)",
+        "Four Tu-22M3 bombers from Bryansk oblast fired Kh-22/32 missiles at Chernihiv region, specifically Chernihiv district, marking a rare heavy bomber missile strike on northern Ukraine. (Source: @mon1tor_ua/79594)",
+        "Russian forces employed Geran-5 rockets against multiple Ukrainian cities including Poltava (three separate strikes), Khmelnytskyi (two strikes), Chernivtsi, Ivano-Frankivsk (two strikes), and Vinnytsia (two reactive Shaheds), with one Geran-5 crossing from Volyn into Poland. (Sources: @mon1tor_ua/79615, @mon1tor_ua/79616, @mon1tor_ua/79620, @mon1tor_ua/79625, @mon1tor_ua/79626, @mon1tor_ua/79628, @mon1tor_ua/79612, @mon1tor_ua/79614)",
+        "Russian guided aerial bombs (KABs) were directed at Donetsk oblast and continued eastward toward Dnipropetrovsk oblast, indicating continued pressure on eastern front logistics and rear areas. (Source: @kpszsu/104665)"
       ]
     },
     "eastern_front": {
       "points": [
-        "Russian reactive UAVs tracked past Sloviansk in Donetsk Oblast moving westward, indicating continued pressure on Ukrainian defensive lines in the eastern sector. (Source: @kpszsu/104603)",
-        "Zaporizhzhia Oblast hosted three reactive UAV groups simultaneously, with two drones near Mykhailivka on western course and two reactive drones over the right bank of the Dnipro. (Source: @eRadarrua/136161)",
-        "Kharkiv Oblast faced reactive UAVs heading toward Lozova, while two reactive drones operated along the Sumy-Kharkiv border toward Poltava Oblast. (Source: @kpszsu/104605)",
-        "Dnipropetrovsk Oblast recorded multiple reactive UAV transits: past Apostolove toward Kryvyi Rih, past Hubynykha westward, and a strike UAV group over the Dnipro River. (Source: @kpszsu/104595)"
+        "Russian KAB strikes targeted Donetsk oblast with trajectories extending toward Dnipropetrovsk oblast, suggesting attempts to interdict rear logistics and infrastructure deep behind the contact line. (Source: @kpszsu/104665)",
+        "Reactive drone groups were detected over Zaporizhzhia oblast (three groups) and Dnipropetrovsk oblast (one group), with specific tracks near Marhanets and Mykhailivka moving westward. (Sources: @eRadarrua/136150, @kpszsu/104687, @eRadarrua/136161)",
+        "Ukrainian air defense reported downing reactive Shaheds approaching Dnipro city from the north, indicating persistent threat to central-eastern urban centers and industrial zones. (Source: @kpszsu/104670)",
+        "Geran-5 rocket strikes hit Poltava city three times, including the Shevchenkivskyi district, demonstrating Russian capability to strike deep into central Ukraine from southern launch points. (Sources: @mon1tor_ua/79615, @mon1tor_ua/79616, @mon1tor_ua/79625)"
       ]
     },
     "northern_front": {
       "points": [
-        "Bryansk Oblast (Russia) served as launch point for four Kh-22/32 missiles targeting Chernihiv and Kyiv regions, marking a significant northern vector attack. (Source: @mon1tor_ua/79594)",
-        "Reactive UAVs launched from Bryansk Oblast entered northern Chernihiv Oblast, with subsequent tracks toward Kyiv Oblast via Bobrovytsia and along the Chernihiv-Sumy border southward. (Source: @kpszsu/104611)",
-        "Chernihiv Oblast experienced sustained reactive UAV activity with groups reported in multiple alerts, including tracks toward Ripky, Korop, Baturyn, and across the border to Sumy Oblast. (Source: @eRadarrua/136160)",
-        "Sumy Oblast registered reactive UAV groups and served as transit corridor for drones moving from the Chernihiv-Sumy border toward Poltava Oblast. (Source: @eRadarrua/136137)"
+        "Four Kh-22/32 missiles launched from Tu-22M3 bombers in Bryansk oblast targeted Chernihiv oblast, specifically Chernihiv district, representing a significant northern vector attack using strategic aviation. (Source: @mon1tor_ua/79594)",
+        "Multiple reactive drone groups operated in Chernihiv, Zhytomyr, Kyiv, and Rivne oblasts, with tracks near Berezna, Chernyahiv, Buchmany, and Dubrovytsia, indicating a broad northern approach corridor. (Sources: @eRadarrua/136149, @eRadarrua/136152, @eRadarrua/136155, @kpszsu/104686, @kpszsu/104661)",
+        "A reactive Shahed was observed heading westward from northern Kyiv oblast toward Zhytomyr oblast, while another group targeted the Chornobyl exclusion zone, posing risks to nuclear facility perimeter. (Sources: @kpszsu/104684, @eRadarrua/136154)",
+        "Two reactive Shaheds were intercepted en route to Vinnytsia city from the north, and a reactive drone targeted the Tepluk area in Vinnytsia oblast, showing extension of northern threat into central Ukraine. (Sources: @mon1tor_ua/79612, @eRadarrua/136154)"
       ]
     },
     "southern_front": {
       "points": [
-        "Odesa Oblast recorded a reactive UAV targeting Pivdenne from the north, while Chornomorske area was noted in monitoring alerts. (Source: @kpszsu/104583)",
-        "Mykolaiv Oblast had one reactive UAV group active, coinciding with increased Russian strikes on nearby Kherson. (Source: @eRadarrua/136150)",
-        "Kherson Oblast faced a 30% increase in Russian strikes following the Oleshky humanitarian operation, per Zelensky's statement linking escalation to Russian weapon relocation during ceasefire. (Source: @UkraineNow/85942)",
-        "Zaporizhzhia Oblast hosted three reactive UAV groups and two reactive drones over the right bank, with additional strike UAV group reported later. (Source: @eRadarrua/136140)"
+        "Reactive drones targeted Odesa oblast from the Black Sea and northern directions, with specific tracks near Chornomorske, Luzanivka, and Augustivka, indicating multi-axis approach to the port city. (Sources: @kpszsu/104684, @kpszsu/104653, @kpszsu/104669, @eRadarrua/136166, @eRadarrua/136180)",
+        "Mykolaiv oblast faced reactive drone activity near Parutyne and southern approaches, with drones heading northward toward the city and river crossings. (Sources: @eRadarrua/136166, @kpszsu/104680)",
+        "Zaporizhzhia city and outskirts were overflown by two reactive drones, while additional groups moved westward past Mykhailivka, maintaining pressure on the regional capital and industrial zone. (Sources: @eRadarrua/136150, @eRadarrua/136161, @eRadarrua/136180)",
+        "Russian launch sites in occupied Crimea (Gvardeyskoye) contributed to the mass"
       ]
-    },
-    "air_war": {
-      "points": [
-        "Overnight air attack featured at least 15+ Shahed/Geran-5 UAVs tracked across Ukraine: 2 to Vinnytsia, 1 from Chernihiv to Kyiv (Vyshhorod), 1 from Rivne to Volyn (Kamin-Kashyrskyi), 1 from Kyiv to Zhytomyr (Korosten), 1 from Zaporizhzhia to Dnipropetrovsk (Dnipro), 1 from Dnipropetrovsk to Kirovohrad (Oleksandriia), 1 from Kirovohrad to Vinnytsia (Haisyn). (Source: @mon1tor_ua/79613)",
-        "Four Kh-22/32 missiles launched from Bryansk Oblast: two toward Makariv/Borodianka, two over Chernihiv to Vyshhorod district; additional Kh-22/32 missiles reported toward Chernihiv district. (Source: @mon1tor_ua/79596)",
-        "Geran-5 impacts or targeting confirmed in Poltava (Shevchenkivskyi and Kyivskyi districts), Khmelnytskyi (city and Staraya Synyava area), Chernivtsi (city), Ivano-Frankivsk (city), with possible hit in Vinnytsia. (Source: @mon1tor_ua/79625)",
-        "Cross-border incursion: one Geran-5 from Volyn entered Polish airspace, prompting NATO air policing implications. (Source: @mon1tor_ua/79614)",
-        "Reactive UAV corridors extended deep into western Ukraine: Rivne to Dubrovytsia, Zhytomyr to Narodychi/Nova Borova, Kyiv to Chornobyl zone/Krasiatychi, Vinnytsia to Teplik/Pohrebyshche, Kirovohrad to Kompaniivka/Mala Vyska. (Source: @eRadarrua/136154)"
-      ]
-    },
-    "key_developments": [
-      "Massive multi-axis Russian air attack overnight with Shahed/Geran-5 UAVs and Kh-22/32 missiles targeting 15+ oblasts, including first strikes on Chernivtsi and Ivano-Frankivsk. (Source: @mon1tor_ua/79613)",
-      "Four Kh-22/32 missiles launched from Bryansk Oblast struck toward Chernihiv and Kyiv regions, with two heading to Makariv/Borodianka and two overflying Chernihiv to Vyshhorod. (Source: @mon1tor_ua/79596)",
-      "Confirmed Geran-5 impacts in Poltava (Shevchenkivskyi and Kyivskyi districts) with multiple missiles targeting the city throughout the night. (Source: @mon1tor_ua/79623)",
-      "Geran-5 drone from Volyn entered Polish airspace, marking a cross-border violation of NATO territory during the attack wave. (Source: @mon1tor_ua/79614)",
-      "Zelensky reports 30% increase in Russian strikes on Kherson after Oleshky humanitarian operation due to Russian weapon relocation during ceasefire. (Source: @UkraineNow/85942)",
-      "Contentious Zelensky-Trump call: Trump raised voice, cited claim that all young Ukrainian men are dead/wounded, referenced Elon Musk's alleged view Zelensky doesn't want peace. (Source: @UkraineNow/85921)",
-      "Germany confirms progress on new air defense deliveries for Ukraine from European and global partners per Foreign Minister Wadephul. (Source: @UkraineNow/85938)"
-    ],
-    "threat_assessment": "The scale and geographic breadth of tonight's Russian air assault — combining Kh-22/32 missiles from Bryansk with massed Geran-5 penetrations deep into western Ukraine — signals a deliberate escalation in both intensity and targeting scope. The first strikes on Chernivtsi and Ivano-Frankivsk, plus a drone crossing into Poland, demonstrate Russia's willingness to violate NATO airspace and expand the threat envelope beyond front-line regions. Simultaneous tracking of 15+ UAVs across multiple corridors suggests improved Russian launch coordination and saturation tactics designed to overwhelm Ukrainian air defense coverage. The 30% strike increase on Kherson post-ceasefire indicates Russia exploits humanitarian pauses for tactical repositioning.",
-    "regional_response": "Poland's air defense activation in response to the Geran-5 incursion from Volyn underscores NATO's direct exposure to spillover effects. Germany's confirmed progress on new air defense deliveries reflects accelerating European military support despite political uncertainties. The contentious Zelensky-Trump exchange reveals persistent friction in U.S.-Ukraine alignment on war termination terms, while Putin's G20 avoidance highlights Russian diplomatic isolation. Regional actors are likely to intensify air defense cooperation and border monitoring after tonight's cross-border violation.",
-    "intelligence_notes": "The use of Bryansk Oblast as a Kh-22/32 launch platform confirms continued Russian reliance on strategic aviation from sanctuary territory. Geran-5 penetration to Chernivtsi/Ivano-Frankivsk (400+ km from launch areas) indicates either extended-range variants or reduced Ukrainian air defense density in western sectors. Real-time tracking by multiple Ukrainian monitoring channels (eRadar, mon1tor, kpszsu) provides high-fidelity situational awareness but also reveals Russian corridor predictability. The simultaneous operation of 3+ reactive UAV groups over Zaporizhzhia suggests localized saturation attempts against specific infrastructure targets."
+    }
   },
   "missiles": 0,
-  "drones": 151,
+  "drones": 105,
   "kpszsu_timeline": [
     0,
     0,
@@ -348,19 +330,19 @@
     0,
     0,
     0,
-    1,
-    10,
+    0,
     5,
-    7,
-    7,
-    8,
+    12,
+    12,
+    12,
+    20,
+    15,
+    12,
+    3,
+    12,
+    14,
+    9,
     4,
-    11,
-    11,
-    15,
-    18,
-    15,
-    11,
-    2
+    5
   ]
 }
