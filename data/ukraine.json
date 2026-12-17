@@ -1,7 +1,7 @@
 {
   "conflict": "Ukraine-Russia War",
-  "updated_at": "2026-12-17T09:12:37.296104+00:00",
-  "message_count": 231,
+  "updated_at": "2026-12-17T13:12:51.290994+00:00",
+  "message_count": 221,
   "channels": [
     "eRadarrua",
     "kpszsu",
@@ -13,10 +13,6 @@
   "red_alerts_timeline": [
     0,
     0,
-    30,
-    30,
-    0,
-    0,
     0,
     30,
     0,
@@ -34,47 +30,51 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
+    61,
     0
   ],
   "combined_activity_timeline": [
-    11,
-    17,
-    5,
-    14,
-    31,
+    32,
+    7,
     8,
-    9,
     4,
-    2,
-    9,
+    4,
+    8,
     6,
     14,
     7,
     6,
-    12,
-    10,
+    13,
+    9,
     14,
     14,
     8,
     1,
     2,
-    7,
-    12,
-    4
+    6,
+    11,
+    6,
+    4,
+    10,
+    15,
+    9
   ],
   "messages_by_channel": {
-    "@eRadarrua": 55,
-    "@kpszsu": 124,
-    "@mon1tor_ua": 22,
-    "@UkraineNow": 23,
+    "@eRadarrua": 62,
+    "@kpszsu": 112,
+    "@mon1tor_ua": 18,
+    "@UkraineNow": 22,
     "@DeepStateUA": 7
   },
   "recent_post_urls": {
-    "eRadarrua": "https://t.me/eRadarrua/136642",
-    "kpszsu": "https://t.me/kpszsu/105709",
-    "mon1tor_ua": "https://t.me/mon1tor_ua/79690",
-    "UkraineNow": "https://t.me/UkraineNow/86033",
-    "DeepStateUA": "https://t.me/DeepStateUA/24264"
+    "eRadarrua": "https://t.me/eRadarrua/136690",
+    "kpszsu": "https://t.me/kpszsu/105743",
+    "mon1tor_ua": "https://t.me/mon1tor_ua/79692",
+    "UkraineNow": "https://t.me/UkraineNow/86039",
+    "DeepStateUA": "https://t.me/DeepStateUA/24265"
   },
   "cited_post_urls": {
     "kpszsu": "https://t.me/kpszsu/105695",
@@ -84,6 +84,127 @@
     "DeepStateUA": "https://t.me/DeepStateUA/24253"
   },
   "media": [
+    {
+      "post_url": "https://t.me/UkraineNow/86039",
+      "post_id": 86039,
+      "channel": "UkraineNow",
+      "ts": "2026-12-17T12:41:49+00:00"
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/136684",
+      "post_id": 136684,
+      "channel": "eRadarrua",
+      "ts": "2026-12-17T12:32:49+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/nDdrFLFncJE3LAbfBcNJI-Lh15JaLTeaxD7XxymRJw0E2vrznKMU-aohcY-YJlUdJ8tDjOixjtqNZywOXL1WyQQjJhHXxiBfIV_2XXNZhVvxr2UtYp_WE-bx6szHGBSmGj5Mk1TEZW1bfTsjF5ZMAfOLDhyU323UTyyLJKIUwcELZ5t1NmoDkIDOcwcoSHkPxq4HEepQgFu52wq1nsaCo6XY9KKXj-CoeolEjdFRaYS9hdCkOF3aFl0oBt3nI_1Izhw7L2xCxw3wmCkQVlNolCtzoCnddHVu2yGPCnWFMKr9iVBE8aijk4zgeQiRL5Wn2vKRKcAylIeUSCqPWm_9AA.jpg",
+      "companion_text_id": 136683
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/136683",
+      "post_id": 136683,
+      "channel": "eRadarrua",
+      "ts": "2026-12-17T12:31:53+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/Fhp4QLuu5FI1jMQUGgkZdb9AjlKqbwtAxgOLbWAFXKhTnf37M0biRdkYM5lazMOADDmaxd3dkGdZV8mdsLac17X7KE21V2ouBFM1nfCQC2LtZyDUOP496DDCQVfX0XTzzNRjkdFZy0oXs8GglGQS_i5yBFBzi7QXrzGXSP8KJHa3CObnWi8_Qq8C9alCGqftMmXhXihSYXkFgXwjpKzcSm74gj34JEcPTyZKyNmu1BeB776u_3DXGXwcXaCMdhtNbAgbPfU9bA5MEjBREzTPvTysGNoXwL4Uz_JyTGifErovyOYYzcoBh9fKpSDtGwCDY2YUX-Sjt7HrN_fyhG8swg.jpg",
+      "companion_text_id": 136684
+    },
+    {
+      "post_url": "https://t.me/UkraineNow/86038",
+      "post_id": 86038,
+      "channel": "UkraineNow",
+      "ts": "2026-12-17T12:00:29+00:00"
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/136665",
+      "post_id": 136665,
+      "channel": "eRadarrua",
+      "ts": "2026-12-17T11:58:02+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/aC8i2PEN_rl2iNm2WIe2Kx4psnBfn9RfVnR4bRQTm1em18xmgzVPz5ZUJJmXnBZEZiXA4tWwuwLwMEyRx8BfxeWcCGW8vSNo3o430kenhWn_nwrIofJdVq8ZbUO7ptq8mXZkIsT7CIHpQjOmZDejBtIpdkrTHLMiqyOedqEkWXlknGjvl_aa8d_uDGvSrRUaqFATiADm9SJBZA-hbTY51Zr99Z1JGqtVCPQmdhj8jmSPRY5Axha__tyZ7JUING9OwHT-FX7j1qnRWmBl2rJUXYnbSPvxJ30MEXGp6BGUAllhTDGkx2l3rd6l037htBd2l3W4guCHugDe-Nk3uD2SQw.jpg",
+      "companion_text_id": 136664
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/136662",
+      "post_id": 136662,
+      "channel": "eRadarrua",
+      "ts": "2026-12-17T11:35:44+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/QbZUaGfeYl2I6awHsXV5Lc-BagX_2uDwWqzWn6Ro9gFLaoaEUCB97Qk9YziPAf9klcoeNiOlYYdpkBdTcKzUsDANWpJdDhFn7Srlh_B5oZ2Z2jl00fqhT9r3UFuD_OnIBZY9Ym-YHbxamgCPTYEA2Q22kLthPC530MigH0ir_Ktd8tWQItj9iG8J0HdW7pqQoOSUFaiccp4jJhBFJmxyAZ2nDBm0K7KHciH4y3uxz0jAwcfqaJ2Fxzvl5leA-njJaaoX2pJuA8h5AtK8GzupS3-GUj_dhBE7mRn_o7WZsR0fVCXUMtq1VuSps2orhNrpgLh6Nef5MnsvQcETolT4Uw.jpg",
+      "companion_text_id": 136663
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/136661",
+      "post_id": 136661,
+      "channel": "eRadarrua",
+      "ts": "2026-12-17T11:34:31+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/JMKZPJJQsGt4j1VOIH9gItVK56nzPN1J7JbmxyUkF3BkDtY7FO7n5_wWRCh1KcZrMgvOqu8pgisHf6A7LL7vLPNRjyTB91SpVipGBxMu9aPOjXLShGoJHYvkLWckA7Z4GSdijxP6sBC4Jye30VIq-ZykCh7T6n6bjrHlM2Kq9e7doNFeCXaiMTiV79exyoBD4Vrr71nZ9U6BiP0o1M_vUQ4Sezcc4shNmvcYNo35X4vDiIP3RLNFxRfCJa4-SD8uej1d2MyPXLJ-Yjl4uvJeRjCKW96BckHKgg2k3wJSDzrGSnWuVs3GzRnXTmGoZ4uk9mwK5N0PImIvTCOS0Qhotg.jpg",
+      "companion_text_id": 136660
+    },
+    {
+      "post_url": "https://t.me/UkraineNow/86037",
+      "post_id": 86037,
+      "channel": "UkraineNow",
+      "ts": "2026-12-17T11:32:48+00:00"
+    },
+    {
+      "post_url": "https://t.me/DeepStateUA/24265",
+      "post_id": 24265,
+      "channel": "DeepStateUA",
+      "ts": "2026-12-17T10:47:39+00:00"
+    },
+    {
+      "post_url": "https://t.me/UkraineNow/86036",
+      "post_id": 86036,
+      "channel": "UkraineNow",
+      "ts": "2026-12-17T10:40:12+00:00"
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/136658",
+      "post_id": 136658,
+      "channel": "eRadarrua",
+      "ts": "2026-12-17T10:30:08+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/mb-79pcie4mWtkMbTHVmz9UTl0ULc_f_T59FZIkJLufFo83tnYiuZZ_4fNxH7MTlwnTYK-32jCC0TeXw9exmMZ6I0FnNeZ0iEaeDNLPDGu41ehZs3MkTiwiCUJUhdRqmVzpt49AUEfrZlbgaHcs8Uh-JL3Bb1rKJsLg0mBrshXS0AnGVSLZfc_w0ATxtgu8Wi9F4a1fWY0kI6C-zFQjobw0iONyMp22CVxhBTMxdmnkY275tpcHPH0nrHO8mGP0Z_SO6wO1B2SpWJZ_grudrlHmdwOOgCbJE2TUEwR_2rmtNauOw34LvSi5EF3kZqgWnuPEG4H5ijn3wEGbZkwhiDQ.jpg",
+      "companion_text_id": 136656
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/136656",
+      "post_id": 136656,
+      "channel": "eRadarrua",
+      "ts": "2026-12-17T10:27:47+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/JggEyr5tB-Kz7_H8wQwZeMJifrm9JmsjvnyYy0XvamlAi-QJv6C3vy_R_4kaZFlLQB_AvRQ9sor5Z9sRdfCFixUTu-07hzMH8rUwwk6Y__eLJIk2v-khGUj0ou_r1i7IIbP_P_Mi12SGwV1k_RngXdsjJ0W7V3J9pR7H2382hbNR95ncCx3RfYtTsjYR-poalYHsSTH9vkLBV-StBAOYERCA-JvrZ_kwmGa3ak4YZAaSMrllCozpsMRyKi6Sc-NKgGsW90Vt_Ohdt0oAxl2WLFVo2iufZ5seEK4XA8uaXcjgL_d7MHfHixjGR2hpbcS2ml9gu1wZOWIgmzPj9o8Cvg.jpg",
+      "companion_text_id": 136658
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/136651",
+      "post_id": 136651,
+      "channel": "eRadarrua",
+      "ts": "2026-12-17T10:12:40+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/Pe75TUwwOqTSK6D9P8JJ4SB7-r3010nCgU-1JWDxnWk6gWMBPyQbh6qMigz9pucap9ZhhheQgk8gq8U8V785mztbv5P-1tIeNAb6J_SH_iuNn6JmjpOVpWrIeFbRLY8aVCJ5tJ9vgldtDjaizbkUkcVTT9tXuG-HuZluMNJy90x0WkqFBJ43d0XAmdUMEOzWBkocMOUvfI3erSTb8XLaom82p0bOkoSt9rMxsMZYcbUB3UPojaYRS5iUnJHlVFVpnesdNbSqiXbiKTBEY3GOh-BAhBa_elZDVqs6teJkckFfITZsg9qTnE6p7GhY4lxbDwdjrImftIRad-vKB1Belw.jpg",
+      "companion_text_id": 136652
+    },
+    {
+      "post_url": "https://t.me/UkraineNow/86035",
+      "post_id": 86035,
+      "channel": "UkraineNow",
+      "ts": "2026-12-17T09:55:32+00:00"
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/136645",
+      "post_id": 136645,
+      "channel": "eRadarrua",
+      "ts": "2026-12-17T09:48:12+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/sLDqWrrjw4w_nqd76NkI-H62KhJMln7D5fRpGGbHA7P4EoKrD53ToHYysStFPISfFhgZI_eiOzBE4XhYE6vtVt_XV2EkIp5zxjUgYJLqOrsQXOb8moSMn6Qtdh2L_JZTyTd4-TJrukAv9sQ28PZRUHb38FAeJHjzzzJ_rfoR6p43F2rRrdmKJ8wcN5U_jzP-D71eUjlUu5RxR3jn9Ktz3WOCOsZ9oipboIt0G2lPUhxTk2besyqTvg7CbKl00tjy8bSeHTO32KF53nA__cte8yBo41o9VVDF9GaRTHsdXees_RBHNMOxVDZl5E15epkqGFvjj5ZBMmtFT0tuE9s8_g.jpg"
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/136644",
+      "post_id": 136644,
+      "channel": "eRadarrua",
+      "ts": "2026-12-17T09:46:56+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/uFV2FbMSHCxmSyFIw4H3QV1EifR61bnSaNz1SessOkZfePFs3SZDUDD_zZabrXVGbxoNghMPHLzkE3h-WzazGLA9S3ao66pfRGaHy9fmDL0-zkC1_0HmWJoEj3SLvZtmn4EM2urgqFHXXGxFqNw2jhv6iU8LMf2u1eQOY-T97cPHkvwDI4KIiDh-MBHtG_qTqZuDSttKUDOnhLrjDoyCYArSjqQHZd-YI6QyUjLFlcqMfnpTHRU84eegELJCHRu6-i4Qa-0BteCX-ZEb6LbLYvUdM6HQX6DtperZqrJjUHliDEttOPPWGH7upTFGLMILtcaGpH5VY1cHArSaiHRQjA.jpg",
+      "companion_text_id": 136645
+    },
+    {
+      "post_url": "https://t.me/UkraineNow/86034",
+      "post_id": 86034,
+      "channel": "UkraineNow",
+      "ts": "2026-12-17T09:25:19+00:00"
+    },
     {
       "post_url": "https://t.me/UkraineNow/86033",
       "post_id": 86033,
@@ -101,155 +222,34 @@
       "post_id": 86031,
       "channel": "UkraineNow",
       "ts": "2026-12-17T07:34:44+00:00"
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/136631",
-      "post_id": 136631,
-      "channel": "eRadarrua",
-      "ts": "2026-12-17T06:59:01+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/hVaP4WyicQRtKZpFHghEtFPQ5FDqE2G95e-gnUGp7XelrJLXxGy7B6imTkW_EVVTW0M1uWndBCGlSRJAQ-MDQiu_UioxAIBnHyX4HPgFPkhge0oEJ24sT_Hl_H0g2GsNeBp2RPtdn8TlM2Rc7UxVIsZzGKEkvmkoLKSHE3IeaO-dG0H5DZB61rlWb7TzokYek95i01NUC5RhrdAeL33IqCiA-6zpobzS5wPLkzNewfnrLLaKWs5iFMs923YOn2XXArGZ6hosdyU9KEZA9IN57bBtL6VB83FPojCnA3dAm0e5POditee9HcWoWBt3U2gT1fvSAvIYl-tZZlH0mnJEdA.jpg",
-      "companion_text_id": 136630
-    },
-    {
-      "post_url": "https://t.me/kpszsu/105695",
-      "post_id": 105695,
-      "channel": "kpszsu",
-      "ts": "2026-12-17T06:27:59+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/mPmdDO4asbJPGo5FU7fBBllxduU2gyKuyQ7iARrdK_FDs5yJP21tc9-i8cQBqPg_Re4TyJ90ztkjg6prd2mfzxa9nq4TtsvavDiLSsv-cRx0ZbmfhnF5O718AuxxNklG732o2w4bxrLX70tfEp1xL4ReYSgi6TwYudXwK6fTEgpnufnbarEKzD0BVJgq68r0VZhMRktfEJ1LiorKUb38vtWWRnykutKh4Saw9IEdcwzO0q8CaY11vokMfP1tIW-Vj6ywvO-0ry7_8WtC1GmEthJnvcHfHfolDSe8xX7buZ_PTXjcdYcZ3IX3dinoFa_BGDrymr7soqmsdhfe8KRoPA.jpg",
-      "companion_text_id": 105694
-    },
-    {
-      "post_url": "https://t.me/UkraineNow/86027",
-      "post_id": 86027,
-      "channel": "UkraineNow",
-      "ts": "2026-12-17T06:26:11+00:00"
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/136627",
-      "post_id": 136627,
-      "channel": "eRadarrua",
-      "ts": "2026-12-17T02:14:46+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/gi_raSc93iULzCRZOW8PWiz_j3o0UdSlUCiJqt-auS5Nxw2KuexshTGYK_pd3xOZ4jue7fRVpuCguzjaZQ5HdWD1nVkGxosrw38fap-V1KGxwMksxMdWrGEimmV0tJo8ZJ_s4rFZlspJ7MuK72ggQgSSK1C5IwJlIFdDjfD3xv9eDpfzTdHQKZdvwqQix2Hd23WttrI-bXUFHPKmHZmMBNPA1A2ko9TX02NiatVykwLGutYh1fec8-iKHKPRmE9qiECll5-Xuu2hReNYDS1YA9XoYctnVz6A-mcFlnehl723DfcnEWe48ewhprOVVhBmfDuddl94vhufgRI_hbHA8A.jpg",
-      "companion_text_id": 136628
-    },
-    {
-      "post_url": "https://t.me/DeepStateUA/24264",
-      "post_id": 24264,
-      "channel": "DeepStateUA",
-      "ts": "2026-12-16T22:41:02+00:00"
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/136617",
-      "post_id": 136617,
-      "channel": "eRadarrua",
-      "ts": "2026-12-16T21:31:24+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/csH5M9A9JIqSrtNiHqEXY1styxH59ZNA1DBJ1TZd4PFnGFcDlg7hSCwoVIukk5EAc7MBXyBEwxk7KgITFqSYg7WZHtA5oC5YMQRSr1_R_p28KwWc8jFNgG8-V9Kd_t5CDCE7i2O6Z_L3Rt1_chcRtmaCMVz086fbrDRSsbQty3K1BZhy7wxYz9i6GpsQYwgYe-LmG0oc8abS5QHeFf1F2mof8_484sx3QuadKFpZDuTEVUv6jtuixhsU-qbTgjlEhbYapXQAIl_h1HnFdwKpH9IdsmzCKO9bKSCnkv7gyyeOrJa4JDmNS2t2kknInzf3Gzs_VuO4h5JRKPLFxS-vuQ.jpg",
-      "companion_text_id": 136616
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/136601",
-      "post_id": 136601,
-      "channel": "eRadarrua",
-      "ts": "2026-12-16T20:04:42+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/lWYsa9hMRwGemjuyDkcKwTnYu5wSGWBp0VQFPlTkK011_kKSLTX23-It3ouaehSA8UggK1pTmtJFW1WcIubP8NI7lzuUYFb5uk3oS2WCdJL9VCmBkq6DIcnpEPje3si0croMn6eZ8J6LOUf4-8qvZOlVheLmpQDIKz4LzGPnYcvq74eQxEUmnQDmx-Qt2HPJtgKlufKyL5nlCrod-kCsZ880JAeISrldbwvL44QrPwijOU-2UfXrJxo-eONDULTO3yjPiIW_n-GFonbcd4_ymgxfRBWntETV2pkIbzkTIE2a5clKrDIF1Um_nQBxOMhMIzbFPh193CcV4y_Jor0DJQ.jpg",
-      "companion_text_id": 136600
-    },
-    {
-      "post_url": "https://t.me/UkraineNow/86024",
-      "post_id": 86024,
-      "channel": "UkraineNow",
-      "ts": "2026-12-16T19:49:53+00:00"
-    },
-    {
-      "post_url": "https://t.me/DeepStateUA/24263",
-      "post_id": 24263,
-      "channel": "DeepStateUA",
-      "ts": "2026-12-16T19:25:08+00:00"
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/136595",
-      "post_id": 136595,
-      "channel": "eRadarrua",
-      "ts": "2026-12-16T18:50:50+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/Me8MF00QRY841wvsknapms42kjFazW7-FlCwwp4TazGk2mRBMdIVEjBPFRDWyRY38khAJs8SDaJcacEn2Qp3dO3FGNK1MZEZfRxSPwk31OYl2R826XL2hRzZ5vDMZ-wFsDjS4S5bYgdDhjbqsj6bAQKjXeZoeoGUvbA46ffooOt80Z8-kGrnqKGxMLg063X7_xfYgcU7r8qu0E35qga9X410Vhh4oYGDgumcEKuat8GX7qAEJm5DhYi5yxvQsODKW5ITKklwcu1XpXI_7d6dEu9dc4nvvEeV0fONQLLGno-S76_Smc-EG_EpTQw0XKSUPZP57I6LCLiESetjUrkn3A.jpg",
-      "companion_text_id": 136593
-    },
-    {
-      "post_url": "https://t.me/UkraineNow/86023",
-      "post_id": 86023,
-      "channel": "UkraineNow",
-      "ts": "2026-12-16T18:50:12+00:00"
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/136594",
-      "post_id": 136594,
-      "channel": "eRadarrua",
-      "ts": "2026-12-16T18:49:17+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/f_451pnwOt1dbbjzt14V5X7q_YGPM_vObtss4TwNS1sFB-SRI73La17Sm0ZQjowTPRUB5OKWJwQO5yAgi4FTBGUBc_zwv8iocDeJPq54wR_PRjevBvUtVjyCCJ696XcZpBq9WS7ujLrpz9FC0sYO6erdfQLBsYtmmyezP1Q5f4IMYKXQAV_mHNnbe3V5YD5q7Ugd9KFuCjXe4rPjeqLPrjGT1kWPjENtrB6uSbp-F45G7kB8S49HiohWj4ujN6jv9TcIh1TQYk9QmWPNujyWwTsKmrArYDdGKb1DC-QVmjnlYwmnQnYXSe5vR5w1ypKc3l6rPUdP5SZUWMVU_mPi_A.jpg",
-      "companion_text_id": 136593
-    },
-    {
-      "post_url": "https://t.me/DeepStateUA/24262",
-      "post_id": 24262,
-      "channel": "DeepStateUA",
-      "ts": "2026-12-16T18:24:00+00:00"
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/136593",
-      "post_id": 136593,
-      "channel": "eRadarrua",
-      "ts": "2026-12-16T18:22:32+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/tbYkCD2rjI1K7vII9T-_KEvqGFu9ic0uDvec-cdH-NnbtuiAVcL9QfjtzavMzrOg2v416fkKsEQJlN52VAzhK6DsvnXNtEZDvz7ucqZyTymKRVu1di0cXMrFlrAP9oViremTb0BghLZYv8tPnaaagprrWEa27pzmO5iPB0ncWOHp9m3InhMYvCtl53lb_5n0KLk4xunjvEIyaFiJDKu8XEvfVRStsLQjvnhcCQKW77Eb-nt_2ku5pg8bEZqc8U2dCEIVnnFc8h_OUf-at1zuxBfTv5klY86r8zvSwp8GduHHWKlvNbn0xqLlfWk8wBoPd91K6UIYEAzWfl-POCuFAg.jpg",
-      "companion_text_id": 136595
-    },
-    {
-      "post_url": "https://t.me/UkraineNow/86021",
-      "post_id": 86021,
-      "channel": "UkraineNow",
-      "ts": "2026-12-16T18:12:33+00:00"
-    },
-    {
-      "post_url": "https://t.me/UkraineNow/86020",
-      "post_id": 86020,
-      "channel": "UkraineNow",
-      "ts": "2026-12-16T16:05:46+00:00"
-    },
-    {
-      "post_url": "https://t.me/DeepStateUA/24261",
-      "post_id": 24261,
-      "channel": "DeepStateUA",
-      "ts": "2026-12-16T16:05:11+00:00"
     }
   ],
   "post_images": {
-    "eRadarrua/136627": "data/media/eRadarrua_136627.jpg",
-    "eRadarrua/136628": "data/media/eRadarrua_136627.jpg",
+    "eRadarrua/136683": "data/media/eRadarrua_136683.jpg",
+    "eRadarrua/136684": "data/media/eRadarrua_136684.jpg",
+    "eRadarrua/136651": "data/media/eRadarrua_136651.jpg",
+    "eRadarrua/136652": "data/media/eRadarrua_136651.jpg",
+    "eRadarrua/136656": "data/media/eRadarrua_136656.jpg",
+    "eRadarrua/136658": "data/media/eRadarrua_136658.jpg",
+    "eRadarrua/136661": "data/media/eRadarrua_136661.jpg",
+    "eRadarrua/136660": "data/media/eRadarrua_136661.jpg",
+    "eRadarrua/136662": "data/media/eRadarrua_136662.jpg",
+    "eRadarrua/136663": "data/media/eRadarrua_136662.jpg",
+    "eRadarrua/136665": "data/media/eRadarrua_136665.jpg",
+    "eRadarrua/136664": "data/media/eRadarrua_136665.jpg",
     "eRadarrua/136631": "data/media/eRadarrua_136631.jpg",
     "eRadarrua/136630": "data/media/eRadarrua_136631.jpg",
-    "eRadarrua/136601": "data/media/eRadarrua_136601.jpg",
-    "eRadarrua/136600": "data/media/eRadarrua_136601.jpg",
+    "eRadarrua/136644": "data/media/eRadarrua_136644.jpg",
+    "eRadarrua/136645": "data/media/eRadarrua_136645.jpg",
     "eRadarrua/136617": "data/media/eRadarrua_136617.jpg",
     "eRadarrua/136616": "data/media/eRadarrua_136617.jpg",
-    "eRadarrua/136582": "data/media/eRadarrua_136582.jpg",
-    "eRadarrua/136580": "data/media/eRadarrua_136582.jpg",
-    "eRadarrua/136587": "data/media/eRadarrua_136587.jpg",
-    "eRadarrua/136586": "data/media/eRadarrua_136587.jpg",
+    "eRadarrua/136627": "data/media/eRadarrua_136627.jpg",
+    "eRadarrua/136628": "data/media/eRadarrua_136627.jpg",
     "eRadarrua/136593": "data/media/eRadarrua_136593.jpg",
-    "eRadarrua/136595": "data/media/eRadarrua_136595.jpg",
+    "eRadarrua/136592": "data/media/eRadarrua_136593.jpg",
     "eRadarrua/136594": "data/media/eRadarrua_136594.jpg",
-    "eRadarrua/136541": "data/media/eRadarrua_136541.jpg",
-    "eRadarrua/136542": "data/media/eRadarrua_136541.jpg",
-    "eRadarrua/136546": "data/media/eRadarrua_136546.jpg",
-    "eRadarrua/136545": "data/media/eRadarrua_136546.jpg",
-    "eRadarrua/136550": "data/media/eRadarrua_136550.jpg",
-    "eRadarrua/136549": "data/media/eRadarrua_136550.jpg",
-    "eRadarrua/136554": "data/media/eRadarrua_136554.jpg",
-    "eRadarrua/136555": "data/media/eRadarrua_136554.jpg",
-    "eRadarrua/136556": "data/media/eRadarrua_136556.jpg",
-    "eRadarrua/136524": "data/media/eRadarrua_136524.jpg",
-    "eRadarrua/136525": "data/media/eRadarrua_136524.jpg",
     "kpszsu/105695": "data/media/kpszsu_105695.jpg",
-    "kpszsu/105694": "data/media/kpszsu_105695.jpg"
+    "kpszsu/105693": "data/media/kpszsu_105695.jpg"
   },
   "summary": "Russia launched a massive overnight drone attack with 152 strike UAVs, of which 105 were intercepted, while Ukraine conducted its second major prisoner exchange returning 502 personnel including Mariupol defenders. Ukrainian forces struck a critical Russian railway traction substation in Ryazan, disrupting military logistics. Ballistic missile threats from Bryansk region and widespread drone incursions across northern, central, and southern Ukraine indicate high operational tempo.",
   "key_points": [
@@ -338,18 +338,15 @@
     "regional_response": "Lithuania pledged over €1 billion military aid since 2022 and commits 0.25% GDP annually. Finland investing €76 million in border drone countermeasure system and discussing cooperation with Ukraine. US Congressional Democrats propose suspending SpaceX funding over Starlink restrictions in Ukraine. Bulgaria opposes EU tourist visa ban on Russians citing economic damage and civil society isolation concerns. EU Commission investing €1 billion in European defense R&D. These responses show fragmented but ongoing support with emerging political friction over Ukraine assistance.",
     "intelligence_notes": "Ukrainian military testing veteran-developed smart scope for accurate covered firing via Brave1 program. Russian MoD halted procurement of MM-25 (Multicam) camouflage introduced June 2025, suggesting supply chain or standardization issues. DeepState mapping reveals Russian information operations inflating territorial claims by ~880 km² grey zone. Nova Poshta's 2027 boat/pontoon investment indicates long-term expectation of bridge destruction. Azov captivity situation highlights Russian selective release policy. Chornobyl exclusion zone used as drone ingress corridor suggests Russian exploitation of radiation zone for penetration."
   },
+  "stale_summary": true,
   "missiles": 0,
   "drones": 152,
   "kpszsu_timeline": [
-    6,
     7,
+    3,
     1,
-    7,
-    7,
-    4,
     2,
-    2,
-    2,
+    3,
     3,
     1,
     7,
@@ -357,13 +354,17 @@
     5,
     12,
     8,
-    12,
-    11,
+    13,
+    10,
     8,
     1,
     2,
-    4,
     3,
+    2,
+    3,
+    1,
+    3,
+    5,
     1
   ]
 }
