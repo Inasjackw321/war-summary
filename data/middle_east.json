@@ -1,7 +1,7 @@
 {
   "conflict": "Middle-East War",
-  "updated_at": "2026-12-26T02:29:20.620505+00:00",
-  "message_count": 222,
+  "updated_at": "2026-12-26T05:15:02.493518+00:00",
+  "message_count": 223,
   "channels": [
     "N12chat",
     "manniefabian",
@@ -40,33 +40,33 @@
     0
   ],
   "combined_activity_timeline": [
-    1,
-    1,
     3,
-    4,
-    13,
-    6,
-    16,
-    15,
-    11,
-    21,
-    11,
-    8,
     12,
-    7,
-    6,
+    8,
+    10,
     21,
-    13,
+    11,
+    20,
+    12,
+    6,
+    14,
+    6,
+    6,
+    20,
+    14,
     9,
+    11,
     10,
     12,
-    9,
-    5,
+    2,
+    7,
     4,
-    4
+    3,
+    1,
+    1
   ],
   "messages_by_channel": {
-    "@N12chat": 104,
+    "@N12chat": 105,
     "@manniefabian": 5,
     "@yediotnews25": 18,
     "@amitsegal": 5,
@@ -75,7 +75,7 @@
     "@redlinkleb": 20
   },
   "recent_post_urls": {
-    "N12chat": "https://t.me/N12chat/241353",
+    "N12chat": "https://t.me/N12chat/241358",
     "manniefabian": "https://t.me/manniefabian/59853",
     "yediotnews25": "https://t.me/yediotnews25/140542",
     "amitsegal": "https://t.me/amitsegal/69040",
@@ -93,6 +93,30 @@
     "redlinkleb": "https://t.me/redlinkleb/59359"
   },
   "media": [
+    {
+      "post_url": "https://t.me/N12chat/241358",
+      "post_id": 241358,
+      "channel": "N12chat",
+      "ts": "2026-12-26T04:18:17+00:00"
+    },
+    {
+      "post_url": "https://t.me/N12chat/241357",
+      "post_id": 241357,
+      "channel": "N12chat",
+      "ts": "2026-12-26T03:44:19+00:00"
+    },
+    {
+      "post_url": "https://t.me/N12chat/241355",
+      "post_id": 241355,
+      "channel": "N12chat",
+      "ts": "2026-12-26T03:13:32+00:00"
+    },
+    {
+      "post_url": "https://t.me/N12chat/241354",
+      "post_id": 241354,
+      "channel": "N12chat",
+      "ts": "2026-12-26T02:25:55+00:00"
+    },
     {
       "post_url": "https://t.me/Faytuks_Network/11413",
       "post_id": 11413,
@@ -196,30 +220,6 @@
       "post_id": 59355,
       "channel": "redlinkleb",
       "ts": "2026-12-25T19:17:19+00:00"
-    },
-    {
-      "post_url": "https://t.me/redlinkleb/59354",
-      "post_id": 59354,
-      "channel": "redlinkleb",
-      "ts": "2026-12-25T19:08:06+00:00"
-    },
-    {
-      "post_url": "https://t.me/redlinkleb/59353",
-      "post_id": 59353,
-      "channel": "redlinkleb",
-      "ts": "2026-12-25T18:01:07+00:00"
-    },
-    {
-      "post_url": "https://t.me/redlinkleb/59351",
-      "post_id": 59351,
-      "channel": "redlinkleb",
-      "ts": "2026-12-25T17:51:57+00:00"
-    },
-    {
-      "post_url": "https://t.me/redlinkleb/59350",
-      "post_id": 59350,
-      "channel": "redlinkleb",
-      "ts": "2026-12-25T17:50:12+00:00"
     }
   ],
   "post_images": {
@@ -306,5 +306,6 @@
     "key_developments": [
       "K"
     ]
-  }
+  },
+  "stale_summary": true
 }
