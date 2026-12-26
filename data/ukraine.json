@@ -1,7 +1,7 @@
 {
   "conflict": "Ukraine-Russia War",
-  "updated_at": "2026-12-26T05:25:07.334932+00:00",
-  "message_count": 156,
+  "updated_at": "2026-12-26T09:27:25.263281+00:00",
+  "message_count": 207,
   "channels": [
     "eRadarrua",
     "kpszsu",
@@ -9,7 +9,7 @@
     "UkraineNow",
     "DeepStateUA"
   ],
-  "red_alerts": 52,
+  "red_alerts": 73,
   "red_alerts_timeline": [
     0,
     0,
@@ -22,13 +22,13 @@
     0,
     0,
     0,
+    24,
+    24,
+    24,
     0,
     0,
     0,
     0,
-    17,
-    17,
-    17,
     0,
     0,
     0,
@@ -37,10 +37,6 @@
     0
   ],
   "combined_activity_timeline": [
-    2,
-    2,
-    3,
-    3,
     3,
     4,
     4,
@@ -49,32 +45,36 @@
     2,
     2,
     1,
-    4,
+    5,
     3,
-    4,
     3,
-    20,
-    23,
+    3,
+    22,
+    21,
+    15,
     13,
-    16,
+    7,
     8,
     9,
-    11,
-    11
+    14,
+    12,
+    17,
+    19,
+    15
   ],
   "messages_by_channel": {
-    "@eRadarrua": 38,
-    "@kpszsu": 83,
+    "@eRadarrua": 48,
+    "@kpszsu": 127,
     "@mon1tor_ua": 11,
-    "@UkraineNow": 19,
-    "@DeepStateUA": 5
+    "@UkraineNow": 15,
+    "@DeepStateUA": 6
   },
   "recent_post_urls": {
-    "eRadarrua": "https://t.me/eRadarrua/137902",
-    "kpszsu": "https://t.me/kpszsu/107563",
+    "eRadarrua": "https://t.me/eRadarrua/137928",
+    "kpszsu": "https://t.me/kpszsu/107626",
     "mon1tor_ua": "https://t.me/mon1tor_ua/79864",
-    "UkraineNow": "https://t.me/UkraineNow/86202",
-    "DeepStateUA": "https://t.me/DeepStateUA/24325"
+    "UkraineNow": "https://t.me/UkraineNow/86204",
+    "DeepStateUA": "https://t.me/DeepStateUA/24326"
   },
   "cited_post_urls": {
     "UkraineNow": "https://t.me/UkraineNow/86157",
@@ -83,6 +83,44 @@
     "kpszsu": "https://t.me/kpszsu/107441"
   },
   "media": [
+    {
+      "post_url": "https://t.me/eRadarrua/137928",
+      "post_id": 137928,
+      "channel": "eRadarrua",
+      "ts": "2026-12-26T09:09:03+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/KryfoZpf5jrW6ikaJiNho7-jmGStkB0HTbcmq8aln994D43VS4KNWK8H1gZTqxO2o74bxiHJK4VKurQXk5TQIcMtfXsvxdDVxnn7ruMmE-mmYhJTNhwdaAoj96TC8MwT9Ab_A9lLUFeBaVAI1lgShUS2Mi5jAScJtCFwjywS0QcONkr7jpQk0tY7l1-0DKCs7QFRsqoDBYRNnk9Fsiv4w7IJPybGEgDFSo1ogMLfJL7l6WpE0s483350wVBe1L6BqJCb1T0w6OKh0uuetW0v_RNaX9kgT0YYibHoOzVXu3uBw3Jc7gXpI1gj5COTZvcbw4L6OBwjTd1VCuigMmAEAA.jpg",
+      "companion_text_id": 137927
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/137926",
+      "post_id": 137926,
+      "channel": "eRadarrua",
+      "ts": "2026-12-26T09:02:19+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/PnUnQPRVP4gOGCv4Brd9AxGXcyHOmRC3v5Zd0Q8gMlCVHg82xe9KJDFwsN_iaNsYxU7QvuvfCwstklZcYFOnP2-G_7ko58krcpOAJaGzCsfb0ql4ythsiqOCTNwGrPUljMNXlX3CUhFFyQSc5A_FcA-qnIOPcJW2kaxCo5yRRWPp8lqaBcKDFsu8HTDVsCHZuu_qsHiEcCbYtzQ5mtuTXK_lBCoqrqHd6dNNhjWWwWGmjpOFJBE1kP0DOwne1Elso_1GTJRKTu1n_wNts3wLY2eS5rfObvi4BxXZSuvxA1eLyB1uMe_0AwGScl3p2kov_6hmCu6hR7rgU0aCMIROSQ.jpg",
+      "companion_text_id": 137925
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/137909",
+      "post_id": 137909,
+      "channel": "eRadarrua",
+      "ts": "2026-12-26T06:59:01+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/m6pD8fYj2fPpF5A3gOpmdQnzxSwQrJgpGtSISU8oT7YLkAFH7AsE_38BwzBFvtyFVkBRE6adNClJy5R8R2bm963QXPZ4x_sfx_tfsPLI74knypKeAT6ssnpW8S2PaMwkmPCFfPFlmj9DZygSlOC_vtJhIpeR-mYdchbvafxu-Kvp2BEaLlCjseyeXF2QFrtga2KlwSDSzzgGwfrs1svsyAuQVTXoZOvZLRzfZDtSTQXr-f3kR-ni7Klo2aR_Cskz8ipau8cUSzUZyIKOL55VJ01OPpl_2rbdQXeil9Dy5BvTI-hWMY0MVg9TyCiytNTnwTb9qWia8RGxCuQGRne31A.jpg",
+      "companion_text_id": 137907
+    },
+    {
+      "post_url": "https://t.me/UkraineNow/86203",
+      "post_id": 86203,
+      "channel": "UkraineNow",
+      "ts": "2026-12-26T06:49:43+00:00"
+    },
+    {
+      "post_url": "https://t.me/kpszsu/107587",
+      "post_id": 107587,
+      "channel": "kpszsu",
+      "ts": "2026-12-26T06:41:28+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/BFD8IYOm45LgHVA6LJFHEj4mpNo2kTQ0jkLzuAQ55G-zHVlrfHRPAoMMPbF4PlCrWKkJ-TA2hMPm0PDjQlz_F7jO-uNWT6Wuz7VOWvo7euupHmzG52fvm3mkrBM1jClW8xxU6f36iJSPMOtt7lUpA-470TG3LFIhnzkAU6R7jMqll3fw6N4X_i6bHBj2TrYXNNbITSmuccjVADzHEcEg7XSypJICT7ythKoX8y0RrJmUh6IPzRTUjdXNk5p3h2vrsC2smmxZciUfOYtvpkAtVBjA1ng6aOc99VUxR17TkFCxChv1SqDmKigLRPG2JO7hgdQVt44uRhL-CiCKe435yA.jpg",
+      "companion_text_id": 107586
+    },
     {
       "post_url": "https://t.me/eRadarrua/137845",
       "post_id": 137845,
@@ -188,48 +226,15 @@
       "ts": "2026-12-25T11:33:51+00:00",
       "cdn_url": "https://cdn4.telesco.pe/file/Btu6u5xqnxV0KbInQdxh3D6Ck8p_HhtudOVakzkG8HHKYrmBhj5u0nNhCiSxtJvU1mqeJLQMrW7lIXKG_ZGsmpnDxPKAMXh7uzjwOQsHC30gi56r4jQpD7p1hbbd419rJ8RwjR34wUd8MJa3P2HHgOpwjQ1Jpmmec-a2eXr7eyL8_XbjSz_l6V9QHBQYMSfvhwxkaMXMxbf7WhMVdOVXsp2INX32PmuyLz2tjNQ1WkJKzWwkw8MUfNEvjpRdDuSayw7TsoH4DIzGEh0ZX0bWY7Ejr7CQszBrHUIe63DIwFOfGlxQYZkgTn2eYO_Y9msrsVsljdN8XmR8_J0jI9b0Vg.jpg",
       "companion_text_id": 137828
-    },
-    {
-      "post_url": "https://t.me/DeepStateUA/24323",
-      "post_id": 24323,
-      "channel": "DeepStateUA",
-      "ts": "2026-12-25T11:32:01+00:00"
-    },
-    {
-      "post_url": "https://t.me/DeepStateUA/24322",
-      "post_id": 24322,
-      "channel": "DeepStateUA",
-      "ts": "2026-12-25T10:31:06+00:00"
-    },
-    {
-      "post_url": "https://t.me/DeepStateUA/24321",
-      "post_id": 24321,
-      "channel": "DeepStateUA",
-      "ts": "2026-12-25T10:07:36+00:00"
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/137824",
-      "post_id": 137824,
-      "channel": "eRadarrua",
-      "ts": "2026-12-25T08:57:11+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/hdPSLXvcd9735TRBiHEMTQI7mb9C7mYPhrV1b6NnS3k8N7V-yFom5LFrT3sgD4i_Kgv4C91vuUsA6U5FGY4paYlja6UCva0C0s6cdIGEVqnMhjc2h1X91nrbfapd-RiMTNvQ7JfXzd-b9VzPWJgGsfUKuOsIA9mImC9XoXgtK60g3Ju-d6hmkPN8u5vHv81nGUsLmzgdV_Yl8BvizejDwBnsvE-mUW2Kr9oOxTEUtgUgCorW3s9dKCOzr8j7qAY4b1ijbbLlKRJe4yZ3K91uiPFyCnnD15Cwf9Vwwt4urwiYDhMfg0pRy1HsH0zHTjECaf62iZwjb1fuk82i5coQoA.jpg",
-      "companion_text_id": 137823
-    },
-    {
-      "post_url": "https://t.me/UkraineNow/86179",
-      "post_id": 86179,
-      "channel": "UkraineNow",
-      "ts": "2026-12-25T07:32:12+00:00"
     }
   ],
   "post_images": {
-    "eRadarrua/137843": "data/media/eRadarrua_137843.jpg",
-    "eRadarrua/137844": "data/media/eRadarrua_137843.jpg",
-    "eRadarrua/137845": "data/media/eRadarrua_137845.jpg",
-    "eRadarrua/137822": "data/media/eRadarrua_137822.jpg",
-    "eRadarrua/137821": "data/media/eRadarrua_137821.jpg",
-    "eRadarrua/137824": "data/media/eRadarrua_137824.jpg",
-    "eRadarrua/137823": "data/media/eRadarrua_137824.jpg",
+    "eRadarrua/137909": "data/media/eRadarrua_137909.jpg",
+    "eRadarrua/137907": "data/media/eRadarrua_137909.jpg",
+    "eRadarrua/137926": "data/media/eRadarrua_137926.jpg",
+    "eRadarrua/137925": "data/media/eRadarrua_137926.jpg",
+    "eRadarrua/137928": "data/media/eRadarrua_137928.jpg",
+    "eRadarrua/137927": "data/media/eRadarrua_137928.jpg",
     "eRadarrua/137829": "data/media/eRadarrua_137829.jpg",
     "eRadarrua/137828": "data/media/eRadarrua_137829.jpg",
     "eRadarrua/137830": "data/media/eRadarrua_137830.jpg",
@@ -238,7 +243,12 @@
     "eRadarrua/137837": "data/media/eRadarrua_137837.jpg",
     "eRadarrua/137838": "data/media/eRadarrua_137838.jpg",
     "eRadarrua/137841": "data/media/eRadarrua_137841.jpg",
-    "eRadarrua/137839": "data/media/eRadarrua_137841.jpg"
+    "eRadarrua/137839": "data/media/eRadarrua_137841.jpg",
+    "eRadarrua/137843": "data/media/eRadarrua_137843.jpg",
+    "eRadarrua/137844": "data/media/eRadarrua_137843.jpg",
+    "eRadarrua/137845": "data/media/eRadarrua_137845.jpg",
+    "kpszsu/107587": "data/media/kpszsu_107587.jpg",
+    "kpszsu/107586": "data/media/kpszsu_107587.jpg"
   },
   "summary": "Deep State confirmed a massive Russian mechanized assault in Zaporizhzhia region involving about 30 tanks and about 10 armored vehicles with infantry, despite the announced Christmas ceasefire. The General Staff reported 4,033 kamikaze drones and 665 shellings of Ukrainian positions and settlements over the past day, and Russian forces struck critical infrastructure in Kramatorsk, leaving the city fully de-energized. Deep State reported systematic enemy violations of the silence regime, including a reported strike on a humanitarian convoy in Beryslav, Kherson region, with the highest violation activity in the south.",
   "key_points": [
@@ -319,13 +329,9 @@
   },
   "stale_summary": true,
   "missiles": 0,
-  "drones": 52,
+  "drones": 73,
   "kpszsu_timeline": [
     0,
-    0,
-    0,
-    0,
-    0,
     1,
     1,
     0,
@@ -337,13 +343,17 @@
     0,
     0,
     0,
+    10,
+    14,
     9,
-    15,
+    10,
+    7,
     8,
+    10,
     12,
-    8,
-    9,
     11,
-    9
+    12,
+    14,
+    8
   ]
 }
