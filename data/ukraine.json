@@ -1,7 +1,7 @@
 {
   "conflict": "Ukraine-Russia War",
-  "updated_at": "2026-12-27T14:16:49.029470+00:00",
-  "message_count": 276,
+  "updated_at": "2026-12-27T17:19:43.268657+00:00",
+  "message_count": 258,
   "channels": [
     "eRadarrua",
     "kpszsu",
@@ -9,15 +9,12 @@
     "UkraineNow",
     "DeepStateUA"
   ],
-  "red_alerts": 229,
+  "red_alerts": 161,
   "red_alerts_timeline": [
-    29,
-    29,
-    29,
-    29,
     0,
     0,
-    86,
+    0,
+    80,
     0,
     0,
     0,
@@ -29,51 +26,54 @@
     0,
     0,
     0,
-    29,
+    27,
     0,
     0,
     0,
     0,
-    0
+    0,
+    0,
+    0,
+    54
   ],
   "combined_activity_timeline": [
+    1,
+    4,
+    6,
+    12,
+    6,
+    1,
+    0,
+    0,
+    2,
+    1,
     4,
     7,
-    5,
-    8,
-    10,
-    7,
-    20,
-    8,
-    3,
-    6,
-    6,
-    8,
-    5,
-    4,
-    7,
-    12,
-    12,
-    24,
+    13,
+    13,
     25,
+    23,
+    21,
+    13,
+    18,
+    19,
     22,
-    12,
-    18,
-    18,
-    25
+    15,
+    17,
+    15
   ],
   "messages_by_channel": {
-    "@eRadarrua": 96,
-    "@kpszsu": 139,
-    "@mon1tor_ua": 21,
-    "@UkraineNow": 16,
+    "@eRadarrua": 89,
+    "@kpszsu": 130,
+    "@mon1tor_ua": 18,
+    "@UkraineNow": 17,
     "@DeepStateUA": 4
   },
   "recent_post_urls": {
-    "eRadarrua": "https://t.me/eRadarrua/138296",
-    "kpszsu": "https://t.me/kpszsu/108022",
+    "eRadarrua": "https://t.me/eRadarrua/138354",
+    "kpszsu": "https://t.me/kpszsu/108070",
     "mon1tor_ua": "https://t.me/mon1tor_ua/79892",
-    "UkraineNow": "https://t.me/UkraineNow/86228",
+    "UkraineNow": "https://t.me/UkraineNow/86231",
     "DeepStateUA": "https://t.me/DeepStateUA/24332"
   },
   "cited_post_urls": {
@@ -85,48 +85,130 @@
   },
   "media": [
     {
+      "post_url": "https://t.me/eRadarrua/138354",
+      "post_id": 138354,
+      "channel": "eRadarrua",
+      "ts": "2026-12-27T17:07:27+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/gJcilNk497g8buOxNFUaaED-kqe5G2pGi5_udKcDLVw0ovb2TfjuHL0xIcqJSOmWJ4nPnJkCxKybholAZdhoE46iHT2RC3C4zLvqQc2598tmoU3RuDCd3orcKujyvQeP0Dqx9OloIPF6NSB-PDBhsiD7cA8qhLTleXA0rjPG0v21OdRVaY1Y_-9FymDV3eX9kBt5TF_qptxF0NqbtrXOD1KVyH6KrhKRHQ2JfdOhAAsHx7V_UlYhyvbTN_t8zYq4693kY2MDftpTIVcsAM-YwsVxdXNMeAKzfrOePHWbyQZ95YRBURXeeqTndqEzyZzwCl0KYFNzTXc-6DDpPYUsQw.jpg",
+      "companion_text_id": 138353
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/138353",
+      "post_id": 138353,
+      "channel": "eRadarrua",
+      "ts": "2026-12-27T17:04:44+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/BDvjcH1tW1FPkLscnMao0cDGbNPllubBiju0-gKWrMQkaxN2DGG-MBqXwy7oDDoNGBv1I_BrplP4COpXpBDVoNngqPgZvraMbM1zz0alvnKoVVxhbcRw_RDlk_wuoMgLddRs7pqviyO7CV8-E_Rrj5DrU5oAJ9rNuBxP5EYC9IWWFOKdKvg2sE5CWWR08JVFFgk1TkNn60wftoxFXEZCdMu7udLowXhlCVnJPnGN5SApEPKG1dREoJkEUIb-cux11K4l2gOQNCFzOXNEQem6BYf8JcI7dWvLVfeLbgUKZWCrkPwMZTpOAVyOnvu3NGccNWGNWFNyM2Om6DzrpNMGMg.jpg",
+      "companion_text_id": 138354
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/138352",
+      "post_id": 138352,
+      "channel": "eRadarrua",
+      "ts": "2026-12-27T17:03:42+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/mnWKV-jWofon04a8bZPq4uFxmMHz6WnNZUk_V4ZgLKFFqEYcQYetSsWBt6mKF-FL865ubK6EBKn_Vpp28uIWqB7uBHpmr-JUF1Q214jtP1VuH7UGB64RX4Mc_4iQPRbnEb93HS15W_pFliTlTIHopJ3TrGEROKHAYY2B7oxKJhxtFmjMz56fjoL0svv_bEUQgD-Efm5eb-WCQ3CmCv5hlLr0gFWXJNF0PIEzNrLLIJeRUmRIWbPcgVSvUEzLqVOZ2dmByQUe6XTumAI2fDF-HfSa1iP_EcEY70AGOywJpY7PWsrZkj0Ll4ddxGNIT0bbTEgZpACPTEULZiq_ilDovw.jpg",
+      "companion_text_id": 138353
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/138349",
+      "post_id": 138349,
+      "channel": "eRadarrua",
+      "ts": "2026-12-27T17:02:48+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/UDyeRDwEEWBtBaAfwF8CyzYtHmpL6jGkAv_O3U41BM9QNEg9cWisRXC22D9VTIXFfV0ynPzn70_Pz1DkqOshTpqzz90j6wygLj63cljy3OsvwhWS2ldXd3Soq98lOsCkBEFktKx28Hi46jvm5lZghpRZX3HJn4_gE_MDjQ57HjCCMtddFQd7mRtQO87DBhHtD-7N3jT4v4RFhSs9BqIFACfETdYpYwMlMpFlqP5L0lxIKQT3Xgs8uz7FeqbOIrlA9QSH0EdzF-CE2HlNUlWxJa6I_Ktl3odextgaAgr19ixWsi4l6T85d9OGyq-DLmJdYPwnkzU4N8rCtvi7YbQckQ.jpg",
+      "companion_text_id": 138348
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/138337",
+      "post_id": 138337,
+      "channel": "eRadarrua",
+      "ts": "2026-12-27T16:14:28+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/fuJAQMes7UfGWzxY2U4ucuVmE8NoMb0b4fN2-VROvZ1RRJZFhTzpP1X39fJda4HpgC6GhjUrKqMNaBspDoxwkXeAWpgtoEy6STCEjB_EJa32nmHytP3zc9j0fB_LgnRTXvJYpS6YZEa6ifGLrqSCR-WonOQbDfVXfIRvyZPVErfoXKBMcSvrW__VsXdyhemj0qb0E7DHuRBGVbZCG0voUux0pu1K5f_64qjW-_8DoChbhD_aCts11xQR23uL-WGMPfsq1-aevpeGXJMaNXpcWDvGup_aqHtKx1E9nZzLh6Ee1kkSngOP7wQZbRNyRW10SuUazNJKM2HepOWjk2934g.jpg",
+      "companion_text_id": 138338
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/138319",
+      "post_id": 138319,
+      "channel": "eRadarrua",
+      "ts": "2026-12-27T15:32:02+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/qteermoF5IgdGy_QtlU69Ds0xDIh-tJ8wfrGKcq-b15rqxNC_ovxiqcjObj47_YGXrl39Qo_8jyOURvy4nVgk3vUB46wS_q4AnUcdMY91L1Z6Pa_dOZL75jw2pCK-nyire9X1uEbd4pzy8o-YApc6Pk1wD2vzF4aqAI5bs50UqvrsQj6_hHA40m5ctA59Uk92EH_cF04YQ_wIZWTtj4fNpcbCoJpfL1SyEvLHSpa2aMlW9xkFIJ0UjxLkATozmlq_3ul2fmWfz-jTI6hZ1M-W2_gxJAHohKCSWMhB09M-4jivzfF0nmfrfbOrELvfiVkTMY3DnZ5gRKCJlNurvAE3w.jpg",
+      "companion_text_id": 138318
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/138318",
+      "post_id": 138318,
+      "channel": "eRadarrua",
+      "ts": "2026-12-27T15:31:31+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/KQZjSGQO69Jbd_m07lgBYMejyjVOLy5P8_oHQAq52SlWLvKRHu_-_C-DUUHAosKXNCXIBie_h-sLIE5p7JXlY5w20MdBremP6M_jQF1QEY95E4yoZ_CS46eJnKSIlOqgNY3o528Sq2tYwhHtwog-_9bMR_We83QrMXxzQIj6sCrSClpq-z7n4UDoMM-643r7JjLQM2kjbQ1jRXNOzh7NRIRu8uKab1wsmLZ0hHUrWVJUjsWieUV6a6DCpjFprmXqDxrLHVEmqCBw1sShrnJMDQxOmIzEk_LX3LvIeWwig-dCUbFyksrKKFxIa6QDokj1fkTyvfuQEoES9EwRYg8nkw.jpg",
+      "companion_text_id": 138317
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/138317",
+      "post_id": 138317,
+      "channel": "eRadarrua",
+      "ts": "2026-12-27T15:30:42+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/mI6bflQn2cn_U8riQhfptCktOdADeiKr38QoE_Y8KMih9eorGmDhHx4cEwN0-q5t0W5dTdjbgTTqzlMa5RJzGmIDO6cfP6sBYmu9jnt-5E9hYc1qa8dN9BT8S76Uof1200Au6FuPq90--8lDWDQEyFh9YgcSYbYzXLjkgk1wS8cabUNNbKJX953iL1ThkmtRBwPT8K86jChaCaCfTRcF9qqkLGwR6-hiDGgMSTEDlUIlq8q3tQsZqN7NmVX9PNHLdoJ16xn2F5hqP_4hB-N6cv0e-9lmCQjsZDdBG7_4MZmegWdLXnZk8lLKJJl7OXy6jAIRfCHXQOR2NXsviPdteg.jpg",
+      "companion_text_id": 138316
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/138316",
+      "post_id": 138316,
+      "channel": "eRadarrua",
+      "ts": "2026-12-27T15:30:08+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/rdJ38F7ct50mtcX2oTaAYC6wlsfGIlTwB3Z178ny3E-jznktBJbYz4uM31VupHd13mEie_X178s8E25NUI2eFX1a6nehDEa8Ii70jmBb9z_mTj8koSGBuT8ZIbMpxF45GSWHeORB0DKNQZpuiBOCTBCq8H2duDojjUYGd6m0vnSrcx09pQQKyar24Q8ALBzVEe5ohRo0H7vhJcGLKkYrjQxPwQ6x9SEURi_DUZF8u69N0_AheeUQCsuz6BcpSRhxw-7t8ViOjyrM3sV7zRl_wNLa4uz2_qa99w1nCS92lA66SvTBKhaXFkyW-LXsX3HXvYQBg3mPOwQnTt6ha_Ywew.jpg",
+      "companion_text_id": 138317
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/138311",
+      "post_id": 138311,
+      "channel": "eRadarrua",
+      "ts": "2026-12-27T14:58:02+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/uKf_repvXjCUByBBVjImCZg9upN_2L-i1daDcf9BcmbtVJHJKnKI9TC5wrWJVzq84j_IXedsIPRvHX0q3l8uSYwWASKAOSxTGKhN-ZeHkvDHp-w5EOO-ppw3L3_qcLtd4bH1cbpvRQzo0oJwb0Kal0hedTxe-7a2eoFH2-wxKIJBv0wqWLyAv2l3LQSqMgTiSAW1zm9z5Ku99KfSPXPCKieXKPdDxeIZbHXhVumXLtFSlubEZizQA38zQyRVSXirXjIqEmJkzvAJNL_bBZi5SrVrB98mR747dfHZ0KpAKstW9Rv5fyF0Cmm-TIXMqMkiONypir5JS1ZjpQe85y9uvg.jpg",
+      "companion_text_id": 138310
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/138310",
+      "post_id": 138310,
+      "channel": "eRadarrua",
+      "ts": "2026-12-27T14:57:20+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/pabZ13klpqGIasW9goSx1ydLOK-TjlZzcBXcXQSxro5EqX7etZRBzdOZFd_t04X2N44IDXZnp8Z6OIKWSlCGU8Ef0kRezZADMI9zQcrOq2VL4dVutBFoIL3m4RgAogV7IXkkU1TuHD8m-d7WmNiRN_tLMdAeWwLuZ1kqZojTHsvEU3odO8UDPPwQTmJttxSGGrAHaqr_v3TNJta9--UdQtj-u0q4i4NZQeDhguDhBBNwSPkL2UnEmkRQH9U1CZ-NuiW9OhngYRzyt6x4Py2l4xXBv3Swqegatg6VzLpfQTxCYtSYzaP7W4CTNN4bXLyrbSZ67jDfO_pQwRpiBd3flA.jpg",
+      "companion_text_id": 138309
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/138309",
+      "post_id": 138309,
+      "channel": "eRadarrua",
+      "ts": "2026-12-27T14:55:43+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/DfrZzcw5j2YeCh6kSjNRd_2PSdGkP7pJ4L0YxxFM7ZNYyb8TTCkViQwGMdeK0PS0pj9IUZAMSRllL3jsQy6dzFtrhz-gbNMbnPigSkov0qo4CBlAJnlFYAS8QifLuTIPGQXX5JfqZnhVteNI7oYjzZul1P4ueKEsGFOKsgCxjiTlw8y7BdtD1XwKHX7nGg6MDSC8bLMS4XK9MKWpWkG1w0dj_r8AUd58_jCbTLiQcdYu7dOYx8PJwIj-KYMXXBYizpJkWiahbMZB0BfiTVuHex_dJ7OfsIehEetKUrOdS1QM1YGwsoBi2yR4XZWvtXDhQy_ZCA5AsjwCXMiB7aKyyg.jpg",
+      "companion_text_id": 138310
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/138307",
+      "post_id": 138307,
+      "channel": "eRadarrua",
+      "ts": "2026-12-27T14:40:27+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/PD0HMwvcDG8Wx5YqCZZZKNGfev2vt2--515ZunDPwxlU7abSp2p-IIR0biOjIOBLQ54-lNIV2Ayy4yN8NOz0goNw77OyLwsyNLbNCJuch0E4mw0ewBO-78ZDOJq2eMAlk2T1UGRK4-qW3gak6lnD3DEvO9PnGhT-8k7eNWNCNTy-0YYSc-X-Y7vKlRe0qA0FL8j-Db1r6MiCX5oz7QF6Y9bhSGxrrumncuuxwnf3WiNiorQJMe1tFHQ19sBP2UyoamLL8lCnFCQ1R9k-1jAN3-ep-egqpNX3ulw5W7IWuaR8RlnrlM_HnHDVZgjIJpt0XX1oCE11GX1xJJF_PxcfuA.jpg",
+      "companion_text_id": 138306
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/138306",
+      "post_id": 138306,
+      "channel": "eRadarrua",
+      "ts": "2026-12-27T14:38:45+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/trF607PcPz3P8UX93-x30-3zAIizLCIL8zgQPS8_QYp7sdqXWYutKe_bt8KYGanM3fryiOaRSvsSBG91_oJPOJheuzYsv0K9np2I4Va2XzWfqKoD-8I856yHc_r2AGNKgnoKu5vch-akkH_ZauZXrJE0kWfl8IUdFk7Vvazrwb7hXc0tyobYCMg1RNVrE1jnr0mnVI4wc7uGB07BFDCegc37WwZNhAC_KG3KN8KSjcLVxQzx2-By0VEECTMOJEMnoah-qB8FX9eBztdxHJ1YWBEYi2CIacMQBTCwy3v1vFRM_4WsJcpmYERjpzLBe-bI5Joak-uenXbU3SyAPQJdXw.jpg",
+      "companion_text_id": 138305
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/138303",
+      "post_id": 138303,
+      "channel": "eRadarrua",
+      "ts": "2026-12-27T14:28:36+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/CqTIb4yJe7O9OzaVAOtJwE9pzTAcJtFp3gmDnHf1aEWxp9FfVcQz3rRbO9FsawnL_ZPCsxZQJIMa2UWEuVfxUz9tVCX7RQMLnQ5ntAcaAygsfgv8Ikulbib7mm4wcD6QGykpDdG_DNxqltFPG-jqXl77W5L9D2pG3EzMsvXnE-98VC0EbkK4Xi7mj3UPCdVY-_7XICq2NEaEbLDYqJVhjX8IRqG23SFyklkGTXD7vjlVB63nRyl77elaPtco7bVlFIaz_5T2YYWJFNPagjSLjKIiSFVdyxotQCGGYOCNZaGJ0wjblTQ04GBkfUl3rbI7xYvwxGMkbmJVCLcpPQqkBw.jpg",
+      "companion_text_id": 138305
+    },
+    {
       "post_url": "https://t.me/UkraineNow/86228",
       "post_id": 86228,
       "channel": "UkraineNow",
       "ts": "2026-12-27T13:59:17+00:00"
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/138284",
-      "post_id": 138284,
-      "channel": "eRadarrua",
-      "ts": "2026-12-27T13:50:53+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/EPZJ8Ox60PGyoc4bK75_wT3JgZm4jYFieBwRIck0LbMKZ9dhsrgKrZjgy1oN4ArAVRfg6zAuFJxCcqXRTLGBhA9wYSZrQDtwhLQUIK1JIam8MxqVvzVVl4rHkikTpA0U9bNSYykyrjDLHrPZzWw6gXsDTCK-sOSUjRPRw0RNFg1xbUNhmL219zGa9kTyJ-607vmaDRH57YIEi4BYAonUsvRNnu3OAI1tUGZX20WWlrLCzpheqlTzcEgyMlPUQfUOXGG7IqY__35bp4U5H6f_FCpOkesljUOvM7hJ9Yj5FKU06wpFxjMlNRpaRPK48k6SKKBLC1nj0O9835_6VMalNg.jpg"
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/138283",
-      "post_id": 138283,
-      "channel": "eRadarrua",
-      "ts": "2026-12-27T13:50:00+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/DJ_ONrYynXErcPI09VP_p2FavXK79HV_G-hp1N_thM3fXH-a0z182p58dGk5VSzKUBWOn07HbMUdt6ZnaLettGU_FQXhAxHEWGm5-0Cp-82Etg9x563AYQRZHxr0rSDYO_k87D2ykCZyR2KK1LrznbXNNLwwv5KpEvQI-47UiKF5AkSPG20ZfN-K_RuSiMre-HvToODJmLj9a3qZwoPAw-qcteKJ3DYcae8Uou-_QBSs7KG4Chdzhy2DhL_t3D8EgKxEqyoKjL-VtB1P_3j5w_ufWrkPs5AZHo7wuROB8edySFuHi5CY4XzdrIqkYOkFzsyVkYuEPUZxDnfvEN294w.jpg",
-      "companion_text_id": 138284
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/138261",
-      "post_id": 138261,
-      "channel": "eRadarrua",
-      "ts": "2026-12-27T13:11:55+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/rLCWXLCFtxleISWVMB0EyM3aZR90uJj2SY_Bknimr2QPjmT6463nlDrI6_p_JpAxj4Lyvk4yjP08xxoTospAdzI89enojvPRy_VE-h7Dfm3jmFRPIedTxb6JWTcGSR1I00IkCA2uxzxa4iRzPUEh-OMcSFNPfzVeBTs0jh1P1yWd7rRARYXtATiHCFnm2gfLhW7ANaZEWB1GZ5FMqR_0GkFzCgKg2-2IGdMONJce17svG8ht3UPaV6MWxfl3lvSlkAbEuM4T7FdG7p_dTGHA_mj6oA7OkFoDehdtYmuCYQjHO-RD4M-xuAejLBSuHIGuOx8vsMgUT5xuNsrgbM7wvw.jpg"
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/138259",
-      "post_id": 138259,
-      "channel": "eRadarrua",
-      "ts": "2026-12-27T13:09:31+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/XV7QqsJWLNq2Yr5EuzMQs9mrVKVD2X32DcYhqjt6dUGlP8CU4dVmEpkFW8kusIq1p62xOJCWESWWRnNOj-X5V9vrBYhdY5Ydh-EpgpXTfLgqE5ZCtz0sqNPpLiXslM8TdSJQtkQu1r_FaLPB1rEAvEE5tzRHyaQpY8V_NarqLs5hW28oWbR0BtF5-2Z0D7-sVb3LZAeYOk6sb3C6sQPYSrAtK-fbKGLykxqVYDQ1Gz8V632c6T4lhjMr81_1plP817DBUI7CoJah-CvRbmU8eASLznmJ-iHHGOU5MQZoDcp4ZiScN2MSzZYJU-YPb4F0alchkc1zuu2_oIWJYs_ztw.jpg",
-      "companion_text_id": 138257
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/138258",
-      "post_id": 138258,
-      "channel": "eRadarrua",
-      "ts": "2026-12-27T13:08:57+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/XvNhzUI58DTILEoF1qM8D5DAy088OHx8U4_QQbT_-Wn9zxtFDjO0sj4u8_pn6G5bdYitysaHXIHYn4gyJGSi7mXHfC5ElEV1je5wmT6BfSw5_SpA5CL-uN3Cj8TOrQidm8R0JMjCSVxgR8FocrxnHmEbwOPtqJPEeV5iUuFItZ0QRYJflB070pnqDLYS7OwA72q38gGMVVD8weDcQBFOrDMMgkQvQkNjmd75d8KIdHPgM0OjJxlr1XKVdn8k_Fx4gA2IUdld583nEUm-UOAu5itacy8MW6XJrJYmU0wbUj_kD9BjdfrQJkqWZ8IN9Jr9rD08E0t3Vle9Sjd4fYsU0w.jpg",
-      "companion_text_id": 138257
     },
     {
       "post_url": "https://t.me/UkraineNow/86227",
@@ -135,96 +217,16 @@
       "ts": "2026-12-27T12:54:18+00:00"
     },
     {
-      "post_url": "https://t.me/eRadarrua/138256",
-      "post_id": 138256,
-      "channel": "eRadarrua",
-      "ts": "2026-12-27T12:38:24+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/pwV_pAfg2zmOalQRWAjIg7ExaHsD-8iJtv_oHmlBqyQLxoIO-M-PCV6Y--GUAHGd1yxTlI2j9WECBSeHEEx2AB_XW05TsiYOORKsI0zIspqFaEQEid8iQYaVoyozRAeKRIfRUR1xoXdNExwyky-mG7b3KawtE6qwuUp6g-4lqyIU2MZv-AbSEXChPsbQo4pD4F_8sq4C0proGtakP98fhxPAioD8daQ4tZCKIGdtMHvBatOCKAN_R02czmEGPHF7Q2ZXEzqsbau_bJJVij31xk9Aw_Y8enXDKgBekdixqHgi45rvHTgpO43KbwEZkY1X8UDNcIJCIqwPOpYMcnWRcw.jpg",
-      "companion_text_id": 138257
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/138255",
-      "post_id": 138255,
-      "channel": "eRadarrua",
-      "ts": "2026-12-27T12:34:34+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/VxobethxpBjZ0rnVAemDwwc56qaGCFVL4y_Dp3O23mrs4Do5lck11MfGGbFtFFq5iGUEQu6DU5Rl0izfMDDlDbOG66VNeRKKyuT9nkHDuxCQKv78J-i4SNdoeuknwbPBgSe5JgD-SDcpI5qSjMZKh0wXnSfGpiYMPsDwnF3grucsbihIE7-JLDjjoIj7xixG_NF8x8b49SjOk-tjaNwhaj557glJoipE3SUi9e1kKZNLzHEQRcVIbu608dq4qtMcC3PMHUOUHhgPwCiQ2KJQkV869cl9DVU3taftZBMYTmh57Moe4oAc5O85jOZXITYCayU797jLS7SGTEEQVhqwhA.jpg",
-      "companion_text_id": 138254
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/138254",
-      "post_id": 138254,
-      "channel": "eRadarrua",
-      "ts": "2026-12-27T12:34:02+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/lDfUwKw7Qmxwx4duqlj0S6RMlH-i9QyPjOfF9qMQ1zcutnwQH20CO23hdedWq4lznc8IiLOXzjwXG0sCSll3nNaxfuqphJ0QFNOE2IO9NDHLzF3gCSCDDxPbKi4W1ZSXIe2jlzT9Lg1zJSsgbXRBVanYIagFOIGDm3Lp6JXg4NWbRHZyoOeTmGgalpLLUB4-oM9HJeP0u2cVGygty-kEn-HhyOTgk0t56xUm6WsLuWBaFYgHAu_Mt_mV-vcivRjrl62TCd6f9tFB3I69JLyArpm4Bdbxk66Zg5ocF1H7S2HHAW-L3ENzAbXwfYA6ye6m5SAHKGectl9JgujkelLSuA.jpg",
-      "companion_text_id": 138252
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/138250",
-      "post_id": 138250,
-      "channel": "eRadarrua",
-      "ts": "2026-12-27T12:02:00+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/YGPGHZzt2FUIH2uDQumBEag-rlTRoJwvMOKMNr-p0D7w09WiLUbN8TL-fllOJKBmNiseDusWzmcCcY1ceBFleY0Uj0ydm26q2CHWee4Glm3-rNeew20ImshvBa5jurc6sk57MaZc5xARsvuCgfC-togOAVW9r0d--w7cDrWLED4iUk4GjKo0Sq3q1HUFCQ1jhkMBvwPhlUUKAsRN9KofTQXR8jFnr6jrj5iBBcPn03Z4r2LYn9mLhOcqZJi3Ui1ejxRFyLdGOq04n2cN0cuBin0FN9VP_XUjmLtgXBl1eW04zk1PPaipNLLLiwA2j0bq6idzbRGv7GK34RkgkVY4QQ.jpg",
-      "companion_text_id": 138249
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/138249",
-      "post_id": 138249,
-      "channel": "eRadarrua",
-      "ts": "2026-12-27T12:01:11+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/RnkQvOATt2kJYTKx7s2Nz07SlJd1ROsBLcG-dlb9IGjyjynZbHmi5Hrh-xSp4KQnFyl0gLqLs2ZTLmHm_D2v5-x3Mz4EZnxUrgkjr1s29J8HibUyWnniPSfAqf5J4sKsSv8FWriknanM2AjfPv7lvF16BG1B6p2IxFhVKWGCdS0HGHSoylBaIzn4_dedgFaa3fZa8eZ0sG7VJ9S1GQVFtxnoyXuUVLg9NOj-US5octLApdW2LNY5PjQJnUHPbD5-3UKCgoOqP4Hu_NoqC_qS8RXGPPpM6xIxI4O_dZVzfEp2hj_0sOhbwBRuOKHpul51LxtvqpvclVMgnoMuiD5VQA.jpg",
-      "companion_text_id": 138250
-    },
-    {
       "post_url": "https://t.me/DeepStateUA/24332",
       "post_id": 24332,
       "channel": "DeepStateUA",
       "ts": "2026-12-27T11:29:04+00:00"
     },
     {
-      "post_url": "https://t.me/eRadarrua/138247",
-      "post_id": 138247,
-      "channel": "eRadarrua",
-      "ts": "2026-12-27T11:26:51+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/Galit7ub0bJrLVtJ86f3gRBFCO9H2GeWYDLCdN_41-NPxViRB-yKnre4mSRTf5dwWEgI7EOnZg3EuxJcM9zQupuu8ShuXMoDUhTtvPGmSQ5ZKTi0q06hJcsLGGRgfEzaXYPKRSB1jjS1hbm08rLXQAeEobZAEZLHn73ojtuMSbqKZ_cjpudA0VrzZbPYF-C1usGQgYHLjpRTT9TKS9bLUbuuqW2qSP269Wzglxa0FU9S2QaDLahon1BcYYiSr6xxDysvDd6ADjmFpypQ73vLQ8sdR47j7RlW857Hqz_6ieZ5juuUIEXcSUvJjoc9PnsT0O0K1zenabEXUZgrP9NHbw.jpg",
-      "companion_text_id": 138246
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/138246",
-      "post_id": 138246,
-      "channel": "eRadarrua",
-      "ts": "2026-12-27T11:26:13+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/VurCWTBxyrggf7putB-Rn2AbWWPYbZwgEw9Q4KBcYcve_I6ODRLb0Kjrbi644tEfd_uSjUXmFGyxnpkrvvN3ouzEWZj3IYY8fOk7ugewylfuMa9-TP7oolyv8R7qWh0pzfuarCIZyL-CSlUybnK4sVhAbbfo6LZSyOzkEiBy_cYQAGNDnvhzAlqM_fp6ZzEeM4TRTGKVn8oN0zP--WzNEg60zUZLs5jUWLAtpbPvSQ5Crp77ozx-HJTEpu1-lyb3DtDumOgRGes4o5sco_9-7_FB8GBiBsssZvbhbDk-Hgslvh8MPRDrx0xMz3pBKa6OsyuDLsBCJ1jPgnVLi6etkQ.jpg",
-      "companion_text_id": 138245
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/138241",
-      "post_id": 138241,
-      "channel": "eRadarrua",
-      "ts": "2026-12-27T10:54:49+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/Qz39pfznesLKmsYDr1EkDgKvkYFG4w5gkYSwbhmdvAKaVfaw_bVXYotYvw7NGWgzBksMSsuI6mr0RStIs2EBE7ME6TL5DCuEDEfUUmcYvhX_ENLBSEnGBJiyIS4rUJoWpP80AAS9PJC0HNZ__nLlqP8V99hqQJXbN8Rr3uDwP0DKRu_1u8Wb2JCOjsGEDT1SnEHRIatTjmJX_5BMjqgxfkxjoAgJ5ZU_gTY-aDjYGD3-FPO7c_URcr3gu-dRch_DSDdtDcfhFk4zJrXQX23CDE8XUcqa8xZj1Ie-pmm0XOoX-Mkc_IbFvIoAT1yz0JsSkdHseMis57hvGA86Q_sl3g.jpg",
-      "companion_text_id": 138240
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/138240",
-      "post_id": 138240,
-      "channel": "eRadarrua",
-      "ts": "2026-12-27T10:52:05+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/K6L_yZCX07hMoBQxxlhSc06lnL_hxUPTrb8ZhM8xGStW9Jj5xdNxNontLnbQ_mnBm9TcY4_nn7tobJma-uOrHeAdZ05Bw-G2dOZ5BOHRB9VeiYO3fF7NKejUTeq-MX-ssqrvkCMQvFlKl89JbdEAd30Ajzpg6X5H3fCxSlqR5LiCny9SRUrRuwDj8wWRZ2GCWzV0PAK1ew3l-b7zzA_DAgpIqIRe5-JTF0APU-2cJLgfYaF3n9PU06tCmkIRJQgB8ubCDt3rBZZm4bWMkAaju71Fm_5BOcltfJTQrbp0F0x4cu03tRD_4qoQAq1HYLd-zDIe-W55T0xeRrKYj9yyqQ.jpg",
-      "companion_text_id": 138239
-    },
-    {
       "post_url": "https://t.me/UkraineNow/86222",
       "post_id": 86222,
       "channel": "UkraineNow",
       "ts": "2026-12-27T10:50:15+00:00"
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/138239",
-      "post_id": 138239,
-      "channel": "eRadarrua",
-      "ts": "2026-12-27T10:50:14+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/ZHmNXj1MPs_kSFuM_GHukhxvb-G6EF8A3Zhd3H1XRdXEXdGARW9Puo45UHgiZtvcHdHelBcbtAOFOv5FVNS4sQjhCNjJSmiyx352qdng4R0NQZLLx1GHZdVQcg4swR1DWMEDjnEvcTKugg3tP4CWvdKEAAiP8gKzd1TcpnjKrcp45KgzS9rCY9exmTaVuI-uRcCkhQAzjIF2Hdvq4kjv9pdmijfHgSxEa9Q7JYywIaoh5nacDJMboE0Eeq1NjNT7GP5RVXijhzOm_b3dMfXWNOJHfNJsliY5CNE_zxAYxCPXY2T5MO2iX4tobXnxfd1zlKgWPVIBM_21yXlBE1SH2Q.jpg",
-      "companion_text_id": 138240
     },
     {
       "post_url": "https://t.me/UkraineNow/86221",
@@ -234,24 +236,24 @@
     }
   ],
   "post_images": {
-    "eRadarrua/138283": "data/media/eRadarrua_138283.jpg",
-    "eRadarrua/138284": "data/media/eRadarrua_138284.jpg",
-    "eRadarrua/138258": "data/media/eRadarrua_138258.jpg",
-    "eRadarrua/138257": "data/media/eRadarrua_138258.jpg",
-    "eRadarrua/138259": "data/media/eRadarrua_138259.jpg",
-    "eRadarrua/138261": "data/media/eRadarrua_138261.jpg",
-    "eRadarrua/138239": "data/media/eRadarrua_138239.jpg",
-    "eRadarrua/138240": "data/media/eRadarrua_138240.jpg",
-    "eRadarrua/138241": "data/media/eRadarrua_138241.jpg",
-    "eRadarrua/138246": "data/media/eRadarrua_138246.jpg",
-    "eRadarrua/138245": "data/media/eRadarrua_138246.jpg",
-    "eRadarrua/138247": "data/media/eRadarrua_138247.jpg",
-    "eRadarrua/138249": "data/media/eRadarrua_138249.jpg",
-    "eRadarrua/138250": "data/media/eRadarrua_138250.jpg",
-    "eRadarrua/138254": "data/media/eRadarrua_138254.jpg",
-    "eRadarrua/138252": "data/media/eRadarrua_138254.jpg",
-    "eRadarrua/138255": "data/media/eRadarrua_138255.jpg",
-    "eRadarrua/138256": "data/media/eRadarrua_138256.jpg",
+    "eRadarrua/138337": "data/media/eRadarrua_138337.jpg",
+    "eRadarrua/138338": "data/media/eRadarrua_138337.jpg",
+    "eRadarrua/138349": "data/media/eRadarrua_138349.jpg",
+    "eRadarrua/138348": "data/media/eRadarrua_138349.jpg",
+    "eRadarrua/138352": "data/media/eRadarrua_138352.jpg",
+    "eRadarrua/138353": "data/media/eRadarrua_138353.jpg",
+    "eRadarrua/138354": "data/media/eRadarrua_138354.jpg",
+    "eRadarrua/138316": "data/media/eRadarrua_138316.jpg",
+    "eRadarrua/138317": "data/media/eRadarrua_138317.jpg",
+    "eRadarrua/138318": "data/media/eRadarrua_138318.jpg",
+    "eRadarrua/138319": "data/media/eRadarrua_138319.jpg",
+    "eRadarrua/138303": "data/media/eRadarrua_138303.jpg",
+    "eRadarrua/138305": "data/media/eRadarrua_138303.jpg",
+    "eRadarrua/138306": "data/media/eRadarrua_138306.jpg",
+    "eRadarrua/138307": "data/media/eRadarrua_138307.jpg",
+    "eRadarrua/138309": "data/media/eRadarrua_138309.jpg",
+    "eRadarrua/138310": "data/media/eRadarrua_138310.jpg",
+    "eRadarrua/138311": "data/media/eRadarrua_138311.jpg",
     "kpszsu/107852": "data/media/kpszsu_107852.jpg",
     "kpszsu/107851": "data/media/kpszsu_107852.jpg"
   },
@@ -347,7 +349,7 @@
   },
   "stale_summary": true,
   "missiles": 0,
-  "drones": 229,
+  "drones": 161,
   "kpszsu_timeline": [
     0,
     0,
@@ -355,23 +357,23 @@
     0,
     0,
     0,
-    8,
+    0,
+    0,
+    0,
     1,
-    2,
-    6,
-    6,
-    6,
-    5,
     4,
     7,
-    8,
     9,
-    17,
+    10,
+    16,
     13,
+    10,
+    7,
     11,
-    6,
+    9,
+    8,
+    8,
     11,
-    11,
-    8
+    6
   ]
 }
