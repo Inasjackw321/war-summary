@@ -1,7 +1,7 @@
 {
   "conflict": "Ukraine-Russia War",
-  "updated_at": "2026-12-29T00:51:27.128149+00:00",
-  "message_count": 279,
+  "updated_at": "2026-12-29T03:21:55.012089+00:00",
+  "message_count": 281,
   "channels": [
     "eRadarrua",
     "kpszsu",
@@ -12,7 +12,6 @@
   "red_alerts": 197,
   "red_alerts_timeline": [
     0,
-    98,
     0,
     0,
     0,
@@ -29,52 +28,53 @@
     0,
     0,
     0,
+    197,
     0,
     0,
-    98,
+    0,
     0,
     0,
     0
   ],
   "combined_activity_timeline": [
-    1,
-    7,
-    2,
     0,
-    2,
+    1,
+    3,
+    3,
     4,
-    2,
-    10,
+    8,
     15,
-    24,
+    21,
+    15,
     13,
-    12,
-    14,
-    17,
-    24,
-    14,
-    17,
-    19,
     13,
-    19,
-    9,
+    21,
+    20,
     16,
+    17,
+    17,
+    15,
     12,
-    13
+    15,
+    19,
+    4,
+    20,
+    3,
+    5
   ],
   "messages_by_channel": {
-    "@eRadarrua": 82,
-    "@kpszsu": 162,
-    "@mon1tor_ua": 12,
+    "@eRadarrua": 78,
+    "@kpszsu": 166,
+    "@mon1tor_ua": 13,
     "@UkraineNow": 21,
-    "@DeepStateUA": 2
+    "@DeepStateUA": 3
   },
   "recent_post_urls": {
-    "eRadarrua": "https://t.me/eRadarrua/138715",
-    "kpszsu": "https://t.me/kpszsu/108494",
-    "mon1tor_ua": "https://t.me/mon1tor_ua/79909",
+    "eRadarrua": "https://t.me/eRadarrua/138734",
+    "kpszsu": "https://t.me/kpszsu/108507",
+    "mon1tor_ua": "https://t.me/mon1tor_ua/79910",
     "UkraineNow": "https://t.me/UkraineNow/86269",
-    "DeepStateUA": "https://t.me/DeepStateUA/24336"
+    "DeepStateUA": "https://t.me/DeepStateUA/24337"
   },
   "cited_post_urls": {
     "UkraineNow": "https://t.me/UkraineNow/86231",
@@ -84,6 +84,12 @@
     "kpszsu": "https://t.me/kpszsu/108115"
   },
   "media": [
+    {
+      "post_url": "https://t.me/DeepStateUA/24337",
+      "post_id": 24337,
+      "channel": "DeepStateUA",
+      "ts": "2026-12-29T01:06:05+00:00"
+    },
     {
       "post_url": "https://t.me/UkraineNow/86269",
       "post_id": 86269,
@@ -217,14 +223,6 @@
       "post_id": 24336,
       "channel": "DeepStateUA",
       "ts": "2026-12-28T12:20:07+00:00"
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/138603",
-      "post_id": 138603,
-      "channel": "eRadarrua",
-      "ts": "2026-12-28T12:04:15+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/V4dtf5xG7E64l9v0fuNWcGfzJbcnLKHx4PQX-vlOMoZIEp-gLA6jVbkn0mCXS7C9BmUnw_qlW0zPon-wEKxJmvIfoJYT_lmhJHOxE6hQKiNfVTKQb-vMyy3cIFBX_ArmyqjhDR9H5HFPVITASj7x-xr1I887T2XE2xyigG69mrQKkBLxVXkHfezSMJBEeFrPoXAF3rKjFWJnugzs67XQ3m1T6iPwiYZSl5BfJxHEpL-8RLL0yEMVyovluIIUR6c1cRe6zZt4IQDm_PYhuUZk905YNrNZFhbRadjNKTJmTlQOwYBO7jruaw6FCb19wc8IqadQfG31C354b7yzegGYyQ.jpg",
-      "companion_text_id": 138604
     }
   ],
   "post_images": {
@@ -341,24 +339,24 @@
     0,
     0,
     0,
-    0,
-    0,
-    6,
+    4,
     11,
-    14,
-    6,
-    6,
     10,
-    13,
-    18,
     7,
     10,
     10,
-    6,
-    14,
-    7,
-    8,
+    15,
+    15,
     9,
-    7
+    6,
+    10,
+    9,
+    8,
+    11,
+    12,
+    4,
+    8,
+    2,
+    5
   ]
 }
