@@ -1,7 +1,7 @@
 {
   "conflict": "Ukraine-Russia War",
-  "updated_at": "2026-12-30T12:21:48.472962+00:00",
-  "message_count": 352,
+  "updated_at": "2026-12-30T14:06:21.598633+00:00",
+  "message_count": 348,
   "channels": [
     "eRadarrua",
     "kpszsu",
@@ -9,7 +9,7 @@
     "UkraineNow",
     "DeepStateUA"
   ],
-  "red_alerts": 78,
+  "red_alerts": 2215,
   "red_alerts_timeline": [
     0,
     0,
@@ -20,8 +20,6 @@
     0,
     0,
     0,
-    1,
-    1,
     0,
     0,
     0,
@@ -33,48 +31,50 @@
     0,
     0,
     0,
-    1,
+    2070,
+    0,
+    0,
     0
   ],
   "combined_activity_timeline": [
     3,
-    9,
-    3,
-    1,
-    3,
-    1,
+    2,
+    2,
+    2,
     0,
+    2,
     3,
-    3,
-    7,
-    11,
-    32,
-    31,
-    20,
-    17,
-    15,
+    2,
+    8,
+    10,
+    30,
     22,
-    20,
     17,
-    51,
-    41,
+    12,
+    18,
+    21,
+    22,
+    38,
+    50,
     15,
-    15,
-    12
+    16,
+    17,
+    20,
+    13
   ],
   "messages_by_channel": {
-    "@eRadarrua": 71,
-    "@kpszsu": 150,
-    "@mon1tor_ua": 108,
-    "@UkraineNow": 18,
+    "@eRadarrua": 75,
+    "@kpszsu": 144,
+    "@mon1tor_ua": 105,
+    "@UkraineNow": 19,
     "@DeepStateUA": 5
   },
   "recent_post_urls": {
-    "eRadarrua": "https://t.me/eRadarrua/139179",
-    "kpszsu": "https://t.me/kpszsu/109028",
-    "mon1tor_ua": "https://t.me/mon1tor_ua/80024",
-    "UkraineNow": "https://t.me/UkraineNow/86294",
-    "DeepStateUA": "https://t.me/DeepStateUA/24343"
+    "eRadarrua": "https://t.me/eRadarrua/139204",
+    "kpszsu": "https://t.me/kpszsu/109050",
+    "mon1tor_ua": "https://t.me/mon1tor_ua/80026",
+    "UkraineNow": "https://t.me/UkraineNow/86297",
+    "DeepStateUA": "https://t.me/DeepStateUA/24344"
   },
   "cited_post_urls": {
     "mon1tor_ua": "https://t.me/mon1tor_ua/79920",
@@ -85,11 +85,32 @@
   },
   "media": [
     {
+      "post_url": "https://t.me/UkraineNow/86297",
+      "post_id": 86297,
+      "channel": "UkraineNow",
+      "ts": "2026-12-30T13:56:55+00:00"
+    },
+    {
+      "post_url": "https://t.me/UkraineNow/86296",
+      "post_id": 86296,
+      "channel": "UkraineNow",
+      "ts": "2026-12-30T13:18:17+00:00"
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/139181",
+      "post_id": 139181,
+      "channel": "eRadarrua",
+      "ts": "2026-12-30T12:17:45+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/VUp1qAPYT-K1LtuO4lKbzfmvOFNTLMj35-fhgx1oJYa38p4iZViB9OEX_AIRfoqa94blpKtNpozAwanzgoiq8-gNFiELQt36qvONBYInXf7sAwRmXpbdwGOeUQxODu0VRoWMmKDdaPn9jwyjIcxwI911oIXLz13Lv7M1W7_MVzQcEp1g9MHU5TGpKjOwCayAU5h2bIZNWXVle2TSxIoxGz7ZL-3YGe2xo4lkpT2rcfczNPYmvs-h3ZGmMc-SQFm6HYvTh_-egONjWMO0iriyjCYl4stHelYZ1pxmpb9i2twrWENhgGqJs7LmwZ4TAkKfWWS52fkNuFcjtm2i0ottcQ.jpg",
+      "companion_text_id": 139180
+    },
+    {
       "post_url": "https://t.me/eRadarrua/139179",
       "post_id": 139179,
       "channel": "eRadarrua",
       "ts": "2026-12-30T12:03:52+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/u6GyEzmZ20UFGZfXLK17SIPlhYTjjMriphmApmkEy3muZWRrMaKaLnN4HKYilcPnuveAiDuwK7SBSGAgtbT4oS9lVesjAZL16I1WFSOVoi-1Euz3Pm4vHy5Nw7m5q6iqpTvuAQb0FM5-JEzY5RPx9RywdBrEYhqaUPtDSZqGeJ7tLLODQ-uDrd8O5V8xXwHfB_yZnB9KgbhdrBKrpEJ3D6E4bQ6_IqALPcq3OJDqKfzexit3iqBUrt0wPeq3AruZs19P4YWnZWCFAXsT7MoMklrfEy5aV0_1xZfjIXIKlZMEaNSz0L6mX6aiA7QT3WLOdnACINHast0yxai7VSSekw.jpg"
+      "cdn_url": "https://cdn4.telesco.pe/file/u6GyEzmZ20UFGZfXLK17SIPlhYTjjMriphmApmkEy3muZWRrMaKaLnN4HKYilcPnuveAiDuwK7SBSGAgtbT4oS9lVesjAZL16I1WFSOVoi-1Euz3Pm4vHy5Nw7m5q6iqpTvuAQb0FM5-JEzY5RPx9RywdBrEYhqaUPtDSZqGeJ7tLLODQ-uDrd8O5V8xXwHfB_yZnB9KgbhdrBKrpEJ3D6E4bQ6_IqALPcq3OJDqKfzexit3iqBUrt0wPeq3AruZs19P4YWnZWCFAXsT7MoMklrfEy5aV0_1xZfjIXIKlZMEaNSz0L6mX6aiA7QT3WLOdnACINHast0yxai7VSSekw.jpg",
+      "companion_text_id": 139180
     },
     {
       "post_url": "https://t.me/DeepStateUA/24343",
@@ -202,24 +223,6 @@
       "post_id": 86285,
       "channel": "UkraineNow",
       "ts": "2026-12-29T20:07:23+00:00"
-    },
-    {
-      "post_url": "https://t.me/UkraineNow/86284",
-      "post_id": 86284,
-      "channel": "UkraineNow",
-      "ts": "2026-12-29T19:26:41+00:00"
-    },
-    {
-      "post_url": "https://t.me/UkraineNow/86283",
-      "post_id": 86283,
-      "channel": "UkraineNow",
-      "ts": "2026-12-29T17:43:30+00:00"
-    },
-    {
-      "post_url": "https://t.me/DeepStateUA/24342",
-      "post_id": 24342,
-      "channel": "DeepStateUA",
-      "ts": "2026-12-29T17:12:30+00:00"
     }
   ],
   "post_images": {
@@ -233,6 +236,8 @@
     "eRadarrua/139177": "data/media/eRadarrua_139177.jpg",
     "eRadarrua/139179": "data/media/eRadarrua_139179.jpg",
     "eRadarrua/139178": "data/media/eRadarrua_139178.jpg",
+    "eRadarrua/139180": "data/media/eRadarrua_139179.jpg",
+    "eRadarrua/139181": "data/media/eRadarrua_139181.jpg",
     "eRadarrua/139070": "data/media/eRadarrua_139070.jpg",
     "kpszsu/108997": "data/media/kpszsu_108997.jpg",
     "kpszsu/108996": "data/media/kpszsu_108997.jpg"
@@ -319,8 +324,8 @@
     "intelligence_notes": "Russian GRU recruitment of disposable agents via Telegram for sabotage operations in Europe, evidenced by prosecutions in Lithuania and Poland, reveals a low-cost, high-deniability"
   },
   "stale_summary": true,
-  "missiles": 78,
-  "drones": 0,
+  "missiles": 145,
+  "drones": 2070,
   "kpszsu_timeline": [
     0,
     0,
@@ -333,18 +338,18 @@
     0,
     0,
     0,
-    2,
-    16,
-    14,
-    7,
-    14,
-    11,
     12,
-    15,
-    22,
-    15,
+    7,
+    12,
+    10,
+    10,
+    19,
+    17,
+    19,
+    7,
+    12,
+    6,
     9,
-    8,
-    5
+    4
   ]
 }
