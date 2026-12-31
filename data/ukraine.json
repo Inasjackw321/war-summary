@@ -1,7 +1,7 @@
 {
   "conflict": "Ukraine-Russia War",
-  "updated_at": "2026-12-31T12:14:27.996974+00:00",
-  "message_count": 117,
+  "updated_at": "2026-12-31T18:12:24.127016+00:00",
+  "message_count": 50,
   "channels": [
     "eRadarrua",
     "kpszsu",
@@ -12,13 +12,13 @@
   "red_alerts": 70562,
   "red_alerts_timeline": [
     0,
+    69827,
     0,
     0,
-    34914,
     0,
     0,
     0,
-    34914,
+    0,
     0,
     0,
     0,
@@ -37,14 +37,8 @@
     0
   ],
   "combined_activity_timeline": [
-    22,
-    14,
-    15,
-    8,
-    3,
-    14,
-    12,
-    16,
+    11,
+    17,
     2,
     0,
     0,
@@ -60,21 +54,27 @@
     1,
     1,
     1,
-    4
+    4,
+    0,
+    3,
+    1,
+    1,
+    2,
+    2
   ],
   "messages_by_channel": {
-    "@eRadarrua": 48,
-    "@kpszsu": 45,
-    "@mon1tor_ua": 5,
-    "@UkraineNow": 14,
-    "@DeepStateUA": 5
+    "@eRadarrua": 19,
+    "@kpszsu": 15,
+    "@mon1tor_ua": 2,
+    "@UkraineNow": 10,
+    "@DeepStateUA": 4
   },
   "recent_post_urls": {
-    "eRadarrua": "https://t.me/eRadarrua/139260",
+    "eRadarrua": "https://t.me/eRadarrua/139300",
     "kpszsu": "https://t.me/kpszsu/109108",
     "mon1tor_ua": "https://t.me/mon1tor_ua/80029",
-    "UkraineNow": "https://t.me/UkraineNow/86308",
-    "DeepStateUA": "https://t.me/DeepStateUA/24355"
+    "UkraineNow": "https://t.me/UkraineNow/86312",
+    "DeepStateUA": "https://t.me/DeepStateUA/24357"
   },
   "cited_post_urls": {
     "mon1tor_ua": "https://t.me/mon1tor_ua/80028",
@@ -84,6 +84,26 @@
     "eRadarrua": "https://t.me/eRadarrua/139235"
   },
   "media": [
+    {
+      "post_url": "https://t.me/UkraineNow/86312",
+      "post_id": 86312,
+      "channel": "UkraineNow",
+      "ts": "2026-12-31T17:16:25+00:00"
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/139300",
+      "post_id": 139300,
+      "channel": "eRadarrua",
+      "ts": "2026-12-31T16:19:11+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/e1om45NCEWOo7qDSqN2p-M2mUndIfnuYOFeMt3znc9-0emIlrJfSA5rJMdl173Fw4U5vuyX_W__21tOfcRbX-CamnNNJCiVupx5PcmxR_-Tp4a-3asX3jkyqvkBiyKE0kKp_3CBB6sEA2etxQ4jl_M3Wd-5GhOqvl4qM7bapEcrOiCFd8D90FJi4XQ1OsRi05OS_k54sLk-f1gnZLB7xEmspYjHHTL-Czo9Q6HQs4NLjj_Q0kwqTn7Nxu-5wB_nZo6aVVCgwezsSxZORbsfECA1hUjDRYp7GIjGxcSV3l9YZCBC-mW9bHIFddu3kYNW2jOVj9VI7q5pnWdN6mgJnhQ.jpg"
+    },
+    {
+      "post_url": "https://t.me/eRadarrua/139264",
+      "post_id": 139264,
+      "channel": "eRadarrua",
+      "ts": "2026-12-31T13:37:36+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/qNKh6Yc20T6mOc0tMZQNvKjWCGQWojUo9HrreObFsJjgXR-BlInItsNDdoVZVFlK801meagnZp2khPZzUluLZOg1fgrDLlyoZ-wwnlLeuKae1VEgLY-t2OR8pj_O_ZnLep3s6wUqimd4L2U3W1ekMzjWq0k0JGdb8nPI1ZRbTjn99b1fkHRfgOJRKecyh0AnBQPvKTurN7IKQ3GkNeek_3R29TE9aSbK_aec1BiqHKBNq60yHybrUgHVmtuUCvYJr2Ck0yCVUr9WDuZ_KSVy46MquDi-3_tdDLvgrORTdoYcCJrtoVi8lj6MfmKr7VUxCwAdOxOVY6tnkNsUyj3GEQ.jpg"
+    },
     {
       "post_url": "https://t.me/eRadarrua/139260",
       "post_id": 139260,
@@ -179,83 +199,22 @@
       "ts": "2026-12-30T18:25:51+00:00",
       "cdn_url": "https://cdn4.telesco.pe/file/DsuPFQ3l-5pIKxebq4PkdCrNMiIkkinY0nYanxMtzH3krMLxajRErYZ-Mo6MHxm9c9qi6d9I4vfeVLiT80sipS9yz9FGQq6RnTsuEkATmk28e9S2YyVsEbHBQIUoDSuIcMGetDiMsTLKQzqBoPqgjhtchWOP59IfhN8mTf7sCQ5q5fVyYThLWC2jKq4yBx6JIxMsJywzkkNcf_JnlLWVERiOj_x8wlZwRRCSb7m03MH9x-cMlXTwEOcx7e-TzT881aQbiUYGmc1ZkL7uKtTrsJmgoBTaRxcAFdp4YTKan_IGdDabZvbw6bHemmi1YGIrlusYbk-FFmB5ePfYCI2O1g.jpg",
       "companion_text_id": 139239
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/139235",
-      "post_id": 139235,
-      "channel": "eRadarrua",
-      "ts": "2026-12-30T17:58:53+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/BYLs2xbDHNa5njxxf_rL5vqU3GbrH5fBDC2S-7qRGNNlfIF6DVGdwBWLXBYs-ytsrEGSCJSvV-3J5h6hhpU3sgc_rTY9nY8oJ8Vl1fdn218YYiPmSUIk7Zac1crnBKkvKR9YCYH5RBtmwwwFJBK4NNUq84T4B51xju-hENaQpfglw3Z0wsDZGX6rJT9m5QNpZXaqh_aVo9xvOvkb_JhAdowDuJt81J9RphoaRLQroycQH01ub7OM_4x5oypBz2TNJpuhPztbOLvP69rzls-c6x8NzGAFiAC58X0Cn9Ov_Xj7hmcVr8khlZqy1GWT2nasqlvSIGXPUPq4WFe6Ht432g.jpg",
-      "companion_text_id": 139234
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/139229",
-      "post_id": 139229,
-      "channel": "eRadarrua",
-      "ts": "2026-12-30T17:25:26+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/Rh4F-oXBqLkMgs4yJMM3l4yLuOO-9H6BK4R5IGGJuF_kgiSqTbYyfH6I6tIc504Tqj7DDcZm-LfRTnw_94rTHFaMea4KrJ2jIiVNpj_luibll9GEry695yw3x8O6Jvobbz6H_RvizbP29mUum78Y3E56OrlB7xlLhdhsXZAjVXA4Kqjyi_jZTMUZPPEdNGO_tPeqMc7VI4MuHr7bp8qkvkEUteZjxTXM2G9lEn5OYUXZctO27yutXj5P50QdcL4m1P8wqRs3XIMbYkv9u9bDRPvwO_da_g1rhPudWMbFXBzsb9DT09SOilfaYLbtT-ZUFeQD_t1iXFS5teQ5s3sviA.jpg",
-      "companion_text_id": 139227
-    },
-    {
-      "post_url": "https://t.me/UkraineNow/86302",
-      "post_id": 86302,
-      "channel": "UkraineNow",
-      "ts": "2026-12-30T17:22:59+00:00"
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/139228",
-      "post_id": 139228,
-      "channel": "eRadarrua",
-      "ts": "2026-12-30T17:13:37+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/T81R0DlceZtZ1u-UfOofNfBR7YT5D3t9qVWltK2Z_OmHDMTLkXFcYWW0QFb7gF4t08q_jEpOM2yTuSDVI2xwqrGfvdc7YbNuo3DZXIp390asZh46o3GUUfo-DpEGJleSMBHgF5RfvKT_srCwZTsJchgXYGM44iGVIPQk7tXY46PFtHNkCbCDl-zB2aHYWr_IcA-IcJ9INo6nzAHOv08Y_ZvUphP31mw9DI0LDGvCCi5tbw6zeb4JahBPFN8sE88aernSLtkNRiVYFNneOtcHMV86jXWKjDDJnFMMn6adJFCOGXudjTKOG2M6y7x_TXoFYFIvekz0RREg0fO6iqP8Lg.jpg",
-      "companion_text_id": 139227
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/139227",
-      "post_id": 139227,
-      "channel": "eRadarrua",
-      "ts": "2026-12-30T17:13:07+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/r1E-PF-R_6sn7pnHfujYaQ3awUFJ5K9pEIV9p6_CMYokSfHpe8MwyfDzsb49CscgJISGZ3q5cfbxBydIy8FlKe7-ntA7ltNgYbFUEN_u7AJ_XHILdSupa3THsmh2r9dQ8BAcZjfJ1WCHzeKcs6SrmyCFKqtMggFxrXT050VVMp-OsXDcKaMPqRo3TjnNYi_chK6lOk_3iGRu2esli1IpEhepaXZQ822QHvxRycJzePN0ntZDOJqrJ0b6ZIolcEZv9QCvYjh0Nf7-rNTorqA4f3tQIu4Ea_AIT1-9kXv_frSlixkWKJ5kFfQVZhjcQnaknU8mJrWCBTYI5dpHJWkPhw.jpg",
-      "companion_text_id": 139226
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/139226",
-      "post_id": 139226,
-      "channel": "eRadarrua",
-      "ts": "2026-12-30T16:42:22+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/hXGqCv8W-lbQa07Sw9nULdtH2nTCb-4Dw4mugBN8Was77XJjjcKF0PfuTW1bQuNsDrJGWaUUP12GBKqERLPCiEADEBWNgNlxgBKRg57bYd524-fxHNy_5LaehTGgTqtkETr18qr4pxOfWzKAgZi9styQtiXTKNxueatXfvxx5oYuuVgi61_VttmXCzoV4qHMXavvrmf1ZL8HpeQ8mQ5szDX26nFWns5i0SuZ2dxM-CHeQkCZ7Znt2ZSa61ymlbbZ5-G34ZNyUheZiOrgCHlwx82GMW_KOVkPFJITTbRwRfhYAC_sB657AAZgJrd3nILF8VR7F21RX5DnDQ5vq2xZfA.jpg",
-      "companion_text_id": 139225
-    },
-    {
-      "post_url": "https://t.me/UkraineNow/86301",
-      "post_id": 86301,
-      "channel": "UkraineNow",
-      "ts": "2026-12-30T16:29:46+00:00"
     }
   ],
   "post_images": {
-    "eRadarrua/139243": "data/media/eRadarrua_139243.jpg",
+    "eRadarrua/139300": "data/media/eRadarrua_139300.jpg",
+    "eRadarrua/139260": "data/media/eRadarrua_139260.jpg",
+    "eRadarrua/139259": "data/media/eRadarrua_139260.jpg",
+    "eRadarrua/139264": "data/media/eRadarrua_139264.jpg",
+    "eRadarrua/139240": "data/media/eRadarrua_139240.jpg",
+    "eRadarrua/139239": "data/media/eRadarrua_139240.jpg",
+    "eRadarrua/139241": "data/media/eRadarrua_139241.jpg",
     "eRadarrua/139242": "data/media/eRadarrua_139242.jpg",
+    "eRadarrua/139243": "data/media/eRadarrua_139243.jpg",
     "eRadarrua/139256": "data/media/eRadarrua_139256.jpg",
     "eRadarrua/139254": "data/media/eRadarrua_139256.jpg",
     "eRadarrua/139258": "data/media/eRadarrua_139258.jpg",
-    "eRadarrua/139259": "data/media/eRadarrua_139258.jpg",
-    "eRadarrua/139260": "data/media/eRadarrua_139260.jpg",
-    "eRadarrua/139224": "data/media/eRadarrua_139224.jpg",
-    "eRadarrua/139223": "data/media/eRadarrua_139224.jpg",
-    "eRadarrua/139226": "data/media/eRadarrua_139226.jpg",
-    "eRadarrua/139225": "data/media/eRadarrua_139226.jpg",
-    "eRadarrua/139227": "data/media/eRadarrua_139227.jpg",
-    "eRadarrua/139228": "data/media/eRadarrua_139228.jpg",
-    "eRadarrua/139229": "data/media/eRadarrua_139229.jpg",
-    "eRadarrua/139235": "data/media/eRadarrua_139235.jpg",
-    "eRadarrua/139234": "data/media/eRadarrua_139235.jpg",
     "eRadarrua/139238": "data/media/eRadarrua_139238.jpg",
-    "eRadarrua/139239": "data/media/eRadarrua_139238.jpg",
-    "eRadarrua/139240": "data/media/eRadarrua_139240.jpg",
-    "eRadarrua/139241": "data/media/eRadarrua_139241.jpg",
-    "eRadarrua/139208": "data/media/eRadarrua_139208.jpg",
-    "eRadarrua/139207": "data/media/eRadarrua_139208.jpg",
     "kpszsu/109107": "data/media/kpszsu_109107.jpg",
     "kpszsu/109108": "data/media/kpszsu_109107.jpg"
   },
@@ -353,17 +312,12 @@
     "regional_response": "Czech initiative 'Gift for Putin' raised 1.5 million EUR for BM-21 MT MLRS for Ukrainian intelligence, totaling 18.6 million EUR in 2026. Lithuania approved procurement of 10 Magura naval drones from Uforce Global for Baltic Sea reconnaissance, port defense, and underwater infrastructure protection. Burundi formally protested Russian recruitment of its citizens. Turkey removed Russian S-400 systems but destination undisclosed. Winter aid program distributing 3,000 UAH to 8.7 million Ukrainians underway with 8.7 billion UAH allocated.",
     "intelligence_notes": "Russian UAV routing consistency suggests fixed targeting priorities on energy infrastructure rather than tactical adaptation. Kinzhal launches from Khmelnytskyi and Ternopil regions indicate possible use of MiG-31K carriers operating from western Russian airfields or Belarus. Lgov strike precision suggests high-quality intelligence on Russian command post locations. Ukrainian active protection system deployment on 92nd Brigade vehicles marks first combat use of indigenous hard-kill APS. Prisoner exchange delegation including Budanov, Arakhamia, Lubinets, Vereshchuk signals high-level coordination. Czech and Lithuanian procurements reflect sustained European defense industrial support."
   },
+  "stale_summary": true,
   "missiles": 735,
   "drones": 69827,
   "kpszsu_timeline": [
-    10,
     4,
-    4,
-    5,
-    1,
     7,
-    6,
-    5,
     1,
     0,
     0,
@@ -379,6 +333,12 @@
     0,
     0,
     0,
-    2
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
   ]
 }
