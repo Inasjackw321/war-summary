@@ -1,7 +1,7 @@
 {
   "conflict": "Ukraine-Russia War",
-  "updated_at": "2026-12-30T20:01:51.577885+00:00",
-  "message_count": 364,
+  "updated_at": "2026-12-31T01:17:15.110884+00:00",
+  "message_count": 318,
   "channels": [
     "eRadarrua",
     "kpszsu",
@@ -20,7 +20,7 @@
     0,
     0,
     0,
-    0,
+    690,
     0,
     0,
     0,
@@ -29,61 +29,73 @@
     0,
     0,
     0,
-    0,
-    0,
     690,
     0,
     0,
-    690
+    0,
+    0,
+    0
   ],
   "combined_activity_timeline": [
-    3,
+    9,
+    10,
     2,
-    8,
-    3,
-    32,
-    10,
-    6,
-    5,
-    12,
+    20,
     19,
-    25,
-    33,
-    55,
-    12,
-    17,
-    16,
-    21,
-    14,
-    14,
-    10,
-    5,
+    18,
+    47,
+    42,
     15,
-    11,
-    16
+    13,
+    16,
+    22,
+    15,
+    13,
+    8,
+    5,
+    12,
+    14,
+    14,
+    2,
+    0,
+    0,
+    1,
+    1
   ],
   "messages_by_channel": {
-    "@eRadarrua": 100,
-    "@kpszsu": 137,
-    "@mon1tor_ua": 103,
-    "@UkraineNow": 20,
-    "@DeepStateUA": 4
+    "@eRadarrua": 96,
+    "@kpszsu": 136,
+    "@mon1tor_ua": 61,
+    "@UkraineNow": 19,
+    "@DeepStateUA": 6
   },
   "recent_post_urls": {
-    "eRadarrua": "https://t.me/eRadarrua/139253",
-    "kpszsu": "https://t.me/kpszsu/109103",
+    "eRadarrua": "https://t.me/eRadarrua/139255",
+    "kpszsu": "https://t.me/kpszsu/109106",
     "mon1tor_ua": "https://t.me/mon1tor_ua/80029",
-    "UkraineNow": "https://t.me/UkraineNow/86304",
-    "DeepStateUA": "https://t.me/DeepStateUA/24346"
+    "UkraineNow": "https://t.me/UkraineNow/86305",
+    "DeepStateUA": "https://t.me/DeepStateUA/24355"
   },
   "cited_post_urls": {
-    "mon1tor_ua": "https://t.me/mon1tor_ua/79920",
-    "eRadarrua": "https://t.me/eRadarrua/138907",
-    "DeepStateUA": "https://t.me/DeepStateUA/24342",
-    "UkraineNow": "https://t.me/UkraineNow/86276",
-    "kpszsu": "https://t.me/kpszsu/108705"
+    "mon1tor_ua": "https://t.me/mon1tor_ua/80021",
+    "eRadarrua": "https://t.me/eRadarrua/139220",
+    "UkraineNow": "https://t.me/UkraineNow/86289",
+    "DeepStateUA": "https://t.me/DeepStateUA/24343",
+    "kpszsu": "https://t.me/kpszsu/109092"
   },
   "media": [
+    {
+      "post_url": "https://t.me/DeepStateUA/24354",
+      "post_id": 24354,
+      "channel": "DeepStateUA",
+      "ts": "2026-12-31T00:08:41+00:00"
+    },
+    {
+      "post_url": "https://t.me/UkraineNow/86305",
+      "post_id": 86305,
+      "channel": "UkraineNow",
+      "ts": "2026-12-30T20:30:15+00:00"
+    },
     {
       "post_url": "https://t.me/UkraineNow/86304",
       "post_id": 86304,
@@ -215,25 +227,9 @@
       "post_id": 86298,
       "channel": "UkraineNow",
       "ts": "2026-12-30T14:34:24+00:00"
-    },
-    {
-      "post_url": "https://t.me/eRadarrua/139208",
-      "post_id": 139208,
-      "channel": "eRadarrua",
-      "ts": "2026-12-30T14:20:15+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/Z2STEK873lFDQjYsc6jumfOWY8ADsGPRUwFw5snFEfPNc1IpiZAmh8WOrdfLDbakpD-8wkQA_ixQiP-Kw1LrdUd72gXp_EJIA6gaTuWPYuRFC4DQCE_3a-8fQpjsqxucwx9-qTarB8iwc4PA9X41Rm7KeBMnyvhcS1GQQs366U5Cv13SNShO7-uGhDmkWp9j5YASsefF1t_84ZfW7UHDHg_qA4GoM79PrH8Dbjfzhi8zvEqUBUZW2D1b-Vj4tYl9nmNx6Hh3La--W0TcAKMoPgVo94HdPWqvpC50H8NIeBeTyh4OmnA_CyzQd8p3oHaySlZX1iUhQoZXrqDi0xUhog.jpg",
-      "companion_text_id": 139207
-    },
-    {
-      "post_url": "https://t.me/DeepStateUA/24345",
-      "post_id": 24345,
-      "channel": "DeepStateUA",
-      "ts": "2026-12-30T14:05:06+00:00"
     }
   ],
   "post_images": {
-    "eRadarrua/139235": "data/media/eRadarrua_139235.jpg",
-    "eRadarrua/139234": "data/media/eRadarrua_139235.jpg",
     "eRadarrua/139238": "data/media/eRadarrua_139238.jpg",
     "eRadarrua/139239": "data/media/eRadarrua_139238.jpg",
     "eRadarrua/139240": "data/media/eRadarrua_139240.jpg",
@@ -251,120 +247,134 @@
     "eRadarrua/139227": "data/media/eRadarrua_139227.jpg",
     "eRadarrua/139228": "data/media/eRadarrua_139228.jpg",
     "eRadarrua/139229": "data/media/eRadarrua_139229.jpg",
+    "eRadarrua/139235": "data/media/eRadarrua_139235.jpg",
+    "eRadarrua/139234": "data/media/eRadarrua_139235.jpg",
     "eRadarrua/139170": "data/media/eRadarrua_139170.jpg",
     "eRadarrua/139169": "data/media/eRadarrua_139170.jpg",
     "eRadarrua/139171": "data/media/eRadarrua_139171.jpg",
     "kpszsu/108997": "data/media/kpszsu_108997.jpg",
     "kpszsu/108995": "data/media/kpszsu_108997.jpg"
   },
-  "summary": "Russia is preparing a massive combined missile and drone strike over 12 hours targeting energy infrastructure across Ukraine, with Tu-160 bombers launched from the Far East and Iskander-M ballistic missiles from Bryansk region. Ukrainian air defenses are engaging numerous Shahed/Geran drones across multiple regions, with interceptions reported over Kyiv. International support shifts include Romanian aid via NATO, Italian suspension of weapons deliveries, and Ukrainian acquisition of additional Patriot missiles.",
+  "summary": "Russia launched a massive 14-hour missile and drone barrage across Ukraine targeting energy infrastructure, employing Kh-101, Iskander-M, Zircon, Geran-5, and Geran-4 systems. Ukrainian forces struck the Khanskaya airbase in Adygea, approximately 450 km from the front line, likely damaging Su-34 fighter-bombers. A prisoner exchange returned 350 Ukrainians from Russian captivity while widespread power outages affected at least ten oblasts.",
   "key_points": [
-    "Russia plans massive combined strike using Kh-101, Kh-69, Iskander-M, Zircon, Onyx, Geran-5/4 targeting energy infrastructure in nine Ukrainian cities. (Source: @mon1tor_ua/79920)",
-    "Tu-160 bombers launched from Far East; cruise missiles expected in Ukrainian airspace 06:30–07:00. (Source: @eRadarrua/138907)",
-    "High threat of Iskander-M ballistic missile launches from Bryansk region. (Source: @mon1tor_ua/79922)",
-    "Over 12 Shahed launch groups from Primorsko-Akhtarsk and 3 reactive groups from Orel detected. (Source: @eRadarrua/138906)",
-    "Ukrainian air defense shot down Geran-5 over Podilskyi Bridge in Kyiv. (Source: @mon1tor_ua/79911)",
-    "Ukraine's ballistic missile program hit Russian Electrodetal plant in Bryansk, produces Iskander/Kinzhal components. (Source: @DeepStateUA/24342)",
-    "Romania allocates €56 million military aid via NATO PURL; Italy suspends weapons supplies until 2027 elections. (Source: @UkraineNow/86276, @DeepStateUA/24341)",
-    "Zelensky warns of massive Russian missile strikes next night and day until New Year ceasefire. (Source: @UkraineNow/86284)"
+    "Russia conducted a 14-hour mass missile and drone attack using Kh-101, Iskander-M, Zircon, Geran-5, and Geran-4 systems targeting energy infrastructure and hydroelectric plants across dozens of Ukrainian cities. (Source: @mon1tor_ua/80021)",
+    "Ukrainian forces struck the Khanskaya military airbase near Maykop in Adygea, approximately 450 km from the front line, with reports of Su-34 fighter-bombers hit, powerful explosions, fire, and secondary detonations. (Source: @eRadarrua/139220)",
+    "A prisoner exchange returned 350 Ukrainian personnel from Russian captivity at the Nova Huta checkpoint on the Belarus border. (Source: @eRadarrua/139208)",
+    "Ballistic missiles struck Chernihiv and Rivne, while a Kinzhal missile was launched from Khmelnytskyi toward Ternopil's Kremenets district. (Source: @mon1tor_ua/80011, @mon1tor_ua/80014, @mon1tor_ua/80025)",
+    "Widespread power outages affected Dnipro, Poltava, Chernihiv, Kharkiv, Sumy, Zaporizhzhia, Kryvyi Rih, and partially Kyiv where metro lines stopped due to voltage loss. (Source: @eRadarrua/139221)",
+    "Ukrainian drones attacked Sevastopol, causing a fire in the Striletskaya Bay area where a Russian naval military school is located. (Source: @UkraineNow/86289)",
+    "Ukraine struck a railway bridge, warehouses, and MESH network relays in occupied territories of Kherson, Zaporizhzhia, Donetsk, and Luhansk oblasts, hitting 11 military targets. (Source: @UkraineNow/86303)",
+    "A second ceasefire period began at 23:01 across Ukraine and Black Sea waters until January 1, 23:01, though the General Staff warned not to ignore air alerts. (Source: @UkraineNow/86305)"
   ],
-  "sentiment": "escalating",
-  "intensity": 9,
+  "sentiment": "volatile",
+  "intensity": 8,
   "sections": {
-    "executive_summary": "Russia is preparing a massive combined missile and drone strike over 12 hours targeting energy infrastructure across Ukraine, with Tu-160 bombers launched from the Far East and Iskander-M ballistic missiles from Bryansk region. Ukrainian air defenses are engaging numerous Shahed/Geran drones across multiple regions, with interceptions reported over Kyiv. International support shifts include Romanian aid via NATO, Italian suspension of weapons deliveries, and Ukrainian acquisition of additional Patriot missiles.",
+    "executive_summary": "Russia launched a massive 14-hour missile and drone barrage across Ukraine targeting energy infrastructure, employing Kh-101, Iskander-M, Zircon, Geran-5, and Geran-4 systems. Ukrainian forces struck the Khanskaya airbase in Adygea, approximately 450 km from the front line, likely damaging Su-34 fighter-bombers. A prisoner exchange returned 350 Ukrainians from Russian captivity while widespread power outages affected at least ten oblasts.",
     "ukraine": {
       "points": [
-        "Ukraine's missile program achieved first combat use in 2026, striking the Russian Electrodetal plant in Bryansk Oblast which produces components for Iskander and Kinzhal missiles, with plans to scale production by 2027. (Source: @DeepStateUA/24342)",
-        "Ukrainian forces ordered over 1 million UAVs, loitering munitions, and EW systems via the Brave1 Market since August 2025, with 846,000 units delivered and 750,000 ordered in 2026 totaling 64 billion UAH. (Source: @DeepStateUA/24339)",
-        "President Zelensky warned that the next night and day until a New Year ceasefire could be very difficult due to Russian preparations for a massive missile strike. (Source: @UkraineNow/86284)",
-        "Foreign Minister Sybiha confirmed Ukraine secured additional Patriot missiles from undisclosed partner capitals following Zelensky's diplomatic efforts. (Source: @UkraineNow/86285)",
-        "Commander of Unmanned Systems Forces Robert Brovdi stated Ukraine increased strike depth into Russia from 904 km to over 2,500 km, enabling direct strikes on Russian territory. (Source: @UkraineNow/86281)"
+        "Ukrainian forces conducted a long-range strike on the Khanskaya military airbase near Maykop in Adygea, approximately 450 km from the front line, with the General Staff reporting hits on Su-34 fighter-bombers, powerful explosions, fire, and secondary detonations at the base used to launch glide bombs against Zaporizhzhia. (Source: @eRadarrua/139220, @UkraineNow/86292)",
+        "Ukraine struck 11 military targets in temporarily occupied territories including a railway bridge, warehouses, and MESH network relays across Kherson, Zaporizhzhia, Donetsk, and Luhansk oblasts according to the General Staff. (Source: @UkraineNow/86303)",
+        "Ukrainian drones attacked Sevastopol, causing a fire in the Striletskaya Bay area where a Russian naval military school is located, per local reports. (Source: @UkraineNow/86289)",
+        "A Ukrainian delegation including Kyrylo Budanov, Davyd Arakhamia, Dmytro Lubinets, and Iryna Vereshchuk arrived at the Nova Huta checkpoint on the Belarus border for a prisoner exchange that returned 350 Ukrainians from Russian captivity. (Source: @UkraineNow/86295, @eRadarrua/139208)",
+        "The Czech initiative 'Dárek pro Putina' raised nearly 1.5 million euros for a modernized BM-21 MT multiple rocket launcher system for Ukrainian intelligence, bringing total 2026 fundraising to 18.6 million euros. (Source: @UkraineNow/86302)",
+        "The Ukrainian Cabinet extended simplified customs procedures for importing drones, sights, and other military equipment through 2027, exempting such goods from import duties and customs guarantees. (Source: @DeepStateUA/24343)",
+        "A second ceasefire period commenced at 23:01 across all Ukrainian territory and Black Sea waters until January 1, 23:01, though the General Staff urged citizens not to ignore air raid alerts despite the announced 'New Year truce'. (Source: @UkraineNow/86305)"
       ]
     },
     "russia": {
       "points": [
-        "Russian forces launched Tu-160 strategic bombers from Far East airfields, with expected cruise missile entry into Ukrainian airspace around 06:30–07:00, contingent on no intermediate landing at Belaya airbase. (Source: @eRadarrua/138907)",
-        "Multiple Shahed/Geran launch groups detected: 12 groups from Primorsko-Akhtarsk and 3 reactive groups from Orel, indicating large-scale drone attack preparation. (Source: @eRadarrua/138906)",
-        "High threat of Iskander-M ballistic missile launches from Bryansk region reported by monitoring channels. (Source: @mon1tor_ua/79922)",
-        "Russian strike plan includes Kh-101, Kh-69, Iskander-M, S-400, Zircon, Onyx, Geran-5, and Geran-4 missiles targeting energy infrastructure in Kyiv, Vyshhorod, Kaniv, Kremenchuk, Svitlovodsk, Dnipro, Burshtyn, Nalyvaikivka, and Dobrotvir. (Source: @mon1tor_ua/79920)",
-        "GRU recruiting European civilians via Telegram as disposable agents for sabotage; 10 individuals prosecuted in Lithuania and Poland for parcel arson, including Ukrainian citizen Vasilij Kovacs detained in Latvia. (Source: @DeepStateUA/24340)"
+        "Russia executed a 14-hour mass missile and drone attack employing Kh-101 cruise missiles, Iskander-M ballistic missiles, Zircon anti-ship missiles, Geran-5 small missiles, and Geran-4 loitering munitions, with the adversary focusing on energy infrastructure and hydroelectric plants across dozens of Ukrainian cities. (Source: @mon1tor_ua/80021, @mon1tor_ua/80022)",
+        "Ballistic missiles struck Chernihiv and Rivne, while a Kinzhal air-launched ballistic missile was launched from Khmelnytskyi region toward Ternopil's Kremenets district, per monitoring channels. (Source: @mon1tor_ua/80011, @mon1tor_ua/80014, @mon1tor_ua/80025)",
+        "Seven Kh-101 cruise missiles were launched from Dnipropetrovsk region toward Poltava's Kremenets district, with two additional Kh-101s targeting Dnipro city. (Source: @mon1tor_ua/79995)",
+        "Russian forces deployed numerous Geran-4 reactive UAVs across northern, eastern, and southern Ukraine, with sightings reported over Zhytomyr, Rivne, Kyiv, Chernihiv, Kharkiv, Dnipropetrovsk, Kirovohrad, Mykolaiv, Odesa, and Zaporizhzhia regions moving westward. (Source: @kpszsu/109092, @kpszsu/109087, @kpszsu/109070, @kpszsu/109050, @kpszsu/109097, @kpszsu/109103, @kpszsu/109084, @kpszsu/109098, @kpszsu/109100, @kpszsu/109102, @kpszsu/109079, @kpszsu/109077, @kpszsu/109082, @kpszsu/109047, @kpszsu/109093, @kpszsu/109081)",
+        "Russian attacks caused massive power outages across Sumy, Kharkiv, Poltava, Kirovohrad, Dnipropetrovsk, Zaporizhzhia, Donetsk, and Chernihiv oblasts, with emergency shutdowns in Mykolaiv, Odesa, Kyiv oblasts and Kyiv city, and metro lines partially halted in Kyiv due to external power loss. (Source: @eRadarrua/139221, @UkraineNow/86301)",
+        "Russian air defenses were active in Adygea and neighboring Krasnodar Krai during the Ukrainian strike on Khanskaya airbase, with drone danger declared in Adygea and missile danger in Krasnodar Krai. (Source: @eRadarrua/139220)",
+        "DeepStateMap reported Russian forces advanced near Bilytske on the eastern front. (Source: @DeepStateUA/24355)"
       ]
     },
     "eastern_front": {
       "points": [
-        "Russian reactive and strike UAVs observed west of Kramatorsk moving on a north-easterly course in Donetsk Oblast. (Source: @kpszsu/108705)",
-        "Five reactive Shaheds launched from Donetsk Oblast toward Zaporizhzhia. (Source: @mon1tor_ua/79923)"
+        "DeepStateMap indicated Russian forces advanced near Bilytske in the eastern sector. (Source: @DeepStateUA/24355)",
+        "Ukrainian forces struck 11 military targets in temporarily occupied Donetsk and Luhansk oblasts including a railway bridge, warehouses, and MESH network relays per the General Staff. (Source: @UkraineNow/86303)",
+        "A reactive UAV was observed moving from Donetsk region toward Kharkiv region on course to Lozova. (Source: @kpszsu/109102)",
+        "Reactive UAVs were reported over Zaporizhzhia from south and east, and over Dnipropetrovsk region near Marhanets and Hirnytske. (Source: @kpszsu/109084, @kpszsu/109103)",
+        "Multiple reactive UAV groups were tracked over Dnipropetrovsk (2 groups) and Kirovohrad (3 groups) regions per radar monitoring. (Source: @eRadarrua/139226)",
+        "A reactive UAV was spotted near Nikopol in Dnipropetrovsk region, with several UAVs over Black Sea waters. (Source: @eRadarrua/139253)",
+        "Two reactive UAVs passed near Haidamatske in Kirovohrad region from northern Dnipropetrovsk toward Pavlysh. (Source: @eRadarrua/139223)"
       ]
     },
     "northern_front": {
       "points": [
-        "Russian reactive UAVs heading toward Olyshivka and Oster in Chernihiv Oblast. (Source: @kpszsu/108724)",
-        "Multiple reactive UAV groups detected in Chernihiv Oblast: 8 strike UAVs past Berezna, 3 new from Bryansk region, plus reactive UAVs past Olyshivka and Snovsk. (Source: @eRadarrua/138908, @eRadarrua/138882)",
-        "Chernihiv Oblast also launched Geran-5 missiles toward Kyiv's Vyshhorod district and reactive UAVs toward Kyiv region. (Source: @mon1tor_ua/79921, @mon1tor_ua/79910)",
-        "High threat of Iskander-M ballistic missiles from Bryansk region. (Source: @mon1tor_ua/79922)",
-        "Ukrainian ballistic missile strike hit Electrodetal plant in Bryansk Oblast, producing Iskander/Kinzhal components. (Source: @DeepStateUA/24342)"
+        "Ballistic missiles struck Chernihiv city, with reactive UAVs reported north and south of Chernihiv moving toward Kyiv region. (Source: @mon1tor_ua/80011, @mon1tor_ua/80012, @kpszsu/109087)",
+        "Reactive UAVs were tracked on eastern Kyiv region heading west toward Koziatyn, and from Chernihiv region toward Kyiv region (Velyka Dymerka/Kyiv). (Source: @kpszsu/109050, @kpszsu/109100)",
+        "Reactive UAVs passed near Lipova Dolyna on course to Chernihiv region, and near Snovsk and Berezna in Chernihiv region. (Source: @kpszsu/109097, @kpszsu/109079)",
+        "Reactive UAV groups were detected over Chernihiv (1 group), Kyiv (2 groups), and Sumy (1 strike UAV group) regions per radar monitoring. (Source: @eRadarrua/139227)",
+        "A reactive UAV was observed on northern Zhytomyr region heading toward Rivne region, and another on northern Khmelnytskyi from Zhytomyr. (Source: @kpszsu/109092, @kpszsu/109070)",
+        "A reactive UAV passed near Rafalivka in Rivne region heading toward Volyn, and another from Rivne toward Volyn's Lutsk district. (Source: @kpszsu/109093, @mon1tor_ua/80028)",
+        "A Geran-5 missile from Chernihiv region targeted Kyiv region's Brovary district, with a reactive UAV reported near Brovary/Trypillia triggering air alerts in the capital. (Source: @mon1tor_ua/80028, @eRadarrua/139247)"
       ]
     },
     "southern_front": {
       "points": [
-        "Russian reactive UAVs from Mykolaiv Oblast moving westward toward Odesa Oblast, including toward Ivanivka. (Source: @kpszsu/108702, @kpszsu/108721)",
-        "Mykolaiv Oblast also launched reactive UAVs south of Bereznehuvate westward and toward Yelane and Olshanske. (Source: @kpszsu/108703, @kpszsu/108706)",
-        "Geran-5 missiles from Mykolaiv Oblast toward Odesa Oblast (4 missiles) and reactive Shaheds toward Kirovohrad Oblast (Kropyvnytskyi district). (Source: @mon1tor_ua/79921, @mon1tor_ua/79923)",
-        "Reactive Shahed from Zaporizhzhia toward Kherson Oblast. (Source: @mon1tor_ua/79923)",
-        "Reactive UAV heading toward Zaporizhzhia from the south. (Source: @kpszsu/108734)"
+        "Ukrainian drones attacked Sevastopol causing a fire in Striletskaya Bay area where a Russian naval military school is located. (Source: @UkraineNow/86289)",
+        "Ukrainian forces struck 11 military targets in temporarily occupied Kherson and Zaporizhzhia oblasts including a railway bridge, warehouses, and MESH network relays. (Source: @UkraineNow/86303)",
+        "A reactive UAV was reported on southern Odesa region heading toward Reni. (Source: @kpszsu/109098)",
+        "Several UAVs were detected over Black Sea waters per radar monitoring. (Source: @eRadarrua/139253)",
+        "Reactive UAVs were reported over Zaporizhzhia from north and south moving west. (Source: @kpszsu/109084)",
+        "A reactive UAV passed near Perechepyne in Dnipropetrovsk region heading toward Poltava region. (Source: @kpszsu/109077)",
+        "A reactive UAV was observed on western Mykolaiv region heading north. (Source: @kpszsu/109082)"
       ]
     },
     "air_war": {
       "points": [
-        "Tu-160 bombers launched from Far East; cruise missiles expected in Ukrainian airspace 06:30–07:00. (Source: @eRadarrua/138907)",
-        "Over 12 Shahed launch groups from Primorsko-Akhtarsk and 3 reactive groups from Orel detected. (Source: @eRadarrua/138906)",
-        "Massive combined strike planned with Kh-101, Kh-69, Iskander-M, S-400, Zircon, Onyx, Geran-5, Geran-4 targeting energy infrastructure in nine cities. (Source: @mon1tor_ua/79920)",
-        "Ukrainian air defense shot down Geran-5 over Podilskyi Bridge in Kyiv. (Source: @mon1tor_ua/79911)",
-        "Multiple Geran-5 missiles and reactive Shaheds tracked across Kyiv, Zhytomyr, Chernihiv, Rivne, Khmelnytskyi, Ternopil, Vinnytsia, Lviv regions. (Source: @mon1tor_ua/79910, @mon1tor_ua/79921, @mon1tor_ua/79923, @kpszsu/108729, @kpszsu/108726, @kpszsu/108737, @kpszsu/108733, @kpszsu/108735)",
-        "High threat of Iskander-M ballistic missiles from Bryansk region. (Source: @mon1tor_ua/79922)",
-        "Ukrainian ballistic missile program achieved first combat use in 2026, hitting Russian military plant in Bryansk. (Source: @DeepStateUA/24342)"
+        "Russia launched a 14-hour mass attack using Kh-101 cruise missiles, Iskander-M ballistic missiles, Zircon anti-ship missiles, Geran-5 small missiles, and Geran-4 loitering munitions targeting energy infrastructure and hydroelectric plants across dozens of Ukrainian cities. (Source: @mon1tor_ua/80021, @mon1tor_ua/80022)",
+        "Ballistic missiles struck Chernihiv and Rivne; a Kinzhal missile launched from Khmelnytskyi toward Ternopil's Kremenets district; seven Kh-101s from Dnipropetrovsk toward Poltava's Kremenets district and two Kh-101s toward Dnipro. (Source: @mon1tor_ua/80011, @mon1tor_ua/80014, @mon1tor_ua/80025, @mon1tor_ua/79995)",
+        "Ukrainian forces struck Khanskaya airbase in Adygea (~450 km from front) with long-range weapons, reporting hits on Su-34 fighter-bombers, powerful explosions, fire, and secondary detonations; Russian air defenses activated in Adygea and Krasnodar Krai. (Source: @eRadarrua/139220, @UkraineNow/86292)",
+        "Numerous Geran-4 reactive UAVs detected across Ukraine: Zhytomyr, Rivne, Kyiv, Chernihiv, Kharkiv, Dnipropetrovsk, Kirovohrad, Mykolaiv, Odesa, Zaporizhzhia, Volyn, and Black Sea waters, mostly moving westward. (Source: @kpszsu/109092, @kpszsu/109087, @kpszsu/109070, @kpszsu/109050, @kpszsu/109097, @kpszsu/109103, @kpszsu/109084, @kpszsu/109098, @kpszsu/109100, @kpszsu/109102, @kpszsu/109079, @kpszsu/109077, @kpszsu/109082, @kpszsu/109047, @kpszsu/109093, @kpszsu/109081, @eRadarrua/139219, @eRadarrua/139242, @eRadarrua/139226, @eRadarrua/139227, @eRadarrua/139253, @mon1tor_ua/80028)",
+        "Air raid alerts activated across multiple regions including Kyiv (yellow level, UAV threat), with all-clear in Kyiv at 21:36; alerts also in Adygea (drone danger) and Krasnodar Krai (missile danger). (Source: @eRadarrua/139248, @eRadarrua/139251, @eRadarrua/139247, @eRadarrua/139220)",
+        "Ukrainian drones attacked Sevastopol causing fire at Striletskaya Bay naval school area; Ukrainian strikes hit railway bridge, warehouses, MESH relays in occupied Kherson, Zaporizhzhia, Donetsk, Luhansk (11 targets). (Source: @UkraineNow/86289, @UkraineNow/86303)",
+        "A strike hit a substation in western Ukraine (Zakhidnoukrainska), likely causing power disruptions in western oblasts. (Source: @mon1tor_ua/80019)"
       ]
     },
     "key_developments": [
-      "Russia preparing massive 12-hour combined strike using Kh-101, Kh-69, Iskander-M, Zircon, Onyx, Geran-5/4 targeting energy infrastructure in Kyiv, Vyshhorod, Kaniv, Kremenchuk, Svitlovodsk, Dnipro, Burshtyn, Nalyvaikivka, Dobrotvir. (Source: @mon1tor_ua/79920)",
-      "Tu-160 bombers launched from Far East; cruise missiles expected in Ukrainian airspace 06:30–07:00 unless bombers land at Belaya airbase first. (Source: @eRadarrua/138907)",
-      "12 Shahed launch groups from Primorsko-Akhtarsk and 3 reactive groups from Orel detected, indicating large-scale drone attack. (Source: @eRadarrua/138906)",
-      "High threat of Iskander-M ballistic missile launches from Bryansk region reported by multiple monitoring channels. (Source: @mon1tor_ua/79922)",
-      "Ukrainian air defense intercepted Geran-5 missile over Podilskyi Bridge in Kyiv. (Source: @mon1tor_ua/79911)",
-      "Ukraine's ballistic missile program struck Russian Electrodetal plant in Bryansk, which produces Iskander/Kinzhal components, marking first combat use. (Source: @DeepStateUA/24342)",
-      "Romania pledged €56 million military aid via NATO PURL; Italy suspended weapons deliveries until 2027 elections; Ukraine secured additional Patriot missiles from undisclosed partners. (Source: @UkraineNow/86276, @DeepStateUA/24341, @UkraineNow/86285)"
+      "Russia conducted a 14-hour mass missile/drone attack using Kh-101, Iskander-M, Zircon, Geran-5, Geran-4 targeting energy infrastructure and HPPs across dozens of cities. (Source: @mon1tor_ua/80021)",
+      "Ukraine struck Khanskaya airbase in Adygea (~450 km deep) likely hitting Su-34s, with explosions, fire, secondary detonations reported. (Source: @eRadarrua/139220)",
+      "Prisoner exchange returned 350 Ukrainians at Nova Huta checkpoint; delegation included Budanov, Arakhamia, Lubinets, Vereshchuk. (Source: @eRadarrua/139208, @UkraineNow/86295)",
+      "Ballistic missiles hit Chernihiv and Rivne; Kinzhal launched from Khmelnytskyi to Ternopil's Kremenets district. (Source: @mon1tor_ua/80011, @mon1tor_ua/80014, @mon1tor_ua/80025)",
+      "Massive blackouts across 10+ oblasts: Dnipro, Poltava, Chernihiv, Kharkiv, Sumy, Zaporizhzhia, Kryvyi Rih, partial Kyiv metro halt. (Source: @eRadarrua/139221)",
+      "Ukraine hit 11 targets in occupied Kherson, Zaporizhzhia, Donetsk, Luhansk: railway bridge, warehouses, MESH relays. (Source: @UkraineNow/86303)",
+      "Second ceasefire period started 23:01 Dec 30 until Jan 1 23:01; General Staff warns not to ignore air alerts. (Source: @UkraineNow/86305)"
     ],
-    "threat_assessment": "The scale and diversity of planned Russian strikes, combining strategic bombers, ballistic missiles, hypersonic weapons, and mass drone swarms, indicates an intent to overwhelm Ukrainian air defenses and cripple energy infrastructure before the New Year. The involvement of Tu-160s from Far East demonstrates extended reach and coordination complexity. Ukrainian missile program progress, including the Bryansk plant strike, introduces a nascent but growing counter-strike capability. Continued Western air defense support, particularly Patriot missiles, remains critical for intercepting high-value targets. The GRU's European sabotage campaign adds an asymmetric dimension to the threat landscape.",
-    "regional_response": "Romania's €56 million allocation via NATO's PURL mechanism reflects sustained Eastern European commitment, while Italy's decision to delay weapons deliveries until after 2027 elections signals political fragmentation in Western support. Ukraine's diplomatic success in securing additional Patriot missiles from undisclosed partners highlights the importance of bilateral channels amid multilateral uncertainties. The EU's collective response remains uneven, with frontline states pushing for accelerated aid while others impose conditional timelines. This divergence may affect Ukraine's ability to sustain long-range strike capabilities and air defense coverage.",
-    "intelligence_notes": "Russian GRU recruitment of disposable agents via Telegram for sabotage operations in Europe, evidenced by prosecutions in Lithuania and Poland, reveals a low-cost, high-deniability"
+    "threat_assessment": "The 14-hour Russian barrage demonstrates sustained long-range strike capacity combining cruise, ballistic, and hypersonic missiles with mass loitering munitions, specifically targeting energy infrastructure to maximize civilian impact during winter. Ukraine's successful strike on Khanskaya airbase 450 km inside Russia signals growing deep-strike capability against forward aviation assets that deliver glide bombs. The simultaneous prisoner exchange and announced ceasefire suggest parallel diplomatic tracks, but the General Staff's warning to heed air alerts indicates low confidence in Russian adherence. Widespread blackouts across ten oblasts reveal critical energy grid vulnerability ahead of peak winter demand.",
+    "regional_response": "Lithuania approved procurement of 10 Magura naval drones from Uforce Global Limited for Baltic Sea reconnaissance, port defense, and critical infrastructure protection, citing combat-proven technology in Ukraine. The Czech 'Gift for Putin' initiative raised 1.5 million euros for a modernized BM-21 MT rocket launcher for Ukrainian intelligence, totaling 18.6 million euros in 2026. Turkey reportedly disposed of Russian S-400 systems purchased in 2019, with details promised December 31, potentially altering NATO air defense dynamics. Ukraine extended simplified drone import procedures through 2027, facilitating sustained foreign materiel support.",
+    "intelligence_notes": "OSINT analysis of the Khanskaya strike suggests probable missile attack rather than drone-only, with possible air defense system damage alongside Su-34 losses. The attack pattern — Kh-101s from Dnipropetrovsk direction, Iskanders on Chernihiv/Rivne, Kinzhal from Khmelnytskyi — indicates coordinated multi-axis launch planning. Geran-4 UAV swarms transiting western toward central/northern Ukraine suggest route optimization for saturation. The Nova Huta exchange venue on Belarus border confirms Minsk's continued role as intermediary. DeepStateMap's Bilytske advancement note aligns with persistent Russian pressure in eastern Donetsk sector despite strategic distractions."
   },
-  "stale_summary": true,
   "missiles": 145,
   "drones": 2070,
   "kpszsu_timeline": [
     0,
     0,
     0,
-    0,
-    0,
-    0,
-    0,
-    0,
+    10,
+    11,
+    15,
+    21,
+    15,
+    8,
+    8,
+    5,
+    10,
+    5,
+    3,
+    5,
+    2,
     6,
-    9,
-    20,
-    16,
-    20,
     6,
-    12,
-    6,
-    9,
-    4,
-    4,
     5,
     1,
-    8,
-    4,
-    7
+    0,
+    0,
+    0,
+    0
   ]
 }
