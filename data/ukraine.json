@@ -1,7 +1,7 @@
 {
   "conflict": "Ukraine-Russia War",
-  "updated_at": "2026-12-31T02:30:48.084868+00:00",
-  "message_count": 308,
+  "updated_at": "2026-12-31T09:45:02.634385+00:00",
+  "message_count": 149,
   "channels": [
     "eRadarrua",
     "kpszsu",
@@ -12,13 +12,6 @@
   "red_alerts": 2215,
   "red_alerts_timeline": [
     0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
     690,
     0,
     0,
@@ -27,8 +20,15 @@
     690,
     0,
     0,
-    0,
     690,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -37,53 +37,61 @@
     0
   ],
   "combined_activity_timeline": [
-    9,
-    5,
     17,
-    21,
     18,
-    56,
-    33,
-    15,
-    15,
+    17,
+    16,
     14,
-    22,
-    14,
-    13,
+    11,
     7,
-    9,
-    12,
-    15,
-    9,
-    1,
+    10,
+    11,
+    21,
+    3,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     1,
-    1,
-    0
+    0,
+    1
   ],
   "messages_by_channel": {
-    "@eRadarrua": 92,
-    "@kpszsu": 136,
-    "@mon1tor_ua": 55,
-    "@UkraineNow": 19,
+    "@eRadarrua": 61,
+    "@kpszsu": 63,
+    "@mon1tor_ua": 5,
+    "@UkraineNow": 14,
     "@DeepStateUA": 6
   },
   "recent_post_urls": {
-    "eRadarrua": "https://t.me/eRadarrua/139255",
+    "eRadarrua": "https://t.me/eRadarrua/139256",
     "kpszsu": "https://t.me/kpszsu/109106",
     "mon1tor_ua": "https://t.me/mon1tor_ua/80029",
-    "UkraineNow": "https://t.me/UkraineNow/86305",
+    "UkraineNow": "https://t.me/UkraineNow/86306",
     "DeepStateUA": "https://t.me/DeepStateUA/24355"
   },
   "cited_post_urls": {
-    "mon1tor_ua": "https://t.me/mon1tor_ua/80021",
-    "eRadarrua": "https://t.me/eRadarrua/139220",
-    "UkraineNow": "https://t.me/UkraineNow/86289",
-    "DeepStateUA": "https://t.me/DeepStateUA/24343",
-    "kpszsu": "https://t.me/kpszsu/109092"
+    "UkraineNow": "https://t.me/UkraineNow/86293",
+    "eRadarrua": "https://t.me/eRadarrua/139221",
+    "DeepStateUA": "https://t.me/DeepStateUA/24346",
+    "kpszsu": "https://t.me/kpszsu/109100",
+    "mon1tor_ua": "https://t.me/mon1tor_ua/80025"
   },
   "media": [
+    {
+      "post_url": "https://t.me/eRadarrua/139256",
+      "post_id": 139256,
+      "channel": "eRadarrua",
+      "ts": "2026-12-31T06:59:01+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/u4STB28rnubp_GEFXIuFOCWkekFAT1h1jf5-50BvXUc0_jMWAmJufZlkgYVH4ACV9GK2iJwgO64Hb54uztSD99BGZxDCcAm8QPyCURZH5xXw70Ek8wkkCJ3YZ4SCftHUP-Xft9ZuHd5guIZNFC5IDBTF4M8COwoSZVlnI4B8vP0WtNtEkU90ijC7QZphOj2U1zlDesrYTSD91qBFml2Tn26mjxWMui-bubamlZtNUNDy-fA8omdEA2PZnS98vQb3LG7Fmdy652OJ6RcJTVcLROueE--uOC-cSVujUALX-slNduOze1T4jJ4wpwxQ-S_FQRhka6_-STpYMA4ZUZYGzw.jpg",
+      "companion_text_id": 139254
+    },
     {
       "post_url": "https://t.me/DeepStateUA/24354",
       "post_id": 24354,
@@ -221,12 +229,6 @@
       "post_id": 24346,
       "channel": "DeepStateUA",
       "ts": "2026-12-30T14:43:56+00:00"
-    },
-    {
-      "post_url": "https://t.me/UkraineNow/86298",
-      "post_id": 86298,
-      "channel": "UkraineNow",
-      "ts": "2026-12-30T14:34:24+00:00"
     }
   ],
   "post_images": {
@@ -236,6 +238,8 @@
     "eRadarrua/139241": "data/media/eRadarrua_139241.jpg",
     "eRadarrua/139242": "data/media/eRadarrua_139242.jpg",
     "eRadarrua/139243": "data/media/eRadarrua_139243.jpg",
+    "eRadarrua/139256": "data/media/eRadarrua_139256.jpg",
+    "eRadarrua/139254": "data/media/eRadarrua_139256.jpg",
     "eRadarrua/139208": "data/media/eRadarrua_139208.jpg",
     "eRadarrua/139207": "data/media/eRadarrua_139208.jpg",
     "eRadarrua/139221": "data/media/eRadarrua_139221.jpg",
@@ -251,127 +255,113 @@
     "eRadarrua/139234": "data/media/eRadarrua_139235.jpg",
     "eRadarrua/139170": "data/media/eRadarrua_139170.jpg",
     "eRadarrua/139169": "data/media/eRadarrua_139170.jpg",
-    "eRadarrua/139171": "data/media/eRadarrua_139171.jpg",
     "kpszsu/108997": "data/media/kpszsu_108997.jpg",
     "kpszsu/108995": "data/media/kpszsu_108997.jpg"
   },
-  "summary": "Russia launched a massive 14-hour missile and drone barrage across Ukraine targeting energy infrastructure, employing Kh-101, Iskander-M, Zircon, Geran-5, and Geran-4 systems. Ukrainian forces struck the Khanskaya airbase in Adygea, approximately 450 km from the front line, likely damaging Su-34 fighter-bombers. A prisoner exchange returned 350 Ukrainians from Russian captivity while widespread power outages affected at least ten oblasts.",
+  "summary": "Russia launched a large combined strike using 15 ballistic missiles, up to 40 cruise missiles and about 350 strike drones, mostly jet-powered, with energy, water and heat supply as the main target, according to Zelensky (Source: @UkraineNow/86293). Power was almost completely lost in Dnipro, Poltava, Chernihiv, Kharkiv, Sumy, Zaporizhzhia and Kryvyi Rih, while Kyiv metro partially stopped on two lines due to lack of external power (Source: @eRadarrua/139221). Despite a second ceasefire period from 23:01 to 1 January 23:01, the General Staff urged not to ignore air alerts, and Ukraine returned 350 POWs in the third stage of a large exchange (Source: @UkraineNow/86305; @DeepStateUA/24346).",
   "key_points": [
-    "Russia conducted a 14-hour mass missile and drone attack using Kh-101, Iskander-M, Zircon, Geran-5, and Geran-4 systems targeting energy infrastructure and hydroelectric plants across dozens of Ukrainian cities. (Source: @mon1tor_ua/80021)",
-    "Ukrainian forces struck the Khanskaya military airbase near Maykop in Adygea, approximately 450 km from the front line, with reports of Su-34 fighter-bombers hit, powerful explosions, fire, and secondary detonations. (Source: @eRadarrua/139220)",
-    "A prisoner exchange returned 350 Ukrainian personnel from Russian captivity at the Nova Huta checkpoint on the Belarus border. (Source: @eRadarrua/139208)",
-    "Ballistic missiles struck Chernihiv and Rivne, while a Kinzhal missile was launched from Khmelnytskyi toward Ternopil's Kremenets district. (Source: @mon1tor_ua/80011, @mon1tor_ua/80014, @mon1tor_ua/80025)",
-    "Widespread power outages affected Dnipro, Poltava, Chernihiv, Kharkiv, Sumy, Zaporizhzhia, Kryvyi Rih, and partially Kyiv where metro lines stopped due to voltage loss. (Source: @eRadarrua/139221)",
-    "Ukrainian drones attacked Sevastopol, causing a fire in the Striletskaya Bay area where a Russian naval military school is located. (Source: @UkraineNow/86289)",
-    "Ukraine struck a railway bridge, warehouses, and MESH network relays in occupied territories of Kherson, Zaporizhzhia, Donetsk, and Luhansk oblasts, hitting 11 military targets. (Source: @UkraineNow/86303)",
-    "A second ceasefire period began at 23:01 across Ukraine and Black Sea waters until January 1, 23:01, though the General Staff warned not to ignore air alerts. (Source: @UkraineNow/86305)"
+    "Zelensky said Russia used 15 ballistic missiles, up to 40 cruise missiles and about 350 strike drones, mostly jet-powered, targeting energy, water and heat supply (Source: @UkraineNow/86293).",
+    "Power almost completely disappeared in Dnipro, Poltava, Chernihiv, Kharkiv, Sumy, Zaporizhzhia and Kryvyi Rih; Kyiv metro partially stopped on two lines (Source: @eRadarrua/139221).",
+    "Ukraine returned 350 POWs in the third stage of a large exchange; a final additional exchange of 500 per side was agreed for around 7 January (Source: @DeepStateUA/24346).",
+    "Ukraine's Defense Forces struck a railway bridge, warehouses and MESH network repeaters, hitting 11 military targets in Kherson, Zaporizhzhia, Donetsk and Luhansk regions (Source: @UkraineNow/86303).",
+    "Ukraine's Navy struck a Russian Su-34 fighter-bomber and hit locations of occupation troops in Sevastopol (Source: @UkraineNow/86304).",
+    "Ukraine struck the Khanskaya military airfield near Maykop, about 450 km from the line of contact, hitting Su-34 aircraft with explosions and secondary detonation reported (Source: @eRadarrua/139220).",
+    "DeepState reported that Russian forces advanced near Bilytske (Source: @DeepStateUA/24355).",
+    "Jet-powered UAVs were tracked over Kyiv, Zhytomyr, Chernihiv, Rivne, Volyn, Poltava, Sumy, Zaporizhzhia, Dnipro and Odesa regions; a Kinzhal was reported from Khmelnytskyi toward Ternopil region (Source: @kpszsu/109100; @mon1tor_ua/80025)."
   ],
-  "sentiment": "volatile",
-  "intensity": 8,
+  "sentiment": "escalating",
+  "intensity": 9,
   "sections": {
-    "executive_summary": "Russia launched a massive 14-hour missile and drone barrage across Ukraine targeting energy infrastructure, employing Kh-101, Iskander-M, Zircon, Geran-5, and Geran-4 systems. Ukrainian forces struck the Khanskaya airbase in Adygea, approximately 450 km from the front line, likely damaging Su-34 fighter-bombers. A prisoner exchange returned 350 Ukrainians from Russian captivity while widespread power outages affected at least ten oblasts.",
+    "executive_summary": "Russia launched a large combined strike using 15 ballistic missiles, up to 40 cruise missiles and about 350 strike drones, mostly jet-powered, with energy, water and heat supply as the main target, according to Zelensky (Source: @UkraineNow/86293). Power was almost completely lost in Dnipro, Poltava, Chernihiv, Kharkiv, Sumy, Zaporizhzhia and Kryvyi Rih, while Kyiv metro partially stopped on two lines due to lack of external power (Source: @eRadarrua/139221). Despite a second ceasefire period from 23:01 to 1 January 23:01, the General Staff urged not to ignore air alerts, and Ukraine returned 350 POWs in the third stage of a large exchange (Source: @UkraineNow/86305; @DeepStateUA/24346).",
     "ukraine": {
       "points": [
-        "Ukrainian forces conducted a long-range strike on the Khanskaya military airbase near Maykop in Adygea, approximately 450 km from the front line, with the General Staff reporting hits on Su-34 fighter-bombers, powerful explosions, fire, and secondary detonations at the base used to launch glide bombs against Zaporizhzhia. (Source: @eRadarrua/139220, @UkraineNow/86292)",
-        "Ukraine struck 11 military targets in temporarily occupied territories including a railway bridge, warehouses, and MESH network relays across Kherson, Zaporizhzhia, Donetsk, and Luhansk oblasts according to the General Staff. (Source: @UkraineNow/86303)",
-        "Ukrainian drones attacked Sevastopol, causing a fire in the Striletskaya Bay area where a Russian naval military school is located, per local reports. (Source: @UkraineNow/86289)",
-        "A Ukrainian delegation including Kyrylo Budanov, Davyd Arakhamia, Dmytro Lubinets, and Iryna Vereshchuk arrived at the Nova Huta checkpoint on the Belarus border for a prisoner exchange that returned 350 Ukrainians from Russian captivity. (Source: @UkraineNow/86295, @eRadarrua/139208)",
-        "The Czech initiative 'Dárek pro Putina' raised nearly 1.5 million euros for a modernized BM-21 MT multiple rocket launcher system for Ukrainian intelligence, bringing total 2026 fundraising to 18.6 million euros. (Source: @UkraineNow/86302)",
-        "The Ukrainian Cabinet extended simplified customs procedures for importing drones, sights, and other military equipment through 2027, exempting such goods from import duties and customs guarantees. (Source: @DeepStateUA/24343)",
-        "A second ceasefire period commenced at 23:01 across all Ukrainian territory and Black Sea waters until January 1, 23:01, though the General Staff urged citizens not to ignore air raid alerts despite the announced 'New Year truce'. (Source: @UkraineNow/86305)"
+        "Ukraine returned 350 defenders in the third stage of a large POW exchange, announced by Kyrylo Budanov. The exchange was implemented under agreements reached in November during trilateral talks in Abu Dhabi. Most returnees were soldiers and sergeants, plus two officers; 87% were ZSU servicemen, and 98% were confirmed through the International Committee of the Red Cross. The youngest released was 27 and the oldest 61; most came from Dnipropetrovsk, Kharkiv and Khmelnytskyi regions (Source: @DeepStateUA/24346).",
+        "Ukraine's delegation arrived at the Novaya Guta crossing point on the border with Belarus for the POW exchange. The delegation included Kyrylo Budanov, David Arakhamia, Dmytro Lubinets and Iryna Vereshchuk. A final additional exchange of 500 people per side was agreed for around 7 January, bringing the total to 2,200 people per side, according to Arakhamia (Source: @UkraineNow/86295; @DeepStateUA/24346).",
+        "Ukraine's Defense Forces struck a railway bridge, warehouses and MESH network repeaters on temporarily occupied territory. The General Staff reported 11 military targets hit in Kherson, Zaporizhzhia, Donetsk and Luhansk regions. The strikes were reported as part of Ukraine's operations against Russian military infrastructure on occupied territory (Source: @UkraineNow/86303).",
+        "Ukraine's Naval Forces struck a Russian Su-34 fighter-bomber and also hit locations of occupation troops in Sevastopol. The report did not specify the weapons used or the number of casualties. The Su-34 strike and Sevastopol strikes were reported separately from the General Staff's account of 11 targets hit on occupied territory (Source: @UkraineNow/86304).",
+        "Ukraine's Ministry of Defense reported the first combat test of a Ukrainian active protection complex that automatically shoots down drones. In the 92nd Separate Assault Brigade, first confirmed intercepts of enemy UAVs were recorded. Several active protection complexes were codified and transferred to combat units; the system detects a target, determines distance and aims the turret. Brave1 financed the development, and the complex can be installed on armored vehicles, pickups and NRC; at least 15 teams work on different types of such complexes in Ukraine (Source: @DeepStateUA/24344).",
+        "Ukraine began paying the first 1,000 hryvnias of winter assistance. Zelensky said about 8.7 million people will receive 3,000 hryvnias each, with 8.7 billion hryvnias financed so far. About 6.9 million people will receive funds on bank cards, while payments for nearly 1.8 million Ukrainians will come through Ukrposhta, including pensioners, social assistance recipients, internally displaced persons, low-income families and people with disabilities (Source: @UkraineNow/86306)."
       ]
     },
     "russia": {
       "points": [
-        "Russia executed a 14-hour mass missile and drone attack employing Kh-101 cruise missiles, Iskander-M ballistic missiles, Zircon anti-ship missiles, Geran-5 small missiles, and Geran-4 loitering munitions, with the adversary focusing on energy infrastructure and hydroelectric plants across dozens of Ukrainian cities. (Source: @mon1tor_ua/80021, @mon1tor_ua/80022)",
-        "Ballistic missiles struck Chernihiv and Rivne, while a Kinzhal air-launched ballistic missile was launched from Khmelnytskyi region toward Ternopil's Kremenets district, per monitoring channels. (Source: @mon1tor_ua/80011, @mon1tor_ua/80014, @mon1tor_ua/80025)",
-        "Seven Kh-101 cruise missiles were launched from Dnipropetrovsk region toward Poltava's Kremenets district, with two additional Kh-101s targeting Dnipro city. (Source: @mon1tor_ua/79995)",
-        "Russian forces deployed numerous Geran-4 reactive UAVs across northern, eastern, and southern Ukraine, with sightings reported over Zhytomyr, Rivne, Kyiv, Chernihiv, Kharkiv, Dnipropetrovsk, Kirovohrad, Mykolaiv, Odesa, and Zaporizhzhia regions moving westward. (Source: @kpszsu/109092, @kpszsu/109087, @kpszsu/109070, @kpszsu/109050, @kpszsu/109097, @kpszsu/109103, @kpszsu/109084, @kpszsu/109098, @kpszsu/109100, @kpszsu/109102, @kpszsu/109079, @kpszsu/109077, @kpszsu/109082, @kpszsu/109047, @kpszsu/109093, @kpszsu/109081)",
-        "Russian attacks caused massive power outages across Sumy, Kharkiv, Poltava, Kirovohrad, Dnipropetrovsk, Zaporizhzhia, Donetsk, and Chernihiv oblasts, with emergency shutdowns in Mykolaiv, Odesa, Kyiv oblasts and Kyiv city, and metro lines partially halted in Kyiv due to external power loss. (Source: @eRadarrua/139221, @UkraineNow/86301)",
-        "Russian air defenses were active in Adygea and neighboring Krasnodar Krai during the Ukrainian strike on Khanskaya airbase, with drone danger declared in Adygea and missile danger in Krasnodar Krai. (Source: @eRadarrua/139220)",
-        "DeepStateMap reported Russian forces advanced near Bilytske on the eastern front. (Source: @DeepStateUA/24355)"
+        "Zelensky said Russia's main target in the strike was energy, water and heat supply. He reported that Russia had already used 15 ballistic missiles, up to 40 cruise missiles and about 350 strike drones, most of which were jet-powered. He also said new cruise missile launches had already occurred and that missile danger in Ukraine could last through the day (Source: @UkraineNow/86293).",
+        "Russian strike assets were tracked across multiple regions. A Kinzhal was reported from Khmelnytskyi region toward Ternopil region, Kremenets district. A Geran-5 missile was reported from Chernihiv region toward Kyiv region, Brovary district, and jet-powered Shaheds were reported toward Lubny in Poltava region, Okhtyrka district in Sumy region, Zaporizhzhia and Dnipro (Source: @mon1tor_ua/80025; @mon1tor_ua/80028).",
+        "Ukraine struck the Khanskaya military airfield near Maykop, approximately 450 km from the line of contact. According to the General Staff, Su-34 fighter-bombers were hit at the base, with powerful explosions, fire and secondary detonation recorded. OSINT analysts pointed to a likely missile strike, and preliminary data suggested an air defense system may also have been damaged; the number of aircraft hit and scale of destruction were being clarified. The base formally belongs to the Krasnodar Higher Military Aviation School, but Su-30, Su-34 and Su-35 aircraft are based there (Source: @eRadarrua/139220).",
+        "Trump said after a phone call with Putin that he had a firm impression that Putin wanted to end the war and see peace. The statement was reported without additional details on the call or any commitments. It was published amid continued Russian strikes and air alerts across Ukraine (Source: @UkraineNow/86299).",
+        "Burundi officially complained to Russia about the recruitment of its citizens into the Russian army for participation in the war against Ukraine. The report did not specify the number of recruits or the Russian response. Burundi is another African country to raise claims with Russia over recruitment of its citizens (Source: @UkraineNow/86296).",
+        "Turkey got rid of Russian S-400 air defense systems but did not disclose where they were sent, according to Reuters. Details were promised on 31 December. Turkey purchased the S-400 from Russia in 2019, after which the United States excluded Ankara from the F-35 fighter program over NATO concerns that Russia could obtain intelligence data about the aircraft (Source: @UkraineNow/86297)."
       ]
     },
     "eastern_front": {
       "points": [
-        "DeepStateMap indicated Russian forces advanced near Bilytske in the eastern sector. (Source: @DeepStateUA/24355)",
-        "Ukrainian forces struck 11 military targets in temporarily occupied Donetsk and Luhansk oblasts including a railway bridge, warehouses, and MESH network relays per the General Staff. (Source: @UkraineNow/86303)",
-        "A reactive UAV was observed moving from Donetsk region toward Kharkiv region on course to Lozova. (Source: @kpszsu/109102)",
-        "Reactive UAVs were reported over Zaporizhzhia from south and east, and over Dnipropetrovsk region near Marhanets and Hirnytske. (Source: @kpszsu/109084, @kpszsu/109103)",
-        "Multiple reactive UAV groups were tracked over Dnipropetrovsk (2 groups) and Kirovohrad (3 groups) regions per radar monitoring. (Source: @eRadarrua/139226)",
-        "A reactive UAV was spotted near Nikopol in Dnipropetrovsk region, with several UAVs over Black Sea waters. (Source: @eRadarrua/139253)",
-        "Two reactive UAVs passed near Haidamatske in Kirovohrad region from northern Dnipropetrovsk toward Pavlysh. (Source: @eRadarrua/139223)"
+        "DeepState reported that Russian forces advanced near Bilytske. The map update did not provide additional details on the scale of the advance or the units involved. The report was published as part of DeepState's regular map updates (Source: @DeepStateUA/24355).",
+        "Most Ukrainian defenders released in the latest POW exchange were captured during fighting in Donetsk region. The released personnel also included defenders from Luhansk region. The exchange report did not specify the number captured in each sector or the circumstances of capture (Source: @DeepStateUA/24346).",
+        "Ukraine's Defense Forces reported hitting 11 military targets on temporarily occupied territory, including in Donetsk and Luhansk regions. The targets included a railway bridge, warehouses and MESH network repeaters. The General Staff did not provide a breakdown of targets by region (Source: @UkraineNow/86303)."
       ]
     },
     "northern_front": {
       "points": [
-        "Ballistic missiles struck Chernihiv city, with reactive UAVs reported north and south of Chernihiv moving toward Kyiv region. (Source: @mon1tor_ua/80011, @mon1tor_ua/80012, @kpszsu/109087)",
-        "Reactive UAVs were tracked on eastern Kyiv region heading west toward Koziatyn, and from Chernihiv region toward Kyiv region (Velyka Dymerka/Kyiv). (Source: @kpszsu/109050, @kpszsu/109100)",
-        "Reactive UAVs passed near Lipova Dolyna on course to Chernihiv region, and near Snovsk and Berezna in Chernihiv region. (Source: @kpszsu/109097, @kpszsu/109079)",
-        "Reactive UAV groups were detected over Chernihiv (1 group), Kyiv (2 groups), and Sumy (1 strike UAV group) regions per radar monitoring. (Source: @eRadarrua/139227)",
-        "A reactive UAV was observed on northern Zhytomyr region heading toward Rivne region, and another on northern Khmelnytskyi from Zhytomyr. (Source: @kpszsu/109092, @kpszsu/109070)",
-        "A reactive UAV passed near Rafalivka in Rivne region heading toward Volyn, and another from Rivne toward Volyn's Lutsk district. (Source: @kpszsu/109093, @mon1tor_ua/80028)",
-        "A Geran-5 missile from Chernihiv region targeted Kyiv region's Brovary district, with a reactive UAV reported near Brovary/Trypillia triggering air alerts in the capital. (Source: @mon1tor_ua/80028, @eRadarrua/139247)"
+        "Jet-powered UAVs were tracked over Chernihiv region. One was reported passing Menа on a southern course, and others were reported heading toward Snovsk and Berezna. Additional tracks were reported near Olyshivka and Snovsk. The reports did not state whether the UAVs were intercepted (Source: @kpszsu/109094; @kpszsu/109079; @eRadarrua/139222).",
+        "Jet-powered UAVs were tracked over Kyiv region. Reports included a UAV near Berezan moving from the north, a UAV toward Stavyshche and Volodarka, a UAV east of Kyiv region heading west toward Kozyn, and a UAV south of Bila Tserkva heading toward Zhytomyr region. Another jet-powered UAV from Chernihiv region was reported heading toward Kyiv region, Velyka Dymerka and Kyiv (Source: @kpszsu/109090; @kpszsu/109075; @kpszsu/109050; @kpszsu/109080; @kpszsu/109100).",
+        "Jet-powered UAVs were tracked over Zhytomyr, Rivne and Volyn regions. Reports included a UAV between Korosten and Ovruch, a UAV near Ruzhyn, a UAV near Korosten moving from the east, a UAV passing Rafalivka in Rivne region toward Volyn, and a UAV in southern Zhytomyr region heading toward Chervone (Source: @eRadarrua/139222; @kpszsu/109081; @kpszsu/109093; @kpszsu/109068).",
+        "Ukraine's POW exchange delegation arrived at the Novaya Guta crossing point on the border with Belarus. The delegation included Kyrylo Budanov, David Arakhamia, Dmytro Lubinets and Iryna Vereshchuk. The report did not describe any security incidents at the crossing (Source: @UkraineNow/86295).",
+        "A jet-powered UAV was reported from Poltava region toward Okhtyrka district in Sumy region. A separate report listed one strike UAV in Sumy region. The reports did not state whether the UAVs were intercepted or what damage they caused (Source: @mon1tor_ua/80028; @eRadarrua/139227)."
       ]
     },
     "southern_front": {
       "points": [
-        "Ukrainian drones attacked Sevastopol causing a fire in Striletskaya Bay area where a Russian naval military school is located. (Source: @UkraineNow/86289)",
-        "Ukrainian forces struck 11 military targets in temporarily occupied Kherson and Zaporizhzhia oblasts including a railway bridge, warehouses, and MESH network relays. (Source: @UkraineNow/86303)",
-        "A reactive UAV was reported on southern Odesa region heading toward Reni. (Source: @kpszsu/109098)",
-        "Several UAVs were detected over Black Sea waters per radar monitoring. (Source: @eRadarrua/139253)",
-        "Reactive UAVs were reported over Zaporizhzhia from north and south moving west. (Source: @kpszsu/109084)",
-        "A reactive UAV passed near Perechepyne in Dnipropetrovsk region heading toward Poltava region. (Source: @kpszsu/109077)",
-        "A reactive UAV was observed on western Mykolaiv region heading north. (Source: @kpszsu/109082)"
+        "Jet-powered UAVs and a Geran-5 missile were reported heading toward Zaporizhzhia. A jet-powered UAV was also reported heading toward Dnipro, and another was reported in Dnipropetrovsk region near Nikopol. Additional jet-powered UAVs were reported in Dnipropetrovsk region in two groups (Source: @mon1tor_ua/80028; @eRadarrua/139253; @eRadarrua/139226).",
+        "A jet-powered UAV was reported in southern Odesa region heading toward Reni. Several UAVs were also reported over the Black Sea. The reports did not state whether these UAVs were intercepted or what targets they were approaching (Source: @kpszsu/109098; @eRadarrua/139253).",
+        "Ukraine's Naval Forces struck a Russian Su-34 fighter-bomber and hit locations of occupation troops in Sevastopol. The report did not specify the weapons used or the number of casualties. The strikes were reported separately from the General Staff's account of 11 targets hit on occupied territory (Source: @UkraineNow/86304).",
+        "Ukraine's Defense Forces reported hitting 11 military targets on temporarily occupied territory, including in Kherson and Zaporizhzhia regions. The targets included a railway bridge, warehouses and MESH network repeaters. The General Staff did not provide a regional breakdown of the targets (Source: @UkraineNow/86303).",
+        "Power almost completely disappeared in Zaporizhzhia, Kryvyi Rih and Dnipro. The report also listed Poltava, Chernihiv, Kharkiv and Sumy as cities where electricity had practically disappeared. In Kyiv, metro movement was partially stopped on two lines due to lack of voltage from external power centers (Source: @eRadarrua/139221)."
       ]
     },
     "air_war": {
       "points": [
-        "Russia launched a 14-hour mass attack using Kh-101 cruise missiles, Iskander-M ballistic missiles, Zircon anti-ship missiles, Geran-5 small missiles, and Geran-4 loitering munitions targeting energy infrastructure and hydroelectric plants across dozens of Ukrainian cities. (Source: @mon1tor_ua/80021, @mon1tor_ua/80022)",
-        "Ballistic missiles struck Chernihiv and Rivne; a Kinzhal missile launched from Khmelnytskyi toward Ternopil's Kremenets district; seven Kh-101s from Dnipropetrovsk toward Poltava's Kremenets district and two Kh-101s toward Dnipro. (Source: @mon1tor_ua/80011, @mon1tor_ua/80014, @mon1tor_ua/80025, @mon1tor_ua/79995)",
-        "Ukrainian forces struck Khanskaya airbase in Adygea (~450 km from front) with long-range weapons, reporting hits on Su-34 fighter-bombers, powerful explosions, fire, and secondary detonations; Russian air defenses activated in Adygea and Krasnodar Krai. (Source: @eRadarrua/139220, @UkraineNow/86292)",
-        "Numerous Geran-4 reactive UAVs detected across Ukraine: Zhytomyr, Rivne, Kyiv, Chernihiv, Kharkiv, Dnipropetrovsk, Kirovohrad, Mykolaiv, Odesa, Zaporizhzhia, Volyn, and Black Sea waters, mostly moving westward. (Source: @kpszsu/109092, @kpszsu/109087, @kpszsu/109070, @kpszsu/109050, @kpszsu/109097, @kpszsu/109103, @kpszsu/109084, @kpszsu/109098, @kpszsu/109100, @kpszsu/109102, @kpszsu/109079, @kpszsu/109077, @kpszsu/109082, @kpszsu/109047, @kpszsu/109093, @kpszsu/109081, @eRadarrua/139219, @eRadarrua/139242, @eRadarrua/139226, @eRadarrua/139227, @eRadarrua/139253, @mon1tor_ua/80028)",
-        "Air raid alerts activated across multiple regions including Kyiv (yellow level, UAV threat), with all-clear in Kyiv at 21:36; alerts also in Adygea (drone danger) and Krasnodar Krai (missile danger). (Source: @eRadarrua/139248, @eRadarrua/139251, @eRadarrua/139247, @eRadarrua/139220)",
-        "Ukrainian drones attacked Sevastopol causing fire at Striletskaya Bay naval school area; Ukrainian strikes hit railway bridge, warehouses, MESH relays in occupied Kherson, Zaporizhzhia, Donetsk, Luhansk (11 targets). (Source: @UkraineNow/86289, @UkraineNow/86303)",
-        "A strike hit a substation in western Ukraine (Zakhidnoukrainska), likely causing power disruptions in western oblasts. (Source: @mon1tor_ua/80019)"
+        "Zelensky said Russia used 15 ballistic missiles, up to 40 cruise missiles and about 350 strike drones in the strike, most of them jet-powered. He said the main target was energy, water and heat supply, and that new cruise missile launches had already occurred. He warned that missile danger in Ukraine could last through the day (Source: @UkraineNow/86293).",
+        "A Kinzhal was reported from Khmelnytskyi region toward Ternopil region, Kremenets district. The report did not state whether the missile was intercepted or what it struck. It was published alongside multiple reports of jet-powered UAVs across Ukraine (Source: @mon1tor_ua/80025).",
+        "Jet-powered UAVs were tracked across Kyiv, Zhytomyr, Chernihiv, Rivne, Volyn, Poltava, Sumy, Zaporizhzhia, Dnipro and Odesa regions. Reports included UAVs heading toward Kyiv, Brovary, Lubny, Okhtyrka, Zaporizhzhia, Dnipro and Reni. The reports did not provide interception results (Source: @kpszsu/109100; @mon1tor_ua/80028; @kpszsu/109098).",
+        "Kyiv air alert was announced at 21:29 with a yellow danger level and a threat of strike drones. The alert was reported for Kyiv city. The report did not state whether drones entered the city or caused damage (Source: @eRadarrua/139248).",
+        "A second period of the ceasefire regime began at 23:01 across all of Ukraine and the Black Sea area and was set to last until 1 January 23:01. Despite the announced New Year ceasefire, the General Staff urged people not to ignore air alerts. The report did not describe any monitoring mechanism for the ceasefire (Source: @UkraineNow/86305).",
+        "Ukraine's Ministry of Defense reported the first combat test of an active protection complex that automatically shoots down drones. In the 92nd Separate Assault Brigade, first confirmed intercepts of enemy UAVs were recorded. The system detects a target, determines distance and aims the turret; several complexes were codified and transferred to combat units, with Brave1 financing the development (Source: @DeepStateUA/24344)."
       ]
     },
     "key_developments": [
-      "Russia conducted a 14-hour mass missile/drone attack using Kh-101, Iskander-M, Zircon, Geran-5, Geran-4 targeting energy infrastructure and HPPs across dozens of cities. (Source: @mon1tor_ua/80021)",
-      "Ukraine struck Khanskaya airbase in Adygea (~450 km deep) likely hitting Su-34s, with explosions, fire, secondary detonations reported. (Source: @eRadarrua/139220)",
-      "Prisoner exchange returned 350 Ukrainians at Nova Huta checkpoint; delegation included Budanov, Arakhamia, Lubinets, Vereshchuk. (Source: @eRadarrua/139208, @UkraineNow/86295)",
-      "Ballistic missiles hit Chernihiv and Rivne; Kinzhal launched from Khmelnytskyi to Ternopil's Kremenets district. (Source: @mon1tor_ua/80011, @mon1tor_ua/80014, @mon1tor_ua/80025)",
-      "Massive blackouts across 10+ oblasts: Dnipro, Poltava, Chernihiv, Kharkiv, Sumy, Zaporizhzhia, Kryvyi Rih, partial Kyiv metro halt. (Source: @eRadarrua/139221)",
-      "Ukraine hit 11 targets in occupied Kherson, Zaporizhzhia, Donetsk, Luhansk: railway bridge, warehouses, MESH relays. (Source: @UkraineNow/86303)",
-      "Second ceasefire period started 23:01 Dec 30 until Jan 1 23:01; General Staff warns not to ignore air alerts. (Source: @UkraineNow/86305)"
+      "Russia launched a combined strike with 15 ballistic missiles, up to 40 cruise missiles and about 350 strike drones, mostly jet-powered, targeting energy, water and heat supply, according to Zelensky. He warned missile danger could last through the day (Source: @UkraineNow/86293).",
+      "Power almost completely disappeared in Dnipro, Poltava, Chernihiv, Kharkiv, Sumy, Zaporizhzhia and Kryvyi Rih. Kyiv metro partially stopped on two lines because external power centers supplied no voltage (Source: @eRadarrua/139221).",
+      "Ukraine returned 350 POWs in the third stage of a large exchange. A final additional exchange of 500 people per side was agreed for around 7 January, bringing the total to 2,200 per side, according to Arakhamia (Source: @DeepStateUA/24346).",
+      "Ukraine's Defense Forces struck a railway bridge, warehouses and MESH network repeaters, hitting 11 military targets in Kherson, Zaporizhzhia, Donetsk and Luhansk regions, the General Staff reported (Source: @UkraineNow/86303).",
+      "Ukraine's Navy struck a Russian Su-34 fighter-bomber and hit locations of occupation troops in Sevastopol. The report did not specify weapons or casualties (Source: @UkraineNow/86304).",
+      "Ukraine struck the Khanskaya military airfield near Maykop, about 450 km from the line of contact, hitting Su-34 aircraft with explosions and secondary detonation reported; the number of aircraft hit was being clarified (Source: @eRadarrua/139220).",
+      "DeepState reported Russian forces advanced near Bilytske. The map update did not provide the scale of the advance or the units involved (Source: @DeepStateUA/24355)."
     ],
-    "threat_assessment": "The 14-hour Russian barrage demonstrates sustained long-range strike capacity combining cruise, ballistic, and hypersonic missiles with mass loitering munitions, specifically targeting energy infrastructure to maximize civilian impact during winter. Ukraine's successful strike on Khanskaya airbase 450 km inside Russia signals growing deep-strike capability against forward aviation assets that deliver glide bombs. The simultaneous prisoner exchange and announced ceasefire suggest parallel diplomatic tracks, but the General Staff's warning to heed air alerts indicates low confidence in Russian adherence. Widespread blackouts across ten oblasts reveal critical energy grid vulnerability ahead of peak winter demand.",
-    "regional_response": "Lithuania approved procurement of 10 Magura naval drones from Uforce Global Limited for Baltic Sea reconnaissance, port defense, and critical infrastructure protection, citing combat-proven technology in Ukraine. The Czech 'Gift for Putin' initiative raised 1.5 million euros for a modernized BM-21 MT rocket launcher for Ukrainian intelligence, totaling 18.6 million euros in 2026. Turkey reportedly disposed of Russian S-400 systems purchased in 2019, with details promised December 31, potentially altering NATO air defense dynamics. Ukraine extended simplified drone import procedures through 2027, facilitating sustained foreign materiel support.",
-    "intelligence_notes": "OSINT analysis of the Khanskaya strike suggests probable missile attack rather than drone-only, with possible air defense system damage alongside Su-34 losses. The attack pattern — Kh-101s from Dnipropetrovsk direction, Iskanders on Chernihiv/Rivne, Kinzhal from Khmelnytskyi — indicates coordinated multi-axis launch planning. Geran-4 UAV swarms transiting western toward central/northern Ukraine suggest route optimization for saturation. The Nova Huta exchange venue on Belarus border confirms Minsk's continued role as intermediary. DeepStateMap's Bilytske advancement note aligns with persistent Russian pressure in eastern Donetsk sector despite strategic distractions."
+    "threat_assessment": "The operational threat remains high because Russia used a large combined missile and drone strike against energy, water and heat supply, with Zelensky reporting 15 ballistic missiles, up to 40 cruise missiles and about 350 strike drones, mostly jet-powered (Source: @UkraineNow/86293). The resulting outages in Dnipro, Poltava, Chernihiv, Kharkiv, Sumy, Zaporizhzhia and Kryvyi Rih, plus partial Kyiv metro stoppage, indicate significant pressure on civilian infrastructure (Source: @eRadarrua/139221). Despite the second ceasefire period from 23:01 to 1 January 23:01, the General Staff urged people not to ignore air alerts, and jet-powered UAV tracks continued across multiple regions (Source: @UkraineNow/86305; @kpszsu/109100). The POW exchange process is active, with 350 returned and a further 500 per side planned around 7 January, but it does not reduce the immediate air and infrastructure threat (Source: @DeepStateUA/24346).",
+    "regional_response": "Lithuania plans to buy 10 Magura surface drones, with the government exempting the purchase from public procurement law; the contract with Uforce Global Limited is planned by the Defense Resources Agency and includes integration, training and maintenance (Source: @DeepStateUA/24345). Czechs raised almost 1.5 million euros for a BM-21 MT multiple launch rocket system for Ukrainian intelligence, and the Czech initiative Dárek pro Putina collected 18.6 million euros for Ukraine during 2026 (Source: @UkraineNow/86302). Turkey got rid of Russian S-400 systems but did not disclose their destination, with details promised on 31 December, according to Reuters (Source: @UkraineNow/86297). Burundi officially complained to Russia about recruitment of its citizens into the Russian army for the war against Ukraine (Source: @UkraineNow/86296). Trump said after a phone call with Putin that he had a"
   },
-  "stale_summary": true,
   "missiles": 145,
   "drones": 2070,
   "kpszsu_timeline": [
-    0,
-    1,
+    12,
+    7,
+    5,
     9,
-    15,
-    14,
-    21,
-    13,
-    10,
-    7,
-    4,
-    11,
-    4,
-    4,
     3,
-    4,
-    6,
-    7,
+    5,
     2,
+    5,
+    6,
+    8,
     1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
