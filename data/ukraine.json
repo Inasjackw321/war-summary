@@ -1,7 +1,7 @@
 {
   "conflict": "Ukraine-Russia War",
-  "updated_at": "2027-01-01T16:58:03.582059+00:00",
-  "message_count": 28,
+  "updated_at": "2027-01-01T18:16:32.895582+00:00",
+  "message_count": 29,
   "channels": [
     "eRadarrua",
     "kpszsu",
@@ -38,48 +38,61 @@
   ],
   "combined_activity_timeline": [
     2,
-    1,
-    1,
-    1,
-    1,
-    4,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
     0,
     1,
+    3,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     2,
     2,
     1,
-    2,
     1,
     2,
     2,
+    3,
+    0,
+    3,
     2,
     2,
     1
   ],
   "messages_by_channel": {
-    "@eRadarrua": 4,
+    "@eRadarrua": 5,
     "@mon1tor_ua": 1,
     "@UkraineNow": 20,
     "@DeepStateUA": 3
   },
   "recent_post_urls": {
-    "eRadarrua": "https://t.me/eRadarrua/139314",
+    "eRadarrua": "https://t.me/eRadarrua/139315",
     "kpszsu": "https://t.me/kpszsu/109109",
     "mon1tor_ua": "https://t.me/mon1tor_ua/80030",
-    "UkraineNow": "https://t.me/UkraineNow/86340",
-    "DeepStateUA": "https://t.me/DeepStateUA/24359"
+    "UkraineNow": "https://t.me/UkraineNow/86343",
+    "DeepStateUA": "https://t.me/DeepStateUA/24360"
   },
   "cited_post_urls": {
     "UkraineNow": "https://t.me/UkraineNow/86326",
+    "eRadarrua": "https://t.me/eRadarrua/139315",
     "DeepStateUA": "https://t.me/DeepStateUA/24359"
   },
   "media": [
+    {
+      "post_url": "https://t.me/UkraineNow/86343",
+      "post_id": 86343,
+      "channel": "UkraineNow",
+      "ts": "2027-01-01T17:44:57+00:00"
+    },
+    {
+      "post_url": "https://t.me/DeepStateUA/24360",
+      "post_id": 24360,
+      "channel": "DeepStateUA",
+      "ts": "2027-01-01T17:06:01+00:00"
+    },
     {
       "post_url": "https://t.me/eRadarrua/139314",
       "post_id": 139314,
@@ -178,12 +191,6 @@
       "post_id": 24358,
       "channel": "DeepStateUA",
       "ts": "2026-12-31T22:23:08+00:00"
-    },
-    {
-      "post_url": "https://t.me/UkraineNow/86312",
-      "post_id": 86312,
-      "channel": "UkraineNow",
-      "ts": "2026-12-31T17:16:25+00:00"
     }
   ],
   "post_images": {
@@ -195,90 +202,99 @@
     "eRadarrua/139314": "data/media/eRadarrua_139314.jpg",
     "eRadarrua/139313": "data/media/eRadarrua_139314.jpg"
   },
-  "summary": "Ukraine's General Staff recorded 5,726 Russian violations of the New Year truce as of 08:00, including 4,681 drone strikes, 990 shellings and 55 assault actions, with six civilians killed and 15 wounded before the truce ends at 23:01. DeepState reported that Russia's occupied-territory gain in 2026 was 846.2 sq km, 5.1 times less than in 2025, with only 76 sq km added in the second half of the year. On 31 December, 350 Ukrainian servicemen were returned from Russian captivity, including one Azov fighter, while more than 500 Azov personnel remain in Russian captivity.",
+  "summary": "Russian forces committed 5,726 ceasefire violations including 4,681 drone strikes since the second truce stage began, killing six civilians and wounding 15. Intelligence warns of heightened ballistic missile threat against Kyiv from Bryansk region after the ceasefire expires at 23:01 January 1. Russian territorial gains slowed to 846.2 km² in 2026, a 5.1-fold decrease from 2025, with second-half advances collapsing to 76 km².",
   "key_points": [
-    "Ukraine's General Staff recorded 5,726 truce violations as of 08:00, including 4,681 drone strikes, 990 shellings and 55 assault actions, with six civilians killed and 15 wounded. (Source: @UkraineNow/86326)",
-    "DeepState reported Russia's 2026 territorial gain at 846.2 sq km, 5.1 times less than 2025, with only 76 sq km gained in the second half of the year. (Source: @DeepStateUA/24359)",
-    "Units of the 129th brigade, 475th assault battalion and 120th reconnaissance battalion retook positions near Vilkhuvatka and encircled a Russian grouping near Ustynivka. (Source: @DeepStateUA/24357)",
-    "350 Ukrainian servicemen returned from Russian captivity on 31 December, including one Azov fighter; over 500 Azov personnel remain captive, 130 in critical condition. (Source: @UkraineNow/86325)",
-    "The EU fully banned Russian LNG imports from 1 January under the 19th sanctions package, with a full pipeline gas phase-out planned for autumn 2027. (Source: @UkraineNow/86334)",
-    "Russian footage showed significant deformation of the metal structures of the railway arch of the Crimean bridge. (Source: @UkraineNow/86338)",
-    "The SBU and National Police detained a 19-year-old barista in Mykolaiv recruited via Telegram to burn an SSO fighter's vehicle and poison servicemen. (Source: @UkraineNow/86332)",
-    "US European Command reported periods of activity on the line of contact during the New Year truce but no reports of long-range strikes. (Source: @UkraineNow/86324)"
+    "Russian ceasefire violations totaled 5,726 with 4,681 drone strikes, 990 shellings, and 55 assaults, causing six civilian deaths and 15 injuries since the second truce stage began. (Source: @UkraineNow/86326)",
+    "Elevated threat of ballistic missile strikes on Kyiv and Kyiv Oblast from Bryansk region after ceasefire ends at 23:01 January 1, potentially targeting power infrastructure. (Source: @eRadarrua/139315)",
+    "Russian territorial expansion slowed to 846.2 km² in 2026, 5.1 times less than 2025; second-half gains dropped to 76 km² versus 2,503 km² in late 2025. (Source: @DeepStateUA/24359)",
+    "Crimean Bridge railway arch shows significant structural deformations per Russian-released footage. (Source: @UkraineNow/86338)",
+    "350 Ukrainian personnel returned from Russian captivity on December 31, including one Azov fighter; over 500 Azov members remain captive, 130+ in critical condition. (Source: @UkraineNow/86325)",
+    "SBU thwarted Russian recruitment of a 19-year-old in Mykolaiv tasked with arson, poisoning, and targeting gas stations. (Source: @UkraineNow/86332)",
+    "EU implemented full ban on Russian LNG imports from January 1; pipeline gas phase-out targeted for autumn 2027. (Source: @UkraineNow/86334)",
+    "Zelenskyy stated neutral U.S. position enables Putin's war; Ukraine pledged military support to Baltic states if attacked by Russia. (Source: @UkraineNow/86333, @UkraineNow/86331)"
   ],
   "sentiment": "volatile",
-  "intensity": 7,
+  "intensity": 8,
   "sections": {
-    "executive_summary": "Ukraine's General Staff recorded 5,726 Russian violations of the New Year truce as of 08:00, including 4,681 drone strikes, 990 shellings and 55 assault actions, with six civilians killed and 15 wounded before the truce ends at 23:01. DeepState reported that Russia's occupied-territory gain in 2026 was 846.2 sq km, 5.1 times less than in 2025, with only 76 sq km added in the second half of the year. On 31 December, 350 Ukrainian servicemen were returned from Russian captivity, including one Azov fighter, while more than 500 Azov personnel remain in Russian captivity.",
+    "executive_summary": "Russian forces committed 5,726 ceasefire violations including 4,681 drone strikes since the second truce stage began, killing six civilians and wounding 15. Intelligence warns of heightened ballistic missile threat against Kyiv from Bryansk region after the ceasefire expires at 23:01 January 1. Russian territorial gains slowed to 846.2 km² in 2026, a 5.1-fold decrease from 2025, with second-half advances collapsing to 76 km².",
     "ukraine": {
       "points": [
-        "Ukrainian units of the 129th Separate Heavy Mechanized Brigade, together with the 475th Separate Assault Battalion and the 120th Separate Reconnaissance Battalion, conducted counter-actions near Vilkhuvatka in Kharkiv region and took numerous prisoners; near Ustynivka a Russian grouping massing for further infiltration to the west, northwest and southwest of the village was encircled. (Source: @DeepStateUA/24357)",
-        "On 31 December, 350 Ukrainian servicemen were returned from Russian captivity, including one Azov fighter; the Azov unit reported that more than 500 of its servicemen remain in Russian captivity, of whom more than 130 are in critical condition. (Source: @UkraineNow/86325)",
-        "The SBU and National Police detained a 19-year-old barista in Mykolaiv recruited via Telegram by Russian special services; on the instructions of two handlers she set fire to a vehicle of an SSO fighter, was to pass coordinates of local gas stations, and was later tasked with adding chemical poison to drinks of visitors in military uniform. (Source: @UkraineNow/86332)",
-        "President Zelensky said in an interview with The Atlantic that Ukraine would be ready to support Lithuania, Latvia and Estonia if Russia attacks them, and would likewise help any other European country subjected to Russian aggression. (Source: @UkraineNow/86331)",
-        "Zelensky signed a decree dismissing Valerii Zaluzhnyi from the post of Ukraine's ambassador to the United Kingdom. (Source: @UkraineNow/86312)",
-        "DeepState reported that with the arrival of Drapatyi losses decreased by 25 percent, as stated in brigades, and that training has improved, with fewer cases of Ukrainian groups being taken prisoner en masse and shot. (Source: @DeepStateUA/24359)",
-        "Zelensky said in The Atlantic interview that the neutral position of the United States is one of the reasons Putin continues the war, that the US 'sometimes even more supports our enemies', and that real pressure from the US and China could force Putin to stop the war. (Source: @UkraineNow/86333)"
+        "President Zelenskyy attributed Putin's continued war to neutral U.S. positioning, alleging Washington sometimes supports Russia more than Ukraine, and argued combined U.S.-China pressure could force peace. (Source: @UkraineNow/86333)",
+        "Ukraine pledged military assistance to Lithuania, Latvia, and Estonia if Russia attacks any Baltic state, extending the offer to any European nation facing Russian aggression. (Source: @UkraineNow/86331)",
+        "A prisoner exchange on December 31 returned 350 Ukrainian personnel, including one Azov fighter; over 500 Azov servicemen remain in Russian captivity with more than 130 in critical condition. (Source: @UkraineNow/86325)",
+        "SBU and National Police detained a 19-year-old Mykolaiv barista recruited via Telegram by Russian handlers to poison military personnel, burn an SOF soldier's car, and target gas stations. (Source: @UkraineNow/86332)",
+        "Energy workers marked another year of unprecedented attacks on Ukraine's grid since 2022, vowing to keep restoring power despite relentless Russian strikes. (Source: @UkraineNow/86314)",
+        "A grenade explosion in Kyiv's Darnytskyi district on Zdobunivska Street injured three men near a residential building; investigators and bomb technicians are on scene. (Source: @UkraineNow/86336)",
+        "A fire in a 28-story Kyiv high-rise killed three people, including two children, on the 26th floor; electrical panels and cable tunnels burned the building's full height. (Source: @UkraineNow/86327)"
       ]
     },
     "russia": {
       "points": [
-        "Ukraine's General Staff reported that since the start of the second stage of the truce Russians killed six civilians and wounded 15 more; as of 08:00 it recorded 5,726 violations, including 4,681 drone strikes, 990 shellings and 55 assault actions, with the truce ending at 23:01. (Source: @UkraineNow/86326)",
-        "US European Command reported activity on the front line during the 'New Year truce'; according to the American side no reports of long-range strikes were received, but the monitoring system records periods of activity on the line of contact. (Source: @UkraineNow/86324)",
-        "Russian sources showed damaged metal structures of the railway arch of the Crimean bridge, with footage showing significant deformation of the structures. (Source: @UkraineNow/86338)",
-        "From 1 January the European Union fully banned imports of Russian liquefied natural gas, a measure provided for by the EU's 19th sanctions package adopted in October 2025; the next step is a full refusal of Russian pipeline gas planned for autumn 2027. (Source: @UkraineNow/86334)",
-        "DeepState calculated that Russia's gain of occupied Ukrainian territory in 2026 amounted to 846.2 sq km, 5.1 times less than in 2025; in the first half of 2026 the gain was 770 sq km and in the second half only 76 sq km, compared with 2,503 sq km in the second half of 2025. (Source: @DeepStateUA/24359)",
-        "Zelensky said Putin agrees to holiday truces not for the sake of peace but to preserve the favour of the US president. (Source: @UkraineNow/86333)",
-        "DeepState reported that Russian infiltration tactics without a mass of infantry sent to die are ceasing to work, and noted that in November 2024 Russian forces captured 725 sq km in a single month. (Source: @DeepStateUA/24359)"
+        "Russian sources displayed footage of significantly deformed metal structures on the Crimean Bridge railway arch, confirming structural damage. (Source: @UkraineNow/86338)",
+        "Since the second ceasefire stage began, Russian forces recorded 5,726 violations: 4,681 drone strikes, 990 artillery shellings, and 55 assault actions, killing six civilians and wounding 15. (Source: @UkraineNow/86326)",
+        "Intelligence indicates Russia may launch ballistic missile strikes on Kyiv and Kyiv Oblast from Bryansk region after the ceasefire ends at 23:01 January 1, aiming to cut power to the capital. (Source: @eRadarrua/139315)",
+        "Russian special services recruited a 19-year-old Mykolaiv resident via Telegram for sabotage including arson, chemical poisoning of military personnel, and gas station targeting. (Source: @UkraineNow/86332)",
+        "In Dudinka, Russia, residents endured a tenth day without heating or water; authorities delivered a propaganda screen instead of aid. (Source: @eRadarrua/139314)",
+        "Putin's New Year address in Anapa was interrupted by an Ozon advertisement, per Russian social media. (Source: @eRadarrua/139313)",
+        "Zelenskyy claimed Putin agrees to holiday ceasefires not for peace but to maintain favor with the U.S. president. (Source: @UkraineNow/86333)"
       ]
     },
     "eastern_front": {
       "points": [
-        "DeepState reported that Donetsk region is 73.3 percent occupied, an increase of 1.67 percent over the year, and calculated that at unchanged rates of Russian advance the full capture of the region would require waiting until roughly 2042. (Source: @DeepStateUA/24359)",
-        "Luhansk region is listed at 99.5 percent occupied with a change of -0.12 percent over the year, according to DeepState's annual percentage breakdown by region. (Source: @DeepStateUA/24359)",
-        "Kharkiv region is listed at 5.07 percent occupied, an increase of 0.42 percent over the year, per DeepState's annual regional breakdown. (Source: @DeepStateUA/24359)",
-        "Near Vilkhuvatka in Kharkiv region, the 129th Separate Heavy Mechanized Brigade with the 475th Separate Assault Battalion and 120th Separate Reconnaissance Battalion conducted counter-actions that resulted in numerous prisoners being taken. (Source: @DeepStateUA/24357)",
-        "Ukraine's General Staff recorded 55 assault actions among 5,726 truce violations as of 08:00, alongside 4,681 drone strikes and 990 shellings. (Source: @UkraineNow/86326)",
-        "DeepState stated that with the arrival of Drapatyi losses decreased by 25 percent, a figure it says is discussed in brigades, and that Ukrainian soldiers increasingly fight to the last round. (Source: @DeepStateUA/24359)"
+        "Russian territorial gains in 2026 totaled 846.2 km², 5.1 times less than 2025; first half saw 770 km² seized, second half only 76 km² versus 2,503 km² in late 2025. (Source: @DeepStateUA/24359)",
+        "Donetsk Oblast occupation reached 73.3% (+1.67% in 2026); at current pace, full capture would not occur before 2042. (Source: @DeepStateUA/24359)",
+        "Zaporizhzhia Oblast occupation stands at 65.6% (+0.97% in 2026); Luhansk Oblast at 99.5% (-0.12%). (Source: @DeepStateUA/24359)",
+        "Kharkiv Oblast occupation 5.07% (+0.42%); Sumy Oblast 1.46% (+0.43%); Dnipropetrovsk Oblast 0.08% (-0.47%). (Source: @DeepStateUA/24359)",
+        "Ukrainian losses decreased 25% following Commander Drapatyi's appointment; soldiers increasingly fight to the last round with better preparation and leadership. (Source: @DeepStateUA/24359)",
+        "Russian infiltration tactics without mass infantry assaults have ceased to work; Ukrainian forces now fight on equal terms. (Source: @DeepStateUA/24359)",
+        "European Command monitored periodic frontline activity during the ceasefire despite no reported long-range strikes. (Source: @UkraineNow/86324)"
       ]
     },
     "northern_front": {
       "points": [
-        "Sumy region is listed at 1.46 percent occupied, an increase of 0.43 percent over the year, according to DeepState's annual regional breakdown. (Source: @DeepStateUA/24359)",
-        "Kharkiv region is listed at 5.07 percent occupied, an increase of 0.42 percent over the year, according to DeepState's annual regional breakdown. (Source: @DeepStateUA/24359)",
-        "Near Ustynivka, Ukrainian forces encircled a Russian grouping that had been accumulating for further infiltrations to the west, northwest and southwest of the village, according to DeepState. (Source: @DeepStateUA/24357)",
-        "DeepState noted that infiltration tactics bring many problems for the Defence Forces but substantially increase the exchange fund, citing a recent statement by Kyrylo Oleksiyovych Budanov about parity in the number of prisoners. (Source: @DeepStateUA/24357)",
-        "US European Command reported periods of activity on the line of contact during the New Year truce, while Ukraine's General Staff reported 5,726 Russian violations as of 08:00. (Source: @UkraineNow/86324)"
+        "Heightened threat of ballistic missile strikes on Kyiv and Kyiv Oblast from Bryansk region after ceasefire expiry at 23:01 January 1, potentially targeting electrical infrastructure. (Source: @eRadarrua/139315)",
+        "U.S. European Command detected periodic contact line activity during the New Year ceasefire though no long-range strikes were reported. (Source: @UkraineNow/86324)",
+        "Ukrainian General Staff reported nearly 4,000 ceasefire violations by Russia during the truce period. (Source: @UkraineNow/86324)",
+        "Kyiv experienced a fatal high-rise fire killing three including two children, and a separate grenade explosion injuring three men in Darnytskyi district. (Source: @UkraineNow/86327, @UkraineNow/86336)",
+        "Finnish President Stubb stated no near-term prospect for ending Russia's war against Ukraine despite peace efforts; Finland's support remains unwavering. (Source: @UkraineNow/86337)",
+        "Energy workers emphasized ongoing struggle to restore power after Russian attacks since 2022, with no end in sight. (Source: @UkraineNow/86314)",
+        "A nationwide minute of silence is observed daily at 09:00 to honor fallen defenders. (Source: @eRadarrua/139309)"
       ]
     },
     "southern_front": {
       "points": [
-        "Zaporizhzhia region is listed at 65.6 percent occupied, an increase of 0.97 percent over the year, according to DeepState's annual regional breakdown. (Source: @DeepStateUA/24359)",
-        "Kherson region is listed at 57.3 percent occupied with no change over the year, and Mykolaiv region at 0.6 percent with no change, per DeepState. (Source: @DeepStateUA/24359)",
-        "Dnipropetrovsk region is listed at 0.08 percent occupied with a change of -0.47 percent over the year, according to DeepState. (Source: @DeepStateUA/24359)",
-        "DeepState lists Crimea at 100 percent occupied with no change over the year, while Russian sources showed damaged metal structures and significant deformation of the railway arch of the Crimean bridge. (Source: @DeepStateUA/24359) (Source: @UkraineNow/86338)",
-        "In Mykolaiv, the SBU and National Police detained a 19-year-old barista recruited via Telegram who had set fire to a vehicle of an SSO fighter and was to pass coordinates of local gas stations to her handlers. (Source: @UkraineNow/86332)"
+        "Crimean Bridge railway arch shows significant structural deformations per Russian-released video footage. (Source: @UkraineNow/86338)",
+        "SBU foiled Russian recruitment of a 19-year-old Mykolaiv woman tasked with arson, poisoning military personnel, and transmitting gas station coordinates. (Source: @UkraineNow/86332)",
+        "Kherson Oblast occupation remains at 57.3% with no change in 2026; Mykolaiv Oblast at 0.6% unchanged. (Source: @DeepStateUA/24359)",
+        "Crimea remains 100% occupied with no change reported. (Source: @DeepStateUA/24359)",
+        "Russian ceasefire violations included 4,681 drone strikes across all fronts, many likely targeting southern regions. (Source: @UkraineNow/86326)",
+        "EU banned Russian LNG imports from January 1, impacting southern energy logistics; pipeline gas phase-out planned by autumn 2027. (Source: @UkraineNow/86334)",
+        "Zelenskyy offered Ukrainian military support to any European country attacked by Russia, including Black Sea neighbors. (Source: @UkraineNow/86331)"
       ]
     },
     "air_war": {
       "points": [
-        "Ukraine's General Staff recorded 4,681 drone strikes among 5,726 Russian truce violations as of 08:00, alongside 990 shellings and 55 assault actions. (Source: @UkraineNow/86326)",
-        "US European Command stated that no reports of long-range strikes were received during the New Year truce, although its monitoring system records periods of activity on the line of contact. (Source: @UkraineNow/86324)",
-        "Ukrainian energy workers stated that since 2022 the system has endured unprecedented attacks and that they repeatedly restore equipment from ashes after strikes, without giving specific locations or figures. (Source: @UkraineNow/86314)"
+        "Russian forces conducted 4,681 drone strikes during the second ceasefire stage alone, per Ukrainian General Staff data. (Source: @UkraineNow/86326)",
+        "Intelligence warns of imminent ballistic missile threat to Kyiv and Kyiv Oblast from Bryansk region after ceasefire ends at 23:01 January 1. (Source: @eRadarrua/139315)",
+        "U.S. European Command reported no long-range strikes during the ceasefire but detected periodic frontline activity via monitoring systems. (Source: @UkraineNow/86324)",
+        "Russian ceasefire violations included 990 artillery shellings and 55 assault actions alongside drone attacks. (Source: @UkraineNow/86326)",
+        "Six civilians killed and 15 wounded by Russian strikes since the second truce stage began. (Source: @UkraineNow/86326)",
+        "Energy infrastructure remains a primary target; workers cite unprecedented attacks since 2022 with ongoing restoration efforts. (Source: @UkraineNow/86314)",
+        "Potential Russian goal to completely cut power to Kyiv via missile strikes on energy facilities. (Source: @eRadarrua/139315)"
       ]
     },
     "key_developments": [
-      "Ukraine's General Staff reported 5,726 Russian truce violations as of 08:00, including 4,681 drone strikes, 990 shellings and 55 assault actions, with six civilians killed and 15 wounded; the truce ends at 23:01. (Source: @UkraineNow/86326)",
-      "DeepState reported Russia's 2026 territorial gain at 846.2 sq km, 5.1 times less than 2025, with 770 sq km in the first half and only 76 sq km in the second half of the year. (Source: @DeepStateUA/24359)",
-      "The 129th Separate Heavy Mechanized Brigade, 475th Separate Assault Battalion and 120th Separate Reconnaissance Battalion conducted counter-actions near Vilkhuvatka, taking numerous prisoners, and encircled a Russian grouping near Ustynivka. (Source: @DeepStateUA/24357)",
-      "On 31 December, 350 Ukrainian servicemen were returned from Russian captivity, including one Azov fighter; more than 500 Azov personnel remain in Russian captivity, over 130 of them in critical condition. (Source: @UkraineNow/86325)",
-      "From 1 January the EU fully banned Russian LNG imports under the 19th sanctions package adopted in October 2025, with a full phase-out of Russian pipeline gas planned for autumn 2027. (Source: @UkraineNow/86334)",
-      "Russian footage showed significant deformation of the metal structures of the railway arch of the Crimean bridge. (Source: @UkraineNow/86338)",
-      "The SBU and National Police disrupted a Russian special services plot in Mykolaiv, detaining a 19-year-old barista recruited via Telegram who had burned an SSO fighter's vehicle and was tasked with poisoning servicemen. (Source: @UkraineNow/86332)"
+      "Russian ceasefire violations reached 5,726 including 4,681 drone strikes, 990 shellings, and 55 assaults, killing six civilians and wounding 15 since the second truce stage began; ceasefire expires 23:01 January 1. (Source: @UkraineNow/86326)",
+      "Elevated ballistic missile threat against Kyiv and Kyiv Oblast from Bryansk region after ceasefire ends, with possible intent to disable capital's power grid. (Source: @eRadarrua/139315)",
+      "Russian territorial gains collapsed to 846.2 km² in 2026 (5.1x less than 2025); second-half advances only 76 km² versus 2,503 km² in late 2025, projecting full Donetsk occupation not before 2042. (Source: @DeepStateUA/24359)",
+      "Crimean Bridge railway arch shows significant structural deformations in Russian-released footage, confirming earlier damage. (Source: @UkraineNow/86338)",
+      "Prisoner exchange returned 350 Ukrainians including one Azov fighter; over 500 Azov personnel remain captive with 130+ in critical condition. (Source: @UkraineNow/86325)",
+      "SBU disrupted Russian recruitment of a 19-year-old Mykolaiv resident for sabotage including arson, chemical poisoning, and gas station targeting. (Source: @UkraineNow/86332)",
+      "EU enacted full ban on Russian LNG imports from January 1; pipeline gas phase-out scheduled for autumn 2027 under 19th sanctions package. (Source: @UkraineNow/86334)"
     ],
-    "threat_assessment": "The declared New Year truce is not holding: Ukraine's General Staff counted 5,726 violations as of 08:00, dominated by 4,681 drone strikes, with 990 shellings and 55 assault actions, and six civilians killed and 15 wounded. US European Command confirms periods of activity on the line of contact while reporting no long-range strikes, indicating continued close-range and unmanned pressure rather than deep strikes. Russian infiltration tactics remain a documented problem for the Defence Forces, though DeepState notes they substantially increase the exchange fund and that encircled groupings such as the one near Ustynivka are being eliminated. Sabotage and recruitment through Telegram remain an active vector, as shown by the Mykolaiv case involving arson and a planned chemical poisoning of servicemen. Damage to the railway arch of the Crimean bridge, shown in Russian footage, indicates continued vulnerability of that logistics link.",
-    "regional_response": "Finland's President Stubb said he sees no prospects of the war ending in the near term despite peace efforts, and stressed that Finnish support for Ukraine will remain unwavering as both a morally correct position and in Finland's own interest. Zelensky said Ukraine would be ready to support Lithuania, Latvia and Estonia, and any other European country subjected to Russian aggression, if Russia attacks. The EU's full ban on Russian LNG imports took effect on 1 January under the 19th sanctions package adopted in October 2025, with a full refusal of Russian pipeline gas planned for autumn 2027. Zelensky argued that the neutral position of the United States is one reason Putin continues the war, and that real pressure from the US and China could force him to stop.",
-    "intelligence_notes": "DeepState's annual metrics show Russian territorial gains falling from 2,503 sq km in the second half of 2025 to 76 sq km in the second half of 2026, with Donetsk region at 73.3 percent occupied (+1.67 percent) and a projected timeline of roughly 2042 for full capture at current rates. DeepState attributes part of the improvement to the change of Commander-in-Chief, stating that with Drapatyi's arrival losses fell by 25 percent and that training has improved. It also cites Kyrylo Oleksiyovych Budanov's recent statement on parity in prisoner numbers as evidence that infiltration tactics are feeding the exchange fund. The 31 December exchange returned 350 servicemen including one Azov fighter, while Azov reports over 500 of its personnel still held, more than 130 in critical condition. Counter-intelligence activity in Mykolaiv indicates continued Russian use of Telegram for recruiting local agents for arson and poisoning tasks."
+    "threat_assessment": "Russia's ceasefire violations demonstrate continued offensive capacity despite declared truces, with drone warfare dominating at 4,681 strikes. The specific ballistic missile threat from Bryansk targeting Kyiv's power grid indicates a calibrated escalation strategy timed to ceasefire expiration. Russian territorial momentum has collapsed 33-fold in the second half of 2026, suggesting infantry exhaustion and tactical failure of infiltration methods. However, the persistent drone campaign and missile threat retain capacity to degrade Ukrainian energy infrastructure and civilian morale. Ukrainian defensive improvements under Drapatyi, including 25% loss reduction, indicate growing asymmetry in force quality.",
+    "regional_response": "Finland's President Stubb affirmed unwavering support for Ukraine despite seeing no near-term peace prospects, framing assistance as both moral imperative and national interest. Ukraine reciprocally pledged military aid to Baltic states — Lithuania, Latvia, Estonia — if attacked by Russia, extending the offer to any European nation. The EU's full LNG ban from January 1 and planned pipeline gas phase-out by autumn 2027 reflect tightening economic pressure. Zelenskyy's critique of U.S. neutrality and call for combined U.S.-China pressure highlights diplomatic efforts to shift great-power dynamics.",
+    "intelligence_notes": "Discrepancy between U.S. European Command reporting 'no long-range strikes' and Ukrainian General Staff documenting nearly 4,000 ceasefire violations suggests differing monitoring thresholds or definitions. The 33-fold drop in Russian territorial gains during H2 2026 versus H2 2025 correlates with Drapatyi's command appointment and reported 25% loss reduction, indicating Ukrainian tactical adaptation. Russian recruitment of a teenage civilian in Mykolaiv for multi-vector sabotage reveals continued reliance on low-cost asymmetric operations. Crimean Bridge structural damage confirmation via Russian sources suggests inability to conceal infrastructure degradation."
   },
   "missiles": 735,
   "drones": 69827,
