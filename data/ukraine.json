@@ -1,7 +1,7 @@
 {
   "conflict": "Ukraine-Russia War",
-  "updated_at": "2027-01-02T05:43:22.970167+00:00",
-  "message_count": 93,
+  "updated_at": "2027-01-02T07:04:52.880181+00:00",
+  "message_count": 104,
   "channels": [
     "eRadarrua",
     "kpszsu",
@@ -9,7 +9,7 @@
     "UkraineNow",
     "DeepStateUA"
   ],
-  "red_alerts": 70562,
+  "red_alerts": 107,
   "red_alerts_timeline": [
     0,
     0,
@@ -24,11 +24,11 @@
     0,
     0,
     0,
+    11,
+    43,
+    43,
+    11,
     0,
-    0,
-    27931,
-    34914,
-    6983,
     0,
     0,
     0,
@@ -42,38 +42,38 @@
     1,
     2,
     1,
-    2,
+    3,
     1,
     3,
-    2,
-    2,
     1,
-    2,
     1,
     3,
-    0,
-    13,
-    13,
-    7,
-    8,
-    8,
+    1,
+    2,
+    6,
+    10,
+    11,
     9,
-    3,
-    5,
-    3
+    9,
+    6,
+    8,
+    4,
+    4,
+    4,
+    10
   ],
   "messages_by_channel": {
-    "@eRadarrua": 22,
-    "@kpszsu": 48,
-    "@mon1tor_ua": 1,
+    "@eRadarrua": 24,
+    "@kpszsu": 56,
+    "@mon1tor_ua": 2,
     "@UkraineNow": 18,
     "@DeepStateUA": 4
   },
   "recent_post_urls": {
-    "eRadarrua": "https://t.me/eRadarrua/139356",
-    "kpszsu": "https://t.me/kpszsu/109189",
-    "mon1tor_ua": "https://t.me/mon1tor_ua/80031",
-    "UkraineNow": "https://t.me/UkraineNow/86346",
+    "eRadarrua": "https://t.me/eRadarrua/139374",
+    "kpszsu": "https://t.me/kpszsu/109233",
+    "mon1tor_ua": "https://t.me/mon1tor_ua/80032",
+    "UkraineNow": "https://t.me/UkraineNow/86347",
     "DeepStateUA": "https://t.me/DeepStateUA/24362"
   },
   "cited_post_urls": {
@@ -82,6 +82,20 @@
     "DeepStateUA": "https://t.me/DeepStateUA/24359"
   },
   "media": [
+    {
+      "post_url": "https://t.me/UkraineNow/86347",
+      "post_id": 86347,
+      "channel": "UkraineNow",
+      "ts": "2027-01-02T06:29:57+00:00"
+    },
+    {
+      "post_url": "https://t.me/kpszsu/109195",
+      "post_id": 109195,
+      "channel": "kpszsu",
+      "ts": "2027-01-02T06:01:42+00:00",
+      "cdn_url": "https://cdn4.telesco.pe/file/AIzVW_ncmcaTcYyFvOq-NDkPnebVdNAlTJKyXNIosKGw_2IkCf2zlr0uYsvak_-3qORSKEyP8lPunhUMXYO9fZccnhlr-W4uztnNtDn869Sd-dCQz0NZBx-JdChGQ2wmkPYCVriRtyTZcZwYFOMwTDWsdPbPBvqZqzste-xqIu7M_Y17zbPEsKlmaQQnZBQ6OOcLHkMCEaXL9m9nbw6h89M7TU5-iuzY-eVGR_kvh1AsQdsdSvqse7KAY7RV9bmejxPQcKC7B5tlX86py7J1Tx68ePD1DfFVUQrIDMi0E14aXpWS1H56ApsZuyCByytsE1I8Kwpp9zLgFkE4GRFRhQ.jpg",
+      "companion_text_id": 109194
+    },
     {
       "post_url": "https://t.me/UkraineNow/86345",
       "post_id": 86345,
@@ -175,15 +189,17 @@
       "post_id": 139309,
       "channel": "eRadarrua",
       "ts": "2027-01-01T06:59:01+00:00",
-      "cdn_url": "https://cdn4.telesco.pe/file/SDMohYNX_FPN6F5jzUQXEdhNPnFddRmx1pbWuSXHD9tnMFxCN_2TUCs6ATJyeIr_6ZgqJZtzPEhNM3UbtTyRuGE2xX0QU_Dl1tXt-t7siW0SslYDU-shz_0tACCL0WvbuT9vRFaFTd-xcj4b7BrynK5EoL6HC1w5Aw5PE7xlY6Lsqze3SBMg6qPibGST6RNvQZCcmjZbLW4rnfMGczS9lRN38t4DxGgiXy--3mM1Kgl6U3Q88FDhQ5YDP3-0MXQKeD1k5QF1DbwvgVtDgKaJcYbNwQaBztq9QRWYsL77bi-TEkW39he0PK1shJsDt8ycpr4qBMwWjm5P0ApkyxNYIg.jpg"
+      "cdn_url": "https://cdn4.telesco.pe/file/E_i1Kn4V65H5nm0o2LrU8WTmT0hMu3f6i3YJUOPKe8VXgmp5e9eIT3MceX8UKHL3z5rz9e1qivTlZXuOjzcLLhn77YWEKV08CUeyTznSx_2MV0-SLKdRe1JUm4hqZAUXS3snnSf5H0t7tUmaxHJRIP4snz0dzKsoht52EczTUm-0EjLcV02Tn2iq_QW0S7VQ7L9XaBflSlyL7K7UZKRTNi6O0hTZ4ISNTqNhtksXIo9IC65I4s4uTnK5mZZqQjuqSe-tSt9eJKFe187yHm7jIMMpWhWofOlquH-3p2DKcIJDrWynI8klkd8KrV9UbmLfNpMu0T1qHRJRji5U1F1e6Q.jpg"
     }
   ],
   "post_images": {
+    "eRadarrua/139316": "data/media/eRadarrua_139316.jpg",
+    "eRadarrua/139315": "data/media/eRadarrua_139316.jpg",
     "eRadarrua/139309": "data/media/eRadarrua_139309.jpg",
     "eRadarrua/139314": "data/media/eRadarrua_139314.jpg",
     "eRadarrua/139313": "data/media/eRadarrua_139314.jpg",
-    "eRadarrua/139316": "data/media/eRadarrua_139316.jpg",
-    "eRadarrua/139315": "data/media/eRadarrua_139316.jpg"
+    "kpszsu/109195": "data/media/kpszsu_109195.jpg",
+    "kpszsu/109194": "data/media/kpszsu_109195.jpg"
   },
   "summary": "Russian forces committed 5,726 ceasefire violations including 4,681 drone strikes since the second truce stage began, killing six civilians and wounding 15. Intelligence warns of heightened ballistic missile threat against Kyiv from Bryansk region after the ceasefire expires at 23:01 January 1. Russian territorial gains slowed to 846.2 km² in 2026, a 5.1-fold decrease from 2025, with second-half advances collapsing to 76 km².",
   "key_points": [
@@ -280,8 +296,8 @@
     "intelligence_notes": "Discrepancy between U.S. European Command reporting 'no long-range strikes' and Ukrainian General Staff documenting nearly 4,000 ceasefire violations suggests differing monitoring thresholds or definitions. The 33-fold drop in Russian territorial gains during H2 2026 versus H2 2025 correlates with Drapatyi's command appointment and reported 25% loss reduction, indicating Ukrainian tactical adaptation. Russian recruitment of a teenage civilian in Mykolaiv for multi-vector sabotage reveals continued reliance on low-cost asymmetric operations. Crimean Bridge structural damage confirmation via Russian sources suggests inability to conceal infrastructure degradation."
   },
   "stale_summary": true,
-  "missiles": 735,
-  "drones": 69827,
+  "missiles": 0,
+  "drones": 107,
   "kpszsu_timeline": [
     0,
     0,
@@ -296,16 +312,16 @@
     0,
     0,
     0,
-    0,
-    0,
-    4,
+    1,
+    5,
+    6,
     7,
-    5,
-    8,
-    8,
-    5,
-    3,
-    5,
-    3
+    9,
+    6,
+    4,
+    4,
+    4,
+    4,
+    6
   ]
 }
